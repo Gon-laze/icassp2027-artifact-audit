@@ -1,0 +1,105 @@
+{
+  "paper_id": "P22",
+  "visible_tokens": [
+    "http://de5-net.terasic.com.tw.",
+    "http://wiki.bluespec.com/bluespec-",
+    "http://www.qsfp-dd.com/wp-content/",
+    "https://doi.org/10.1109/IEEESTD.2011.",
+    "https://doi.org/10.1109/PHOTWTM.2010.",
+    "https://doi.org/10.1109/TNET.2019.2918782",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/1851182.1851222",
+    "https://doi.org/10.1145/1879141.",
+    "https://doi.org/10.1145/2619239.2626328",
+    "https://doi.org/10.1145/2670518.2673885",
+    "https://doi.org/10.1145/2785956.2787492",
+    "https://doi.org/10.1145/2934872.2934885",
+    "https://doi.org/10.1145/2934872.2934911",
+    "https://doi.org/10.1145/3341302.3342090",
+    "https://doi.org/10.1145/3519935.3520020",
+    "https://doi.org/10.1145/3544216.3544266",
+    "https://doi.org/10.1145/3651890.3672248",
+    "https://doi.org/10.1364/OL.39.005244",
+    "https://github.com/",
+    "https://github.com/TritonNetworking/",
+    "https://reconfigurable-",
+    "https://www.",
+    "https://www.intel.com/",
+    "https://www.intel.com/content/www/us/en/software-kit/750637/modelsim-",
+    "https://www.macom.com/products/product-detail/M21605/.",
+    "https://www.usenix.org/",
+    "https://www.usenix.org/conference/nsdi15/technical-sessions/presentation/",
+    "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/",
+    "https://www.usenix.org/conference/nsdi19/presentation/shrivastav",
+    "https://www.usenix.org/conference/nsdi24/presentation/lei",
+    "www.usenix.org/conference/nsdi20/presentation/mellette"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 12,
+      "layout_line": 12,
+      "prefix": "https://www.usenix.org/conference/nsdi15/technical-sessions/presentation/",
+      "next_token": "grosvenor"
+    },
+    {
+      "page": 12,
+      "layout_line": 36,
+      "prefix": "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/",
+      "next_token": "legtchenko"
+    },
+    {
+      "page": 12,
+      "layout_line": 49,
+      "prefix": "http://wiki.bluespec.com/bluespec-",
+      "next_token": "systemverilog-and-compiler."
+    },
+    {
+      "page": 12,
+      "layout_line": 59,
+      "prefix": "https://github.com/",
+      "next_token": "TritonNetworking/opera-sim."
+    },
+    {
+      "page": 12,
+      "layout_line": 60,
+      "prefix": "https://github.com/TritonNetworking/",
+      "next_token": "opera-sim"
+    },
+    {
+      "page": 12,
+      "layout_line": 63,
+      "prefix": "https://www.intel.com/content/www/us/en/software-kit/750637/modelsim-",
+      "next_token": "intel-fpgas-standard-edition-software-version-20-1.html."
+    },
+    {
+      "page": 12,
+      "layout_line": 65,
+      "prefix": "https://www.intel.com/content/www/us/en/software-kit/750637/modelsim-",
+      "next_token": "intel-fpgas-standard-edition-software-version-20-1.html"
+    },
+    {
+      "page": 12,
+      "layout_line": 71,
+      "prefix": "http://www.qsfp-dd.com/wp-content/",
+      "next_token": "uploads/2020/08/QSFP-DD-Hardware-rev5.1.pdf."
+    },
+    {
+      "page": 12,
+      "layout_line": 77,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "2486001.2486007"
+    },
+    {
+      "page": 13,
+      "layout_line": 32,
+      "prefix": "https://www.usenix.org/",
+      "next_token": "conference/nsdi12/technical-sessions/presentation/chen_kai"
+    },
+    {
+      "page": 13,
+      "layout_line": 44,
+      "prefix": "https://www.intel.com/",
+      "next_token": "content/www/us/en/products/details/fpga/stratix.html."
+    }
+  ]
+}

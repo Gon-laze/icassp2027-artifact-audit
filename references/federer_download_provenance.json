@@ -1,0 +1,32 @@
+[
+  {
+    "file": "analysis.R",
+    "source_url": "https://osf.io/download/2w3zc/",
+    "final_url": "https://files.osf.io/v1/resources/4rz6p/providers/github/analysis.R",
+    "sha256": "4c4e493650e26e83b216ffc51e7e4c70f8aec7107d20dec202e99cf7f43878e1"
+  },
+  {
+    "file": "data_processing.R",
+    "source_url": "https://osf.io/download/ra35h/",
+    "final_url": "https://files.osf.io/v1/resources/4rz6p/providers/github/data_processing.R",
+    "sha256": "0ae9020e9a6d5779a9b69e0baada772557c81626f8f881ab23d1be8a3315193f"
+  },
+  {
+    "file": "LICENSE",
+    "source_url": "https://osf.io/download/khypz/",
+    "final_url": "https://files.osf.io/v1/resources/4rz6p/providers/github/LICENSE",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "file": "README.md",
+    "source_url": "https://osf.io/download/g26uh/",
+    "final_url": "https://files.osf.io/v1/resources/4rz6p/providers/github/README.md",
+    "sha256": "2dd6eba561993f91721f25fb3fb6c3d14fd55145e262ca2d5c02892a31170289"
+  },
+  {
+    "file": "url_fetcher.R",
+    "source_url": "https://osf.io/download/728ev/",
+    "final_url": "https://files.osf.io/v1/resources/4rz6p/providers/github/url_fetcher.R",
+    "sha256": "aa3593a058a88e1fd36c0eca93e7cb6d2739cd9a9c6a9342b90bd8c0a97b72d1"
+  }
+]

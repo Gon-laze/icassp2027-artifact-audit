@@ -1,0 +1,7 @@
+archive_sha256,table2_archive,papers,method,candidates,author_hits,author_entries,third_party_hits,third_party_entries
+ccd648dbbb92d325cd434c9cc6acf7768006288dd768a01ae18067d5c000017e,1,24,LLM workflow,15,6,11,3,11
+ccd648dbbb92d325cd434c9cc6acf7768006288dd768a01ae18067d5c000017e,1,24,mix workflow,53,10,11,5,11
+73eebd896cea34e4f102e37f10122db30a59abbb8c2a552595a8a5f75e73e456,0,24,LLM workflow,17,5,11,1,11
+73eebd896cea34e4f102e37f10122db30a59abbb8c2a552595a8a5f75e73e456,0,24,mix workflow,54,11,11,2,11
+e1ed42e735413377990eebd8bf7f786f952a35240efde6179253318137477aaa,0,24,LLM workflow,14,4,11,2,11
+e1ed42e735413377990eebd8bf7f786f952a35240efde6179253318137477aaa,0,24,mix workflow,53,10,11,4,11

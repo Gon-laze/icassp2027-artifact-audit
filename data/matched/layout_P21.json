@@ -1,0 +1,41 @@
+{
+  "paper_id": "P21",
+  "visible_tokens": [
+    "http://luxik.cdi.cz/~devik/qos/htb/.",
+    "https://docs.vmware.com/en/VMware-SD-",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3651890.3672267",
+    "https://github.com/PhantomQueuePolicer.",
+    "https://www.att.com/support/",
+    "https://www.cisco.com/c/en/us/solutions/enterprise-",
+    "https://www.cisco.com/c/en/us/support/docs/quality-of-",
+    "https://www.t-mobile.com/tv-streaming/binge-on",
+    "https://www.verizon.com/about/news/verizon-customers-can-save-more-2024"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 1,
+      "layout_line": 42,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3651890.3672267"
+    },
+    {
+      "page": 12,
+      "layout_line": 69,
+      "prefix": "https://www.att.com/support/",
+      "next_token": "article/wireless/KM1169198/."
+    },
+    {
+      "page": 12,
+      "layout_line": 78,
+      "prefix": "https://www.cisco.com/c/en/us/solutions/enterprise-",
+      "next_token": "networks/sd-wan/what-is-sd-wan.html."
+    },
+    {
+      "page": 12,
+      "layout_line": 80,
+      "prefix": "https://www.cisco.com/c/en/us/support/docs/quality-of-",
+      "next_token": "service-qos/qos-policing/19645-policevsshape.html#traffic"
+    }
+  ]
+}

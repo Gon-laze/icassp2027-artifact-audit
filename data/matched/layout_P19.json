@@ -1,0 +1,23 @@
+{
+  "paper_id": "P19",
+  "visible_tokens": [
+    "https://cloud.google.com/blog/",
+    "https://cloud.google.com/blog/products/",
+    "https://doi.org/10.1109/TNSM.",
+    "https://doi.org/10.1145/3651890.3672262"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 41,
+      "prefix": "https://cloud.google.com/blog/",
+      "next_token": "products/gcp/grpc-a-true-internet-scale-rpc-framework-is-now-1-and-ready-"
+    },
+    {
+      "page": 13,
+      "layout_line": 56,
+      "prefix": "https://cloud.google.com/blog/products/",
+      "next_token": "storage-data-transfer/a-peek-behind-colossus-googles-"
+    }
+  ]
+}

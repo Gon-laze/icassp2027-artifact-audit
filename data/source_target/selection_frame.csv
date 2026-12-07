@@ -1,0 +1,348 @@
+url,status,evidence_class,exact_target,paper_id,venue,year,page
+http://github.com/DanieleDeSensi/peafowl/blob/,404,unique_annotation_target,http://github.com/DanieleDeSensi/peafowl/blob/89fdf35a18df6d1f13f4449067744999ff37ad85/src/inspectors/rtp.c,Protocol Compliance in Popular RTC Applications,IMC,2025,14
+http://www.kaggle.com/arslanali4343/credit-card-,404,unique_target_and_visible_anchor,https://www.kaggle.com/arslanali4343/credit-card-cheating-detection-cccd,nsdi23-zhang-junxue,NSDI,2023,15
+http://www.kaggle.com/datasets/bulter22/,404,unique_annotation_target,https://www.kaggle.com/datasets/bulter22/airline-data,nsdi25-li-quanxi,NSDI,2025,16
+http://www.kaggle.com/datasets/cheedcheed/top1m,404,no_longer_annotation_evidence,,,,,
+http://www.kaggle.com/datasets/rhammell/ships-in-satellite-imagery,404,no_longer_annotation_evidence,,,,,
+http://www.virustotal.com://github.com/,404,unique_annotation_target,http://www.virustotal.com://github.com/LeeBrotherston/tls-fingerprinting,Coming of Age_ A Longitudinal Study of TLS Deployment,IMC,2018,13
+https://bigscience.huggingface.co/bl,404,unique_target_and_visible_anchor,https://bigscience.huggingface.co/blog/bloom,nsdi24-hu,NSDI,2024,14
+https://bitbucket.org/progwriter/sol/,404,no_longer_annotation_evidence,,,,,
+https://bitbucket.org/ripencc/bgpdump,404,no_longer_annotation_evidence,,,,,
+https://doi.org/10.5281/,404,unique_target_and_visible_anchor,https://doi.org/10.5281/ZENODO.4461050,DiffAudit_ Auditing Privacy Practices of Online Services for Children and Adolescents,IMC,2024,15
+https://doi.org/10.5281/zenodo,404,ambiguous_multiple_targets,https://doi.org/10.5281/zenodo.17174468,"LACeS_ An Open, Fast, Responsible and Efficient Longitudinal Anycast Census System",IMC,2025,14
+https://gist.github.com/derlin/421d2bb55018a,404,unique_annotation_target,https://gist.github.com/derlin/421d2bb55018a1538271227ff6b1299d,Understanding and Characterizing Intermediate Paths of Email Delivery_ The Hidden Dependencies,IMC,2025,14
+https://gist.github.com/mutin-,404,unique_target_and_visible_anchor,https://gist.github.com/mutin-sa/5dcbd35ee436eb629db7872581093bc5,Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations,IMC,2025,8
+https://gist.github.com/nicoandmee/,404,ambiguous_multiple_targets,https://gist.github.com/nicoandmee/1ec1b6a07c94f82df41d2496194ef3a6,The Prevalence of Single Sign-On on the Web_ Towards the Next Generation of Web Content Measurement,IMC,2023,7
+https://github.com/A-Dying-Pig/PrintQueue/tree/,404,unique_target_and_visible_anchor,https://github.com/A-Dying-Pig/PrintQueue/tree/master,PrintQueue_ performance diagnosis via queue measurement in the data plane,SIGCOMM,2022,14
+https://github.com/AdguardTeam/Adgua,404,unique_annotation_target,https://github.com/AdguardTeam/AdguardFilters,FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic,IMC,2025,13
+https://github.com/Anplus/In-concrete-,404,unique_annotation_target,https://github.com/Anplus/In-concrete-Backscatter,Empowering smart buildings with self-sensing concrete for structural health monitoring,SIGCOMM,2022,12
+https://github.com/ArchieGertsman/spark-,404,ambiguous_multiple_targets,https://github.com/ArchieGertsman/spark-sched-sim/tree/main/models/decima,NetLLM_ Adapting Large Language Models for Networking,SIGCOMM,2024,17
+https://github.com/ArmstrongTechs/Indicators-,404,unique_annotation_target,https://github.com/ArmstrongTechs/Indicators-of-compromise-IOCs?tab=readme-ov-file,Attacks Come to Those Who Wait_ Long-Term Observations in an SSH Honeynet,IMC,2025,14
+https://github.com/Azure/azure-sdk-,404,ambiguous_multiple_targets,https://github.com/Azure/azure-sdk-for-net/issues/31001,nsdi23-chen-yinfang,NSDI,2023,15
+https://github.com/Azure/azure-storage-,404,unique_target_and_visible_anchor,https://github.com/Azure/azure-storage-fuse,nsdi23-yang-zongheng,NSDI,2023,15
+https://github.com/BLAKE3-team/BLAKE3-,404,unique_target_and_visible_anchor,https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf,nsdi22-paper-newman,NSDI,2022,18
+https://github.com/CAIDA/corsaro3/blob/master/libcorsaro/plugins/corsaro_,404,ambiguous_multiple_targets,https://github.com/CAIDA/corsaro3/blob/master/libcorsaro/plugins/corsaro_dos.c#L1014,The Age of DDoScovery_ An Empirical Comparison of Industry and Academic DDoS Assessments,IMC,2024,20
+https://github.com/CCX-Stingray/Getting-,404,unique_annotation_target,https://github.com/CCX-Stingray/Getting-Started,Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud,SIGCOMM,2024,13
+https://github.com/CHOUAKIsalim/Search_,404,unique_target_and_visible_anchor,https://github.com/CHOUAKIsalim/Search_Engines_Privacy,Understanding the Privacy Risks of Popular Search Engine Advertising Systems,IMC,2023,5
+https://github.com/CMU-Per,404,no_longer_annotation_evidence,,,,,
+https://github.com/CatxFish/obs-,404,no_longer_annotation_evidence,,,,,
+https://github.com/CausalSim/Unbiased-Trace-,404,unique_annotation_target,https://github.com/CausalSim/Unbiased-Trace-Driven-Simulation,nsdi23-alomar,NSDI,2023,3
+https://github.com/CausalSim/Unbiased-Trace-Driven-,404,unique_target_and_visible_anchor,https://github.com/CausalSim/Unbiased-Trace-Driven-Simulation,Veritas_ Answering Causal Queries from Video Streaming Traces,SIGCOMM,2023,12
+https://github.com/CongGro,404,unique_target_and_visible_anchor,https://github.com/CongGroup/boomerang,nsdi23-jiang,NSDI,2023,11
+https://github.com/DPDK/dpdk/blob/,404,unique_target_and_visible_anchor,https://github.com/DPDK/dpdk/blob/4fceceed5b5e9fbf04acffd66239c79d81e79260/lib/ethdev/rte_ethdev.h#L572,nsdi24-pereira,NSDI,2024,17
+https://github.com/Dash-Industry-,404,unique_annotation_target,https://github.com/Dash-Industry-Forum/dash.js,"A variegated look at 5G in the wild_ performance, power, and QoE implications",SIGCOMM,2021,13
+https://github.com/EOSIO/eosio,404,unique_annotation_target,https://github.com/EOSIO/eosio.contracts/blob/master/README.md,Revisiting Transactional Statistics of High-scalability Blockchains,IMC,2020,14
+https://github.com/Exa-,404,no_longer_annotation_evidence,,,,,
+https://github.com/F-Stack/f-,404,unique_target_and_visible_anchor,https://github.com/F-Stack/f-stack,nsdi23-kim-taehyun,NSDI,2023,14
+https://github.com/FR4NK-,404,unique_annotation_target,https://github.com/FR4NK-W/scion-go-multiping/tree/sigcomm-results,Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network,SIGCOMM,2025,15
+https://github.com/FudanSELab/train-,404,unique_target_and_visible_anchor,https://github.com/FudanSELab/train-ticket/tree/master,nsdi25-ekane,NSDI,2025,14
+https://github.com/GSA/govt-,404,unique_annotation_target,https://github.com/GSA/govt-urls,Accept the Risk and Continue_ Measuring the Long Tail of Government https Adoption,IMC,2020,15
+https://github.com/GoogleChrome/related-,404,ambiguous_multiple_targets,https://github.com/GoogleChrome/related-website-sets/blob/main/related_website_sets.JSON,A First Look at Related Website Sets,IMC,2024,2
+https://github.com/GoogleCloudPlatform/microservices-,404,unique_target_and_visible_anchor,https://github.com/GoogleCloudPlatform/microservices-demo,Palladium_ A DPU-enabled Multi-Tenant Serverless Cloud over Zero-copy Multi-node RDMA Fabrics,SIGCOMM,2025,4
+https://github.com/Gotchance/Dark-,404,unique_target_and_visible_anchor,https://github.com/Gotchance/Dark-TRACER,DarkSim_ A similarity-based time-series analytic framework for darknet traffic,IMC,2024,14
+https://github.com/HUAWEI-,404,unique_target_and_visible_anchor,https://github.com/HUAWEI-Theory-Lab/deepqueuenet,DeepQueueNet_ towards scalable and generalized network performance estimation with packet-level visibility,SIGCOMM,2022,2
+https://github.com/InetIntel/Dataset-,404,unique_target_and_visible_anchor,https://github.com/InetIntel/Dataset-AS-to-Organization-Mapping,Sibling Prefixes_ Identifying Similarities in IPv4 and IPv6 Prefixes,IMC,2025,13
+https://github.com/InternetHealthReport/internet-,404,ambiguous_multiple_targets,https://github.com/InternetHealthReport/internet-yellow-pages/blob/main/ACKNOWLEDGMENTS.md,The Wisdom of the Measurement Crowd_ Building the Internet Yellow Pages a Knowledge Graph for the Internet,IMC,2024,3
+https://github.com/InternetHealthReport/iyp-,404,unique_target_and_visible_anchor,https://github.com/InternetHealthReport/iyp-notebooks,The Wisdom of the Measurement Crowd_ Building the Internet Yellow Pages a Knowledge Graph for the Internet,IMC,2024,7
+https://github.com/KaiyangZh,404,no_longer_annotation_evidence,,,,,
+https://github.com/Kaiyuan-,404,unique_target_and_visible_anchor,https://github.com/Kaiyuan-Zhang/Gallium-public,Gallium_ Automated Software Middlebox Offloading to Programmable Switches,SIGCOMM,2020,12
+https://github.com/MatthiasJReisinger/PolyBenchC-,404,unique_annotation_target,https://github.com/MatthiasJReisinger/PolyBenchC-4.2.1,From WebGL to WebGPU_ A Reality Check of Browser-Based GPU Acceleration,IMC,2025,7
+https://github.com/Mellanox/mlnx-,404,unique_annotation_target,https://github.com/Mellanox/mlnx-tools,"Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",SIGCOMM,2024,13
+https://github.com/Merit-,404,unique_target_and_visible_anchor,https://github.com/Merit-Research/darknet-events,DarkSim_ A similarity-based time-series analytic framework for darknet traffic,IMC,2024,15
+https://github.com/MicronSSD/unvme,404,no_longer_annotation_evidence,,,,,
+https://github.com/Microsoft/ebpf-for-,404,no_longer_annotation_evidence,,,,,
+https://github.com/NLNOG/lg,404,unique_annotation_target,https://github.com/NLNOG/lg.ring.nlnog.net,Coarse-grained Inference of BGP Community Intent,IMC,2023,7
+https://github.com/NTAP/quant,404,no_longer_annotation_evidence,,,,,
+https://github.com/NU-,404,unique_target_and_visible_anchor,https://github.com/NU-AquaLab/2024-SIGCOMM-VE,Ten years of the Venezuelan crisis - An Internet perspective,SIGCOMM,2024,2
+https://github.com/NUS-,404,unique_annotation_target,https://github.com/NUS-SNL/QUICbench,Understanding speciation in QUIC congestion control,IMC,2022,7
+https://github.com/NUWiNS/imc2023-,404,unique_target_and_visible_anchor,https://github.com/NUWiNS/imc2023-cellular-network-performance-on-wheels-data,Performance of Cellular Networks on the Wheels,IMC,2023,14
+https://github.com/NUWiNS/imc2025-replication-cellular-network-,404,unique_annotation_target,https://github.com/NUWiNS/imc2025-replication-cellular-network-performance-on-wheels-data/tree/main?tab=readme-ov-file,Replication_ Performance of Cellular Networks on the Wheels,IMC,2025,14
+https://github.com/NVIDIA/Megatron-LM/tree/,404,ambiguous_multiple_targets,https://github.com/NVIDIA/Megatron-LM/tree/main/examples/gpt3,Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training,SIGCOMM,2024,13
+https://github.com/NVIDIA/cu,404,unique_target_and_visible_anchor,https://github.com/NVIDIA/cutlass,nsdi25-xie,NSDI,2025,14
+https://github.com/NVIDIA/gdrc,404,unique_target_and_visible_anchor,https://github.com/NVIDIA/gdrcopy,nsdi25-xie,NSDI,2025,14
+https://github.com/NVIDIA/nc,404,unique_target_and_visible_anchor,https://github.com/NVIDIA/nccl-tests,nsdi23-liu-kefei,NSDI,2023,14
+https://github.com/NVIDIA/nccl-,404,unique_annotation_target,https://github.com/NVIDIA/nccl-tests/blob/d028efcf35101c6663ae8c5f33ad41bad00efb4d/doc/PERFORMANCE.md#algorithm-bandwidth,Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem,SIGCOMM,2024,13
+https://github.com/NVIDIA/nccl-tes,404,unique_target_and_visible_anchor,https://github.com/NVIDIA/nccl-tests,nsdi24-hu,NSDI,2024,14
+https://github.com/NetSAIL-,404,no_longer_annotation_evidence,,,,,
+https://github.com/Princeton-,404,ambiguous_multiple_targets,https://github.com/Princeton-Cabernet/BeauCoup,"BeauCoup_ Answering Many Network Traffic Queries, One Memory Update at a Time",SIGCOMM,2020,7
+https://github.com/Psiphon-,404,unique_annotation_target,https://github.com/Psiphon-Labs/psiphon-tunnel-core,PTPerf_ On the Performance Evaluation of Tor Pluggable Transports,IMC,2023,15
+https://github.com/RIPE-NCC/rpki-,404,unique_annotation_target,https://github.com/RIPE-NCC/rpki-validator,RPKI is Coming of Age_ A Longitudinal Study of RPKI Deployment and Invalid Route Origins,IMC,2019,14
+https://github.com/RedisLabs/memtier_,404,unique_target_and_visible_anchor,https://github.com/RedisLabs/memtier_benchmark,nsdi22-paper-shashidhara,NSDI,2022,15
+https://github.com/Ribosome-Packet-,404,ambiguous_multiple_targets,https://github.com/Ribosome-Packet-Processor/Ribosome-experiments,nsdi23-scazzariello,NSDI,2023,17
+https://github.com/SBUNetSys/BBR2-,404,unique_annotation_target,https://github.com/SBUNetSys/BBR2-on-Android,Are mobiles ready for BBR_,IMC,2022,7
+https://github.com/SIGCOMM22-,404,unique_target_and_visible_anchor,https://github.com/SIGCOMM22-5GMobility/artifact,Vivisecting mobility management in 5G cellular networks,SIGCOMM,2022,1
+https://github.com/SIGCOMM24-,404,ambiguous_multiple_targets,https://github.com/SIGCOMM24-5G-CA/artifact,"Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",SIGCOMM,2024,3
+https://github.com/SJTU-IPADS/ODRP,404,no_longer_annotation_evidence,,,,,
+https://github.com/SeanFeldman/ServiceBus,404,ambiguous_multiple_targets,https://github.com/SeanFeldman/ServiceBus.AttachmentPlugin,nsdi23-chen-yinfang,NSDI,2023,11
+https://github.com/Significant-,404,unique_annotation_target,https://github.com/Significant-Gravitas/Auto-GPT,CacheGen_ KV Cache Compression and Streaming for Fast Large Language Model Serving,SIGCOMM,2024,13
+https://github.com/SmartData-,404,unique_target_and_visible_anchor,https://github.com/SmartData-Polito/Debunk_Traffic_Representation,The Sweet Danger of Sugar_ Debunking Representation Learning for Encrypted Traffic Classification,SIGCOMM,2025,3
+https://github.com/THUBear-,404,unique_annotation_target,https://github.com/THUBear-wjy/LogReducer,DNSLogzip_ A Novel Approach to Fast and High-Ratio Compression for DNS Logs,SIGCOMM,2025,14
+https://github.com/TheTorProject/ooni-,404,no_longer_annotation_evidence,,,,,
+https://github.com/USC-,404,unique_target_and_visible_anchor,https://github.com/USC-NSL/ZENITH,ZENITH_ Towards A Formally Verified Highly-Available Control Plane,SIGCOMM,2025,4
+https://github.com/VQEG/siti,404,unique_target_and_visible_anchor,https://github.com/VQEG/siti-tools,nsdi24-cheng,NSDI,2024,14
+https://github.com/VoltDB/voltdb,404,no_longer_annotation_evidence,,,,,
+https://github.com/WICG/origin-ag,404,unique_target_and_visible_anchor,https://github.com/WICG/origin-agent-cluster,HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML,IMC,2022,14
+https://github.com/WICG/privacy-,404,unique_target_and_visible_anchor,https://github.com/WICG/privacy-preserving-ads/blob/main/Parakeet.md,nsdi23-zhong,NSDI,2023,14
+https://github.com/WPO-,404,ambiguous_multiple_targets,https://github.com/WPO-Foundation/webpagetest/blob/master/agent/wpthook/cdn.h,"A Long Way to the Top_ Significance, Structure, and Stability of Internet Top Lists",IMC,2018,16
+https://github.com/XuyangCaoUCSD/LeoEM/tree/,404,no_longer_annotation_evidence,,,,,
+https://github.com/Zitong-,404,unique_annotation_target,https://github.com/Zitong-Jin/TopoScope,How biased is our validation (data) for AS relationships_,IMC,2021,7
+https://github.com/alibaba-edu/High-,404,unique_annotation_target,https://github.com/alibaba-edu/High-Precision-Congestion-Control,Hawkeye_ Diagnosing RDMA Network Performance Anomalies with PFC Provenance,SIGCOMM,2025,14
+https://github.com/alibaba-edu/High-Pre,404,unique_annotation_target,https://github.com/alibaba-edu/High-Precision-Congestion-Control,nsdi24-zhang-yiran,NSDI,2024,15
+https://github.com/alibaba/alibaba-,404,unique_target_and_visible_anchor,https://github.com/alibaba/alibaba-lingjun-dataset-2023,Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training,SIGCOMM,2024,2
+https://github.com/alibaba/clusterdata/blob/master/cluster-,404,unique_annotation_target,https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2018/trace_2018.md,The SAP Cloud Infrastructure Dataset_ A Reality Check of Scheduling and Placement of VMs in Cloud Computing,IMC,2025,13
+https://github.com/aloneguid/storage,404,no_longer_annotation_evidence,,,,,
+https://github.com/annel-io/annel,404,no_longer_annotation_evidence,,,,,
+https://github.com/apache/cassandra/blob/,404,ambiguous_multiple_targets,https://github.com/apache/cassandra/blob/trunk/test/unit/org/apache/cassandra/db/monitoring/MonitoringTaskTest.java#L191-L201,nsdi25-lu,NSDI,2025,14
+https://github.com/apache/hbase/blob/,404,ambiguous_multiple_targets,https://github.com/apache/hbase/blob/rel/2.5.6/hbase-server/src/main/java/org/apache/hadoop/hbase/regionserver/wal/AbstractFSWAL.java#L136,nsdi25-lu,NSDI,2025,14
+https://github.com/arsarabi/vae,404,no_longer_annotation_evidence,,,,,
+https://github.com/artpad6/gemel,404,unique_annotation_target,https://github.com/artpad6/gemel_nsdi23,nsdi23-padmanabhan,NSDI,2023,3
+https://github.com/astra-sim/astra-sim/tree/ASTRA-,404,unique_annotation_target,https://github.com/astra-sim/astra-sim/tree/ASTRA-sim-1.0/inputs/workload,"Falcon_ A Reliable, Low Latency Hardware Transport",SIGCOMM,2025,15
+https://github.com/atang42/batfish/tree/rm-,404,unique_target_and_visible_anchor,https://github.com/atang42/batfish/tree/rm-localize,Campion_ debugging router configuration differences,SIGCOMM,2021,3
+https://github.com/atl/thrifty-,404,no_longer_annotation_evidence,,,,,
+https://github.com/attia-,404,unique_annotation_target,https://github.com/attia-mahmoud/HTTP2-Compliance-Tests,"The Developer, the RFC, and the Middlebox_ An HTTP_2 Compliance Story",IMC,2025,6
+https://github.com/axboe/f,404,unique_target_and_visible_anchor,https://github.com/axboe/fio,nsdi25-jiang,NSDI,2025,14
+https://github.com/baidu-,404,no_longer_annotation_evidence,,,,,
+https://github.com/barefootnetworks/Open-,404,unique_target_and_visible_anchor,https://github.com/barefootnetworks/Open-Tofino,"NetClone_ Fast, Scalable, and Dynamic Request Cloning for Microsecond-Scale RPCs",SIGCOMM,2023,12
+https://github.com/berkmancenter/url-,404,no_longer_annotation_evidence,,,,,
+https://github.com/bgptools/anycast-pre,404,unique_target_and_visible_anchor,https://github.com/bgptools/anycast-prefixes,Formalizing Dependence of Web Infrastructure,SIGCOMM,2025,13
+https://github.com/bitcoin/bips/blob/,404,ambiguous_multiple_targets,https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki,nsdi23-lovejoy,NSDI,2023,16
+https://github.com/bitcoin/bips/blob/master/bip-,404,ambiguous_multiple_targets,https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki,nsdi23-lovejoy,NSDI,2023,16
+https://github.com/bitcoin/bitcoin/blob/0.12/,404,no_longer_annotation_evidence,,,,,
+https://github.com/bitshares/how.bitshares.works/blob/,404,unique_target_and_visible_anchor,https://github.com/bitshares/how.bitshares.works/blob/master/docs/technology/dpos.rst,Revisiting Transactional Statistics of High-scalability Blockchains,IMC,2020,14
+https://github.com/brave/bra,404,unique_annotation_target,https://github.com/brave/brave-browser/wiki/Fingerprinting-Protections,Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web,IMC,2025,7
+https://github.com/brave/brave-,404,ambiguous_multiple_targets,https://github.com/brave/brave-browser/issues/9187,Your speaker or my snooper__ measuring the effectiveness of web audio browser fingerprints,IMC,2022,7
+https://github.com/brianhama/bad-,404,unique_annotation_target,https://github.com/brianhama/bad-asn-list/tree/master,FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic,IMC,2025,13
+https://github.com/bytedance/byteps/blob/,404,unique_target_and_visible_anchor,https://github.com/bytedance/byteps/blob/master/docs/env.md,nsdi24-li-minghao,NSDI,2024,14
+https://github.com/catapult-project/catapult/tree/,404,unique_annotation_target,https://github.com/catapult-project/catapult/tree/master/web_page_replay_go,Hiding in Plain Site_ Detecting JavaScript Obfuscation through Concealed Browser API Usage,IMC,2020,12
+https://github.com/cbracco/html5-test-,404,unique_target_and_visible_anchor,https://github.com/cbracco/html5-test-page,Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps,IMC,2024,14
+https://github.com/chromium/dom-,404,unique_annotation_target,https://github.com/chromium/dom-distiller,Reviving Dead Links on the Web with Fable,IMC,2023,14
+https://github.com/citizenlab/test-,404,unique_target_and_visible_anchor,https://github.com/citizenlab/test-lists,Web censorship measurements of HTTP_3 over QUIC,IMC,2021,3
+https://github.com/cloudflare/quiche/tree/,404,unique_annotation_target,https://github.com/cloudflare/quiche/tree/ba87786836ab4ecfadf9f80a95e3da34ef0e1886,A first look at starlink performance,IMC,2022,7
+https://github.com/cloudnativelabs/kube-,404,unique_target_and_visible_anchor,https://github.com/cloudnativelabs/kube-router,"Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",IMC,2024,15
+https://github.com/coflow/coflow-,404,no_longer_annotation_evidence,,,,,
+https://github.com/consensus-ship,404,ambiguous_multiple_targets,https://github.com/consensus-shipyard/mir/blob/e100175138a4fd8947b6757452334698ee518967/README.md,nsdi24-antunes,NSDI,2024,16
+https://github.com/containernetworking/plu,404,unique_annotation_target,https://github.com/containernetworking/plugins,"Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",IMC,2024,14
+https://github.com/curl/curl/blob/,404,unique_annotation_target,https://github.com/curl/curl/blob/d9ca7ad5cb036c429faca2af81be8c8cbc332236/include/curl/curl.h#L975,Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations,IMC,2025,7
+https://github.com/curl/curl/wik,404,unique_annotation_target,https://github.com/curl/curl/wiki/DNS-over-HTTPS##publicly-available-servers,"An End-to-End, Large-Scale Measurement of DNS-over-Encryption_ How Far Have We Come_",IMC,2019,14
+https://github.com/cyrus-and/chrome-har-,404,unique_target_and_visible_anchor,https://github.com/cyrus-and/chrome-har-capturer,"A variegated look at 5G in the wild_ performance, power, and QoE implications",SIGCOMM,2021,13
+https://github.com/cyrus-and/chrome-remote-,404,unique_annotation_target,https://github.com/cyrus-and/chrome-remote-interface,Oboe_ auto-tuning video ABR algorithms to network conditions,SIGCOMM,2018,14
+https://github.com/daehyeok-kim/redplane-,404,unique_annotation_target,https://github.com/daehyeok-kim/redplane-public,RedPlane_ enabling fault-tolerant stateful in-switch applications,SIGCOMM,2021,13
+https://github.com/dangoldin/crypto-miner-,404,unique_annotation_target,https://github.com/dangoldin/crypto-miner-hack,Attacks Come to Those Who Wait_ Long-Term Observations in an SSH Honeynet,IMC,2025,14
+https://github.com/danhper/blockchain-,404,unique_target_and_visible_anchor,https://github.com/danhper/blockchain-analyzer,Revisiting Transactional Statistics of High-scalability Blockchains,IMC,2020,4
+https://github.com/deepseek-ai/DeepSeek-V3/blob/mai,404,unique_annotation_target,https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek_V3.pdf,MixNet_ A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training,SIGCOMM,2025,15
+https://github.com/digi-project/dspace,404,no_longer_annotation_evidence,,,,,
+https://github.com/disconnectm,404,unique_annotation_target,https://github.com/disconnectme/disconnect-tracking-protection,Measuring UID smuggling in the wild,IMC,2022,14
+https://github.com/disconnectme/disconnect-,404,unique_target_and_visible_anchor,https://github.com/disconnectme/disconnect-tracking-protection,Tales from the Porn_ A Comprehensive Privacy Analysis of the Web Porn Ecosystem,IMC,2019,13
+https://github.com/divya-urs/ACO,404,unique_annotation_target,https://github.com/divya-urs/ACORN_benchmarks,S2_ A Distributed Configuration Verifier for Hyper-Scale Networks,SIGCOMM,2025,14
+https://github.com/dns-,404,unique_target_and_visible_anchor,https://github.com/dns-groot/groot,GRooT_ Proactive Verification of DNS Configurations,SIGCOMM,2020,10
+https://github.com/dons2023/Data-,404,unique_target_and_visible_anchor,https://github.com/dons2023/Data-Oriented-Network-Simulator,DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization,SIGCOMM,2023,2
+https://github.com/epikd/boxo/tree/sphinx-,404,unique_target_and_visible_anchor,https://github.com/epikd/boxo/tree/sphinx-bitswap/,Poster_ On Integrating Sphinx in IPFS,IMC,2024,1
+https://github.com/estuhr1206/scheduling-,404,unique_target_and_visible_anchor,https://github.com/estuhr1206/scheduling-policies-sim,Poster_ Understanding Interactions between Overload Control Core Allocation in Low-Latency Network Stacks,SIGCOMM,2023,1
+https://github.com/etcd-,404,ambiguous_multiple_targets,https://github.com/etcd-io/etcd/tree/main/tools/benchmark,nsdi25-lu,NSDI,2025,14
+https://github.com/ethereum/devp2p/blob/,404,ambiguous_multiple_targets,https://github.com/ethereum/devp2p/blob/master/discv4.md,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/go-,404,ambiguous_multiple_targets,https://github.com/ethereum/go-ethereum,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/wiki/,404,ambiguous_multiple_targets,https://github.com/ethereum/wiki/wiki/White-Paper,nsdi19-wang-jiaping,NSDI,2019,16
+https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-,404,unique_target_and_visible_anchor,https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/wiki/wiki/Ethereum-Wire-Protocol,404,no_longer_annotation_evidence,,,,,
+https://github.com/ethereum/wiki/wiki/Light-,404,unique_target_and_visible_anchor,https://github.com/ethereum/wiki/wiki/Light-client-protocol,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/wiki/wiki/Proof-,404,unique_target_and_visible_anchor,https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/wiki/wiki/What-,404,unique_target_and_visible_anchor,https://github.com/ethereum/wiki/wiki/What-is-Ethereum,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/ethereum/wiki/wiki/White-Paper,404,no_longer_annotation_evidence,,,,,
+https://github.com/ethereum/wiki/wiki/libp2p-,404,unique_target_and_visible_anchor,https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper,Measuring Ethereum Network Peers,IMC,2018,14
+https://github.com/eyalho/mini-,404,unique_target_and_visible_anchor,https://github.com/eyalho/mini-flowpic-traffic-classification?,Replication_ Contrastive Learning and Data Augmentation in Traffic Classification Using a Flowpic Input Representation,IMC,2023,12
+https://github.com/faceboo,404,ambiguous_multiple_targets,https://github.com/facebookresearch/metaseq/blob/main/projects/OPT/chronicles/OPT175B_Logbook.pdf,nsdi25-dong,NSDI,2025,14
+https://github.com/facebook/folly/blob/,404,unique_target_and_visible_anchor,https://github.com/facebook/folly/blob/2c00d14adb9b632936f3abfbf741373871cd64a6/folly/synchronization/DistributedMutex.h,nsdi24-zhang-yazhuo,NSDI,2024,15
+https://github.com/facebook/folly/tree/,404,no_longer_annotation_evidence,,,,,
+https://github.com/facebookarchive/s,404,unique_target_and_visible_anchor,https://github.com/facebookarchive/scribe,nsdi22-paper-zhou,NSDI,2022,14
+https://github.com/facebookincubat,404,unique_target_and_visible_anchor,https://github.com/facebookincubator/katran,nsdi23-zhou,NSDI,2023,14
+https://github.com/facebookincubator/AITempl,404,unique_target_and_visible_anchor,https://github.com/facebookincubator/AITemplate ,nsdi24-agarwal-shubham,NSDI,2024,14
+https://github.com/facebookincubator/katran/blob/,404,ambiguous_multiple_targets,https://github.com/facebookincubator/katran/blob/6f86aa82c5b3422313e0a63d195b35e7e2f7539a/katran/lib/bpf/xdp_pktcntr.c#L52-L53,Synthesizing safe and efficient kernel extensions for packet processing,SIGCOMM,2021,13
+https://github.com/fanf2/save,404,unique_target_and_visible_anchor,https://github.com/fanf2/saveroot,The Reality of Algorithm Agility_ Studying the DNSSEC Algorithm Life-Cycle,IMC,2020,13
+https://github.com/features/co,404,unique_target_and_visible_anchor,https://github.com/features/copilot/,nsdi24-hu,NSDI,2024,14
+https://github.com/felixshing/,404,ambiguous_multiple_targets,https://github.com/felixshing/Metaverse_IMC2022,Are we ready for metaverse__ a measurement study of social virtual reality platforms,IMC,2022,2
+https://github.com/fingerprintjs/fingerprintjs/b,404,unique_annotation_target,https://github.com/fingerprintjs/fingerprintjs/blob/9a6c283cdeaee8905d5f085aef180c6ebbbf0e04/src/sources/canvas.ts#L79,Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web,IMC,2025,7
+https://github.com/firecracker-,404,unique_target_and_visible_anchor,https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md,nsdi23-yu,NSDI,2023,15
+https://github.com/fireice-,404,unique_target_and_visible_anchor,https://github.com/fireice-uk/xmr-stak,A First Look at the Crypto-Mining Malware Ecosystem_ A Decade of Unrestricted Wealth,IMC,2019,4
+https://github.com/flannel-,404,unique_annotation_target,https://github.com/flannel-io/flannel,"Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",IMC,2024,14
+https://github.com/free5gc/free,404,unique_annotation_target,https://github.com/free5gc/free5gc,Demystifying the Mobile Control Plane Characteristics for Ubiquitous Connectivity,IMC,2025,13
+https://github.com/fruits-,404,unique_target_and_visible_anchor,https://github.com/fruits-360,Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks,SIGCOMM,2025,13
+https://github.com/gab-ai-inc/deant-,404,no_longer_annotation_evidence,,,,,
+https://github.com/google/cluster-,404,no_longer_annotation_evidence,,,,,
+https://github.com/google/honggfuzz/tree/,404,unique_target_and_visible_anchor,https://github.com/google/honggfuzz/tree/master/examples/bind,nsdi22-paper-kakarla,NSDI,2022,18
+https://github.com/google/proto-quic/tree/,404,unique_annotation_target,https://github.com/google/proto-quic/tree/merge-to-60.0.3108.0,Replication_ _Taking a long look at QUIC_,IMC,2024,13
+https://github.com/google/quiche/com,404,ambiguous_multiple_targets,https://github.com/google/quiche/commit/fcfa32ac6bf60258bcbdbc164dd76c73b1f1c9e9,ECN with QUIC_ Challenges in the Wild,IMC,2023,13
+https://github.com/google/tsunami-,404,ambiguous_multiple_targets,https://github.com/google/tsunami-security-scanner,No keys to the kingdom required_ a comprehensive investigation of missing authentication vulnerabilities in the wild,IMC,2022,14
+https://github.com/grg/parser-,404,unique_target_and_visible_anchor,https://github.com/grg/parser-gen,ParserHawk_ Hardware-aware parser generator using program synthesis,SIGCOMM,2025,14
+https://github.com/grg/parser-gen/blob/,404,no_longer_annotation_evidence,,,,,
+https://github.com/growtoups/A,404,unique_target_and_visible_anchor,https://github.com/growtoups/ASN_LIST,FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic,IMC,2025,13
+https://github.com/grpc-,404,unique_annotation_target,https://github.com/grpc-ecosystem/go-grpc-middleware,nsdi25-zhu,NSDI,2025,14
+https://github.com/grpc/grpc/tree/,404,unique_annotation_target,https://github.com/grpc/grpc/tree/master/src/core/ext/filters/client_channel/lb_policy/weighted_round_robin,nsdi24-wydrowski,NSDI,2024,14
+https://github.com/gsuareztangil/cryptomining-,404,unique_target_and_visible_anchor,https://github.com/gsuareztangil/cryptomining-malware,A First Look at the Crypto-Mining Malware Ecosystem_ A Decade of Unrestricted Wealth,IMC,2019,2
+https://github.com/gyglim/vi,404,no_longer_annotation_evidence,,,,,
+https://github.com/handshake-,404,unique_target_and_visible_anchor,https://github.com/handshake-org/hnsd/tree/b3c85c8f42cb1dd615df720e0e16a9f7a8de8fe2,A first look at the name resolution latency on handshake,IMC,2022,1
+https://github.com/hildensia/bayesian_,404,no_longer_annotation_evidence,,,,,
+https://github.com/hlei-ziyan/,404,unique_target_and_visible_anchor,https://github.com/hlei-ziyan/SPH3D-GCN,nsdi22-paper-zhang,NSDI,2022,14
+https://github.com/host-architecture/understanding-the-host-,404,unique_target_and_visible_anchor,https://github.com/host-architecture/understanding-the-host-network,Understanding the Host Network,SIGCOMM,2024,2
+https://github.com/hyperledger-,404,unique_target_and_visible_anchor,https://github.com/hyperledger-labs/private-data-objects,nsdi25-howard,NSDI,2025,16
+https://github.com/intel/Fle,404,unique_annotation_target,https://github.com/intel/FlexRAN/blob/08ddafedce6a1b5690221f881738bddaa7093588/README.md,nsdi25-kalia,NSDI,2025,15
+https://github.com/intel/userspace-,404,unique_annotation_target,https://github.com/intel/userspace-cni-network-plugin,"Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",IMC,2024,14
+https://github.com/internet-sicherheit/On-,404,unique_target_and_visible_anchor,https://github.com/internet-sicherheit/On-the-Similarity-of-Web-Measurements-Under-Different-Experimental-Setups/,On the Similarity of Web Measurements Under Different Experimental Setups,IMC,2023,3
+https://github.com/internet-sicherheit/On-the-Similarity-of-,404,unique_target_and_visible_anchor,https://github.com/internet-sicherheit/On-the-Similarity-of-Web-Measurements-Under-Different-Experimental-Setups/,On the Similarity of Web Measurements Under Different Experimental Setups,IMC,2023,3
+https://github.com/internetsys/community_,404,unique_annotation_target,https://github.com/internetsys/community_dictionary,Collecting Self-reported Semantics of BGP Communities and Investigating Their Consistency with Real-world Usage,IMC,2024,14
+https://github.com/ipfs-,404,ambiguous_multiple_targets,https://github.com/ipfs-shipyard/discussify-browser-extension,The Cloud Strikes Back_ Investigating the Decentralization of IPFS,IMC,2023,14
+https://github.com/jafingerhut/p4lang-tests/blob/master/v1,404,unique_annotation_target,https://github.com/jafingerhut/p4lang-tests/blob/master/v1.0.3/switch-2017-03-07/out1/switch-translated-to-p4-16.p4,ParserHawk_ Hardware-aware parser generator using program synthesis,SIGCOMM,2025,14
+https://github.com/jauderho/nts-,404,unique_target_and_visible_anchor,https://github.com/jauderho/nts-servers,Measuring the Time Source Vulnerabilities in the NTP Ecosystem,IMC,2025,13
+https://github.com/jcjohnson/cnn-,404,no_longer_annotation_evidence,,,,,
+https://github.com/jquery/jquery-,404,ambiguous_multiple_targets,https://github.com/jquery/jquery-migrate,A Longitudinal Study of Vulnerable Client-side Resources and Web Developers' Updating Behaviors,IMC,2023,15
+https://github.com/kastanakis/replicating-selective-a,404,unique_annotation_target,https://github.com/kastanakis/replicating-selective-announcements-inference,Replication_ 20 Years of Inferring Interdomain Routing Policies,IMC,2023,14
+https://github.com/kayousterhout/hadoop-common/tree/,404,no_longer_annotation_evidence,,,,,
+https://github.com/knix-,404,unique_target_and_visible_anchor,https://github.com/knix-microfunctions/knix/,nsdi23-yu,NSDI,2023,15
+https://github.com/kohler/click/blob/,404,unique_annotation_target,https://github.com/kohler/click/blob/master/conf/mazu-nat.click,nsdi18-poddar,NSDI,2018,16
+https://github.com/kosekmi/2022-imc-dns-,404,no_longer_annotation_evidence,,,,,
+https://github.com/langchain-,404,ambiguous_multiple_targets,https://github.com/langchain-ai/langchain,CacheGen_ KV Cache Compression and Streaming for Fast Large Language Model Serving,SIGCOMM,2024,14
+https://github.com/lemire/Code-used-on-Daniel-,404,no_longer_annotation_evidence,,,,,
+https://github.com/libjpeg-,404,unique_target_and_visible_anchor,https://github.com/libjpeg-turbo/libjpeg-turbo ,NeuroScaler_ neural video enhancement at scale,SIGCOMM,2022,12
+https://github.com/libp2p/hydra-,404,unique_target_and_visible_anchor,https://github.com/libp2p/hydra-booster,Design and evaluation of IPFS_ a storage layer for the decentralized web,SIGCOMM,2022,12
+https://github.com/linux,404,unique_target_and_visible_anchor,https://github.com/linux-rdma/qperf,nsdi25-kang,NSDI,2025,18
+https://github.com/linux-,404,ambiguous_multiple_targets,https://github.com/linux-rdma/perftest,nsdi22-paper-kong,NSDI,2022,16
+https://github.com/linux-rdm,404,ambiguous_multiple_targets,https://github.com/linux-rdma/rdma-core,nsdi23-liu-kefei,NSDI,2023,14
+https://github.com/linux-rdma/perfte,404,unique_target_and_visible_anchor,https://github.com/linux-rdma/perftest,nsdi25-liu-wei,NSDI,2025,15
+https://github.com/linux-rdma/rdma-core/blob/master/Doc,404,no_longer_annotation_evidence,,,,,
+https://github.com/liobaheimbach/Ethereum-,404,unique_annotation_target,https://github.com/liobaheimbach/Ethereum-s-Proposer-Builder-Separation-Promises-and-Realities ,Ethereum's Proposer-Builder Separation_ Promises and Realities,IMC,2023,12
+https://github.com/litespeedtech/lsqui,404,unique_target_and_visible_anchor,https://github.com/litespeedtech/lsquic,nsdi24-wang-chengke,NSDI,2024,15
+https://github.com/llm-platform-,404,unique_target_and_visible_anchor,https://github.com/llm-platform-security/gpt-data-exposure,An In-Depth Investigation of Data Collection in LLM App Ecosystems,IMC,2025,2
+https://github.com/llm-platform-secu,404,unique_target_and_visible_anchor,https://github.com/llm-platform-security/gpt-data-exposure,An In-Depth Investigation of Data Collection in LLM App Ecosystems,IMC,2025,2
+https://github.com/llvm/llvm-project-staging/commit/,404,ambiguous_multiple_targets,https://github.com/llvm/llvm-project-staging/commit/d77ae1552fc21a9f3877f3ed7e13d631f517c825,Synthesizing safe and efficient kernel extensions for packet processing,SIGCOMM,2021,13
+https://github.com/mami-,404,unique_target_and_visible_anchor,https://github.com/mami-project/three-bits-suffice,Three Bits Suffice_ Explicit Support for Passive Measurement of Internet Latency in QUIC and TCP,IMC,2018,2
+https://github.com/marten-,404,unique_target_and_visible_anchor,https://github.com/marten-seemann/qtls-go1-16/,It's over 9000_ analyzing early QUIC deployments with the standardization on the horizon,IMC,2021,4
+https://github.com/matiskay/html-,404,unique_target_and_visible_anchor,https://github.com/matiskay/html-similarity,A First Look at Related Website Sets,IMC,2024,4
+https://github.com/matrixssl/matrixssl,404,no_longer_annotation_evidence,,,,,
+https://github.com/mc2-pro,404,unique_annotation_target,https://github.com/mc2-project/secure-xgboost,nsdi23-jiang,NSDI,2023,15
+https://github.com/measurement-,404,unique_annotation_target,https://github.com/measurement-factory/ipv4-heatmap,DNS Observatory_ The Big Picture of the DNS,IMC,2019,14
+https://github.com/meetecho/janus-gateway/tree/master/h,404,unique_annotation_target,https://github.com/meetecho/janus-gateway/tree/master/html ,GSO-simulcast_ global stream orchestration in simulcast video conferencing systems,SIGCOMM,2022,14
+https://github.com/microsoft/Microsoft-Rocket-,404,no_longer_annotation_evidence,,,,,
+https://github.com/microsoft/azure-,404,unique_target_and_visible_anchor,https://github.com/microsoft/azure-privacy-sandbox-kms,nsdi25-howard,NSDI,2025,17
+https://github.com/microsoft/botbuilder-,404,ambiguous_multiple_targets,https://github.com/microsoft/botbuilder-dotnet,nsdi23-chen-yinfang,NSDI,2023,14
+https://github.com/microsoft/ebp,404,unique_target_and_visible_anchor,https://github.com/microsoft/ebpf-for-windows,nsdi24-zhou-yang,NSDI,2024,17
+https://github.com/miferrei/rmoc-,404,no_longer_annotation_evidence,,,,,
+https://github.com/mikewest/deprecating-,404,unique_annotation_target,https://github.com/mikewest/deprecating-document-domain/,HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML,IMC,2022,15
+https://github.com/mirage/mirage-,404,unique_target_and_visible_anchor,https://github.com/mirage/mirage-tcpip,nsdi18-poddar,NSDI,2018,16
+https://github.com/mitmproxy/mitmproxy/blob/main/examples/contrib/tls_,404,unique_target_and_visible_anchor,https://github.com/mitmproxy/mitmproxy/blob/main/examples/contrib/tls_passthrough.py,IoTLS_ understanding TLS usage in consumer IoT devices,IMC,2021,13
+https://github.com/miyurusankalpa/adblock-list-sri-,404,no_longer_annotation_evidence,,,,,
+https://github.com/mlperf/trainingresultsv0.6/tree/master/NVIDIA/,404,no_longer_annotation_evidence,,,,,
+https://github.com/mozilla-services/shavar-,404,unique_annotation_target,https://github.com/mozilla-services/shavar-prod-lists/blob/master/disconnect-entitylist.json,Measuring UID smuggling in the wild,IMC,2022,14
+https://github.com/mozilla/standards-,404,ambiguous_multiple_targets,https://github.com/mozilla/standards-positions/issues/622,A Permissions Odyssey_ A Systematic Study of Browser Permissions on Modern Websites,IMC,2025,13
+https://github.com/mozilla/standards-posit,404,unique_target_and_visible_anchor,https://github.com/mozilla/standards-positions/issues/601,HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML,IMC,2022,14
+https://github.com/msr-,404,unique_annotation_target,https://github.com/msr-fiddle/philly-traces,nsdi24-namyar-solving,NSDI,2024,14
+https://github.com/mssn/5GMeas-,404,unique_annotation_target,https://github.com/mssn/5GMeas-Dataset,An In-Depth Look into 5G ON-OFF Loops in the Wild,IMC,2025,14
+https://github.com/mukulhase/WebWhatsapp-,404,no_longer_annotation_evidence,,,,,
+https://github.com/musalbas/heartbleed-masstest/blob/,404,unique_target_and_visible_anchor,https://github.com/musalbas/heartbleed-masstest/blob/94cd9b6426311f0d20539e696496ed3d7bdd2a94/top1000.txt,The Matter of Heartbleed,IMC,2014,13
+https://github.com/n0b0dyCN/redis-rogue-,404,unique_annotation_target,https://github.com/n0b0dyCN/redis-rogue-server/blob/master/redis-rogue-server.py,Decoy Databases_ Analyzing Attacks on Public Facing Databases,IMC,2025,15
+https://github.com/naver/naveridlogin-sdk-,404,unique_target_and_visible_anchor,https://github.com/naver/naveridlogin-sdk-android/blob/master/Nid-OAuth/src/main/java/com/navercorp/nid/oauth/NidOAuthBehavior.kt,Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps,IMC,2024,14
+https://github.com/nec-,404,unique_target_and_visible_anchor,https://github.com/nec-research/n3ic-nsdi22,nsdi22-paper-siracusano,NSDI,2022,3
+https://github.com/nec-research/n3ic-,404,unique_annotation_target,https://github.com/nec-research/n3ic-nsdi22,Lightning_ A Reconfigurable Photonic-Electronic SmartNIC for Fast and Energy-Efficient Inference,SIGCOMM,2023,14
+https://github.com/netarchlab-savi/savi-floodlight,404,no_longer_annotation_evidence,,,,,
+https://github.com/netbox-,404,unique_annotation_target,https://github.com/netbox-community/devicetype-library,Fantastic Joules and Where to Find Them. Modeling and Optimizing Router Energy Demand,IMC,2025,12
+https://github.com/netlab-,404,unique_target_and_visible_anchor,https://github.com/netlab-wisconsin/LEED,"LEED_ A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs",SIGCOMM,2023,9
+https://github.com/netlab-wiscons,404,ambiguous_multiple_targets,https://github.com/netlab-wisconsin/rPCIeBench,nsdi24-hou,NSDI,2024,2
+https://github.com/netlab-wisconsin/Fli,404,unique_target_and_visible_anchor,https://github.com/netlab-wisconsin/Flint,nsdi25-jiang,NSDI,2025,2
+https://github.com/netsec-,404,ambiguous_multiple_targets,https://github.com/netsec-ethz/scion-apps/tree/master/bat,Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network,SIGCOMM,2025,19
+https://github.com/netsniff-ng/netsniff-,404,unique_target_and_visible_anchor,https://github.com/netsniff-ng/netsniff-ng,Characterizing the Security Facets of IoT Device Setup,IMC,2024,7
+https://github.com/network-policy-,404,no_longer_annotation_evidence,,,,,
+https://github.com/nextdns/cname-,404,unique_annotation_target,https://github.com/nextdns/cname-cloaking-blocklist,$CookieGuard_$ Characterizing and Isolating the First-Party Cookie Jar,IMC,2025,14
+https://github.com/nsg-,404,ambiguous_multiple_targets,https://github.com/nsg-ethz/autopower,Fantastic Joules and Where to Find Them. Modeling and Optimizing Router Energy Demand,IMC,2025,12
+https://github.com/nsg-ethz/packs,404,no_longer_annotation_evidence,,,,,
+https://github.com/nsnam/ns-,404,unique_target_and_visible_anchor,https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197,DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization,SIGCOMM,2023,3
+https://github.com/nus-sys/neobft-,404,unique_target_and_visible_anchor,https://github.com/nus-sys/neobft-artifact,NeoBFT_ Accelerating Byzantine Fault Tolerance Using Authenticated In-Network Ordering,SIGCOMM,2023,14
+https://github.com/nyu-mlab/iot-inspector-,404,unique_annotation_target,https://github.com/nyu-mlab/iot-inspector-client/wiki/Frequently-Asked-Questions,In the Room Where It Happens_ Characterizing Local Communication and Threats in Smart Homes,IMC,2023,14
+https://github.com/open-,404,ambiguous_multiple_targets,https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/4758,nsdi23-zhang-lei,NSDI,2023,16
+https://github.com/open-mpic/aws-lambda-,404,unique_annotation_target,https://github.com/open-mpic/aws-lambda-python/blob/main/config.example.yaml,A Framework to Evaluate MPIC Security using Real-World BGP Announcements,IMC,2025,7
+https://github.com/open-nfpsw/c_,404,unique_annotation_target,https://github.com/open-nfpsw/c_packetprocessing/tree/master,nsdi25-lin-jiaxin,NSDI,2025,16
+https://github.com/opencomputeproject/OC,404,unique_annotation_target,https://github.com/opencomputeproject/OCP-NET-Falcon,nsdi25-zhao-chenxingyu,NSDI,2025,14
+https://github.com/openssl/ope,404,ambiguous_multiple_targets,https://github.com/openssl/openssl/blob/fa338aa7cd1e893679c3e1c47465dcb11f90abfb/crypto/x509/v3_san.c,Mutual TLS in Practice_ A Deep Dive into Certificate Configurations and Privacy Issues,IMC,2024,14
+https://github.com/p4lan,404,ambiguous_multiple_targets,https://github.com/p4lang/behavioral-model,nsdi21-zhao,NSDI,2021,16
+https://github.com/p4lang/be,404,ambiguous_multiple_targets,https://github.com/p4lang/behavioral-model/pull/762,P4Testgen_ An Extensible Test Oracle For P4,SIGCOMM,2023,13
+https://github.com/p4lang/beha,404,ambiguous_multiple_targets,https://github.com/p4lang/behavioral-model/pull/762,P4Testgen_ An Extensible Test Oracle For P4,SIGCOMM,2023,13
+https://github.com/p4lang/behavioral-,404,ambiguous_multiple_targets,https://github.com/p4lang/behavioral-model/pull/762,P4Testgen_ An Extensible Test Oracle For P4,SIGCOMM,2023,13
+https://github.com/p4lang/p4,404,ambiguous_multiple_targets,https://github.com/p4lang/p4c,nsdi22-paper-xing,NSDI,2022,14
+https://github.com/p4lang/p4-,404,unique_target_and_visible_anchor,https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf,nsdi21-kannan,NSDI,2021,14
+https://github.com/p4lang/p4-applications/blob/master/docs/telemetry_,404,unique_annotation_target,https://github.com/p4lang/p4-applications/blob/master/docs/telemetry_report_latest.pdf,Direct Telemetry Access,SIGCOMM,2023,13
+https://github.com/p4lang/p4c/blob/master/p4include/v1model,404,unique_target_and_visible_anchor,https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4,Composing Dataplane Programs with μP4,SIGCOMM,2020,13
+https://github.com/p4lang/switch/blob/,404,unique_annotation_target,https://github.com/p4lang/switch/blob/\master/p4src/switch.p4,nsdi21-kannan,NSDI,2021,14
+https://github.com/p4lang/tutori,404,unique_target_and_visible_anchor,https://github.com/p4lang/tutorials,nsdi22-paper-wang_tao,NSDI,2022,14
+https://github.com/perfd/perfd/blob/master/apps/memcached/,404,no_longer_annotation_evidence,,,,,
+https://github.com/pietro-,404,unique_annotation_target,https://github.com/pietro-caragiulo/survey-DAC,Lightning_ A Reconfigurable Photonic-Electronic SmartNIC for Fast and Energy-Efficient Inference,SIGCOMM,2023,14
+https://github.com/pktgen/Pktgen-,404,unique_target_and_visible_anchor,https://github.com/pktgen/Pktgen-DPDK,nsdi24-pereira,NSDI,2024,17
+https://github.com/pragseclab/ens-,404,unique_annotation_target,https://github.com/pragseclab/ens-dropcatching,Panning for gold.eth_ Understanding and Analyzing ENS Domain Dropcatching,IMC,2024,7
+https://github.com/probe-,404,unique_target_and_visible_anchor,https://github.com/probe-lab/network-measurements/blob/master/results/rfm16-bitswap-discovery-effectiveness.md ,The Decentralization Dilemma_ Performance Trade-Offs in IPFS and Breakpoints,IMC,2025,14
+https://github.com/programmable-,404,ambiguous_multiple_targets,https://github.com/programmable-scheduling/pifo-compiler,nsdi19-stephens,NSDI,2019,14
+https://github.com/quic-,404,unique_target_and_visible_anchor,https://github.com/quic-go/quic-go,Does It Spin_ On the Adoption and Use of QUIC's Spin Bit,IMC,2023,7
+https://github.com/quicwg/base-,404,unique_annotation_target,https://github.com/quicwg/base-drafts/wiki/Implementations,Does It Spin_ On the Adoption and Use of QUIC's Spin Bit,IMC,2023,7
+https://github.com/quidsup/notrack,404,no_longer_annotation_evidence,,,,,
+https://github.com/ravinet/m,404,unique_target_and_visible_anchor,https://github.com/ravinet/mahimahi/tree/master/traces,nsdi24-cheng,NSDI,2024,14
+https://github.com/reportsmishing/Smish,404,unique_target_and_visible_anchor,https://github.com/reportsmishing/Smishing-Dataset-IMC25,Fishing for Smishing_ Understanding SMS Phishing Infrastructure and Strategies by Mining Public User Reports,IMC,2025,16
+https://github.com/riz333/lava_sigcomm,404,no_longer_annotation_evidence,,,,,
+https://github.com/rom1504/c,404,unique_annotation_target,https://github.com/rom1504/clip-retrieval,nsdi24-agarwal-shubham,NSDI,2024,14
+https://github.com/romain-,404,unique_annotation_target,https://github.com/romain-fontugne/BGPzombiesSSL/,A First Look into Long-lived BGP Zombies,IMC,2025,7
+https://github.com/rssac-caucus/RSSA,404,no_longer_annotation_evidence,,,,,
+https://github.com/saidjawad/iot-,404,unique_annotation_target,https://github.com/saidjawad/iot-backend,Deep dive into the IoT backend ecosystem,IMC,2022,15
+https://github.com/sapcc/vrops-,404,unique_target_and_visible_anchor,https://github.com/sapcc/vrops-exporter,The SAP Cloud Infrastructure Dataset_ A Reality Check of Scheduling and Placement of VMs in Cloud Computing,IMC,2025,14
+https://github.com/saschpe/android-,404,unique_annotation_target,https://github.com/saschpe/android-customtabs,Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps,IMC,2024,14
+https://github.com/sbaresearch/icmpv6-,404,unique_target_and_visible_anchor,https://github.com/sbaresearch/icmpv6-destination-reachable,Destination Reachable_ What ICMPv6 Error Messages Reveal About Their Sources,IMC,2024,1
+https://github.com/sbaresearch/router-,404,unique_target_and_visible_anchor,https://github.com/sbaresearch/router-lab,Destination Reachable_ What ICMPv6 Error Messages Reveal About Their Sources,IMC,2024,2
+https://github.com/scamsniffer/scam-,404,unique_annotation_target,https://github.com/scamsniffer/scam-database,Unmasking the Shadow Economy_ A Deep Dive into Drainer-as-a-Service Phishing on Ethereum,IMC,2025,13
+https://github.com/scionassociation/scion-,404,unique_target_and_visible_anchor,https://github.com/scionassociation/scion-caddy/,Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network,SIGCOMM,2025,20
+https://github.com/scionproto-,404,unique_target_and_visible_anchor,https://github.com/scionproto-contrib/jpan/,Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network,SIGCOMM,2025,16
+https://github.com/scrapinghub/adblockpa,404,unique_annotation_target,https://github.com/scrapinghub/adblockparser,$CookieGuard_$ Characterizing and Isolating the First-Party Cookie Jar,IMC,2025,13
+https://github.com/sftcd/nginx/tree/,404,unique_annotation_target,https://github.com/sftcd/nginx/tree/ECH-experimental,Exploring the Ecosystem of DNS HTTPS Resource Records_ An End-to-End Perspective,IMC,2024,14
+https://github.com/shrezaei/Semi-,404,unique_target_and_visible_anchor,https://github.com/shrezaei/Semi-supervised-Learning-QUIC-,Replication_ Contrastive Learning and Data Augmentation in Traffic Classification Using a Flowpic Input Representation,IMC,2023,13
+https://github.com/snort3/snort3/blob/,404,unique_annotation_target,https://github.com/snort3/snort3/blob/8f8e9cf28856359a1ef3081baa9240f90276f8d4/src/protocols/ssl.cc,Analyzing Compliance and Complications of Integrating Internationalized X.509 Certificates,IMC,2025,15
+https://github.com/sonic-,404,ambiguous_multiple_targets,https://github.com/sonic-net/DASH/blob/57e599c9d8e1f538ea01fad28781d8a0c2706ba5/dash-pipeline/bmv2/dash_parser.p4,ParserHawk_ Hardware-aware parser generator using program synthesis,SIGCOMM,2025,14
+https://github.com/sonic-net/sonic-,404,unique_annotation_target,https://github.com/sonic-net/sonic-pins/blob/main/sai_p4/instantiations/google/middleblock.p4,P4Testgen_ An Extensible Test Oracle For P4,SIGCOMM,2023,13
+https://github.com/spark-notebook/spark-,404,unique_annotation_target,https://github.com/spark-notebook/spark-notebook,No keys to the kingdom required_ a comprehensive investigation of missing authentication vulnerabilities in the wild,IMC,2022,12
+https://github.com/spdk/spdk/tree/master/examples/nvme/perf,404,no_longer_annotation_evidence,,,,,
+https://github.com/stanford-,404,ambiguous_multiple_targets,https://github.com/stanford-esrg/gps,Predicting IPv4 services across all ports,SIGCOMM,2022,6
+https://github.com/starlink-,404,no_longer_annotation_evidence,,,,,
+https://github.com/stellar/stellar-,404,unique_target_and_visible_anchor,https://github.com/stellar/stellar-protocol/blob/master/core/cap-0053.md,nsdi23-ramseyer,NSDI,2023,18
+https://github.com/synackpse/tls-,404,unique_annotation_target,https://github.com/synackpse/tls-fingerprinting,TLS Beyond the Browser_ Combining End Host and Network Data to Understand Application Behavior,IMC,2019,14
+https://github.com/syracuse-,404,unique_target_and_visible_anchor,https://github.com/syracuse-fullstacksecurity/Toposhot,TopoShot_ uncovering Ethereum's network topology leveraging replacement transactions,IMC,2021,3
+https://github.com/tbarbette/fastclick/tree/,404,ambiguous_multiple_targets,https://github.com/tbarbette/fastclick/tree/openbox,nsdi18-katsikas,NSDI,2018,15
+https://github.com/telekom-,404,unique_annotation_target,https://github.com/telekom-security/tpotce,Cloud Watching_ Understanding Attacks Against Cloud-Hosted Services,IMC,2023,12
+https://github.com/tesseract-,404,ambiguous_multiple_targets,https://github.com/tesseract-ocr/tesseract,Needle in a Haystack_ Tracking Down Elite Phishing Domains in the Wild,IMC,2018,14
+https://github.com/tfpauly/draft-happy-,404,unique_annotation_target,https://github.com/tfpauly/draft-happy-eyeballs-v3/blob/main/charter.md,Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations,IMC,2025,7
+https://github.com/theupdateframework/tuf/blob/,404,no_longer_annotation_evidence,,,,,
+https://github.com/tintinweb/smart-,404,unique_target_and_visible_anchor,https://github.com/tintinweb/smart-contract-sanctuary,Analyzing the Impact of Copying-and-Pasting Vulnerable Solidity Code Snippets from Question-and-Answer Websites,IMC,2024,14
+https://github.com/tkdang97/Cloudy-with-a-Chance-of-Short-,404,no_longer_annotation_evidence,,,,,
+https://github.com/tlaplus/Examples/tree/,404,unique_target_and_visible_anchor,https://github.com/tlaplus/Examples/tree/master/specifications/Paxos,nsdi25-howard,NSDI,2025,18
+https://github.com/topics/wallet-drainer,404,no_longer_annotation_evidence,,,,,
+https://github.com/torvalds/linux/blob/maste,404,unique_annotation_target,https://github.com/torvalds/linux/blob/master/drivers/idle/intel_idle.c,nsdi25-kalia,NSDI,2025,16
+https://github.com/torvalds/linux/blob/master/net/ipv4/tcp_cubic,404,unique_target_and_visible_anchor,https://github.com/torvalds/linux/blob/master/net/ipv4/tcp_cubic.c,"Model-based insights on the performance, fairness, and stability of BBR",IMC,2022,14
+https://github.com/torvalds/linux/blob/v4.18/kernel/bpf/verifier,404,ambiguous_multiple_targets,https://github.com/torvalds/linux/blob/v4.18/kernel/bpf/verifier.c#L1515,Synthesizing safe and efficient kernel extensions for packet processing,SIGCOMM,2021,13
+https://github.com/transys-,404,no_longer_annotation_evidence,,,,,
+https://github.com/tsingsee/EasyRTMP-Android,404,no_longer_annotation_evidence,,,,,
+https://github.com/ultimate-,404,no_longer_annotation_evidence,,,,,
+https://github.com/umlaeute/v4,404,unique_target_and_visible_anchor,https://github.com/umlaeute/v4l2loopback,nsdi25-kalia,NSDI,2025,14
+https://github.com/vPIFO-,404,unique_annotation_target,https://github.com/vPIFO-image/vPIFO,vPIFO_ Virtualized Packet Scheduler for Programmable Hierarchical Scheduling in High-Speed Networks,SIGCOMM,2024,2
+https://github.com/vigor-nf/vigor/tree/,404,unique_target_and_visible_anchor,https://github.com/vigor-nf/vigor/tree/master/libvig/verified,nsdi22-paper-iyer,NSDI,2022,16
+https://github.com/vishal1303/PIEO-,404,unique_annotation_target,https://github.com/vishal1303/PIEO-Scheduler,"Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",SIGCOMM,2024,13
+https://github.com/vultr/vultr-,404,unique_annotation_target,https://github.com/vultr/vultr-docs/tree/main/faq/as20473-bgp-customer-guide,"LACeS_ An Open, Fast, Responsible and Efficient Longitudinal Anycast Census System",IMC,2025,14
+https://github.com/w3c/webappsec-,404,ambiguous_multiple_targets,https://github.com/w3c/webappsec-permissions-policy/issues/502,A Permissions Odyssey_ A Systematic Study of Browser Permissions on Modern Websites,IMC,2025,13
+https://github.com/wangshicheng1225/Hawk,404,unique_annotation_target,https://github.com/wangshicheng1225/Hawkeye,Hawkeye_ Diagnosing RDMA Network Performance Anomalies with PFC Provenance,SIGCOMM,2025,16
+https://github.com/weavewo,404,unique_annotation_target,https://github.com/weaveworks/weave,"Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",IMC,2024,14
+https://github.com/yhzhang0128/archipelago-hotstuff,404,no_longer_annotation_evidence,,,,,
+https://github.com/yzzhn/certchain,404,unique_annotation_target,https://github.com/yzzhn/certchainvalidator ,Inside Certificate Chains Beyond Public Issuers_ Structure and Usage Analysis from a Campus Network,IMC,2025,6
+https://github.com/zackw/active-,404,unique_target_and_visible_anchor,https://github.com/zackw/active-geolocator,How to Catch when Proxies Lie_ Verifying the Physical Locations of Network Proxies with Active Geolocation,IMC,2018,2
+https://github.com/zakird/crux-,404,unique_target_and_visible_anchor,https://github.com/zakird/crux-top-lists,Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web,IMC,2025,7
+https://github.com/zapret-,404,unique_target_and_visible_anchor,https://github.com/zapret-info/z-i,TSPU_ Russia's decentralized censorship system,IMC,2022,13
+https://github.com/zavier-,404,no_longer_annotation_evidence,,,,,
+https://github.com/zhan6841/Ha,404,no_longer_annotation_evidence,,,,,
+https://github.com/zilliztec,404,unique_annotation_target,https://github.com/zilliztech/GPTCache,nsdi24-agarwal-shubham,NSDI,2024,14
+https://huggingface.co/s,404,unique_annotation_target,https://huggingface.co/sentence-transformers/all-mpnet-base-v2,Exploration of the Dynamics of Buy and Sale of Social Media Accounts,IMC,2025,14
+https://www.github.com/mipach/HBDetector,404,no_longer_annotation_evidence,,,,,
+https://www.kaggle.com/,404,ambiguous_multiple_targets,https://www.kaggle.com/docs/competitions,nsdi23-lai-fan,NSDI,2023,14
+https://www.kaggle.com/datas,404,unique_annotation_target,https://www.kaggle.com/datasets/ambityga/imagenet100,nsdi24-wang-hao,NSDI,2024,15
+https://www.kaggle.com/datasets/andrewmvd/,404,unique_annotation_target,https://www.kaggle.com/datasets/andrewmvd/animal-faces,Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks,SIGCOMM,2025,13
+https://www.kaggle.com/datasets/mfrye0/bigpicture-company-dataset,404,no_longer_annotation_evidence,,,,,
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud,404,no_longer_annotation_evidence,,,,,
+https://www.kaggle.com/datasets/peopledatalabssf/f,404,unique_annotation_target,https://www.kaggle.com/datasets/peopledatalabssf/free-7-million-company-dataset,Mutual TLS in Practice_ A Deep Dive into Certificate Configurations and Privacy Issues,IMC,2024,14
+https://www.kaggle.com/mlg-ulb/,404,no_longer_annotation_evidence,,,,,

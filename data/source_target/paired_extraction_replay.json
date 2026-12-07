@@ -1,0 +1,322 @@
+[
+  {
+    "sample_id": 1,
+    "original": "https://github.com/ethereum/wiki/wiki/libp2p-",
+    "target": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+    "pdf_sha256": "6fe165bfb6d3cab16fdc9e08c677c32ad0df4e2c8ed9ec4236b098ae7cf9ce7b",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 2,
+    "original": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+    "target": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+    "pdf_sha256": "6fe165bfb6d3cab16fdc9e08c677c32ad0df4e2c8ed9ec4236b098ae7cf9ce7b",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 3,
+    "original": "https://github.com/firecracker-",
+    "target": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+    "pdf_sha256": "80fa3c2e14daedb759ee6e451644ea436a42d5baa323addd05ca3011116f8260",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 4,
+    "original": "https://github.com/SIGCOMM22-",
+    "target": "https://github.com/SIGCOMM22-5GMobility/artifact",
+    "pdf_sha256": "c05b4fc1643a5b2f4cf134f01552795a106564dd19542d0a5fe03116b9c9e303",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": true
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 5,
+    "original": "https://github.com/WICG/origin-ag",
+    "target": "https://github.com/WICG/origin-agent-cluster",
+    "pdf_sha256": "40704d702ba7f3bb6b6203a8d242b267ee2eec154228253710a4e3d480d3612d",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 6,
+    "original": "https://github.com/Azure/azure-storage-",
+    "target": "https://github.com/Azure/azure-storage-fuse",
+    "pdf_sha256": "9e044790a0a95b07647097e9e34b40b3f9df952a0a879a857a2d302121dd6c8e",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 7,
+    "original": "https://github.com/linux-rdma/perfte",
+    "target": "https://github.com/linux-rdma/perftest",
+    "pdf_sha256": "dc5f679eb1eb05cc08a07d55109c18c08faa2c26bd22ec00d069b8e9d36c3f26",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 8,
+    "original": "https://github.com/netlab-",
+    "target": "https://github.com/netlab-wisconsin/LEED",
+    "pdf_sha256": "b30f2c3a79e385fd9f60217e5d69c47c20774e4bb3816e7a13410521855ea9d2",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 9,
+    "original": "https://github.com/litespeedtech/lsqui",
+    "target": "https://github.com/litespeedtech/lsquic",
+    "pdf_sha256": "d2d64aa4aeefcc6ace2ea48f747825ea30fcdbeaa86f76aaf4e97b47a009cbe1",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 10,
+    "original": "https://github.com/microsoft/azure-",
+    "target": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+    "pdf_sha256": "257eef8b8fb9e9266d488e47a5b90e3db5a5c6398d1be7527b5db8e494a0f9f7",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 11,
+    "original": "https://github.com/axboe/f",
+    "target": "https://github.com/axboe/fio",
+    "pdf_sha256": "197136c67245f1efe99e12e37db0e61d9a30b44898e9eb908a2d94b16a4ea949",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 12,
+    "original": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+    "target": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+    "pdf_sha256": "dc597401d599e224d7265ead22cde5203af0fc99e24534157b63d8739365a03d",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 13,
+    "original": "https://github.com/matiskay/html-",
+    "target": "https://github.com/matiskay/html-similarity",
+    "pdf_sha256": "227ab038e8d61ab4e90952e029e3daba18c424afe56b29001076576a1996b861",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 14,
+    "original": "https://github.com/tlaplus/Examples/tree/",
+    "target": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+    "pdf_sha256": "257eef8b8fb9e9266d488e47a5b90e3db5a5c6398d1be7527b5db8e494a0f9f7",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 15,
+    "original": "https://github.com/p4lang/p4-",
+    "target": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+    "pdf_sha256": "6c3f693199d38d01d403af0005ae2dcb44042f268da07c75bb675e09e9ec0132",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 16,
+    "original": "https://github.com/CongGro",
+    "target": "https://github.com/CongGroup/boomerang",
+    "pdf_sha256": "730e6a0efea5a9b51df586a55457329d4833a4c3b0f18e5be1614323645933cc",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 17,
+    "original": "https://github.com/ethereum/wiki/wiki/Proof-",
+    "target": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+    "pdf_sha256": "6fe165bfb6d3cab16fdc9e08c677c32ad0df4e2c8ed9ec4236b098ae7cf9ce7b",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 18,
+    "original": "https://github.com/nsnam/ns-",
+    "target": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+    "pdf_sha256": "4c68fe0016ef744d7c155b6abbcaf5ecd93344aa539b3deae6e636d249257a79",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": false
+      }
+    }
+  },
+  {
+    "sample_id": 19,
+    "original": "https://github.com/NU-",
+    "target": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+    "pdf_sha256": "772286a65b176a70c4a9a14c214009375ed1d8e580e8a91c0eb70511bba8d664",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": false,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": false,
+        "complete_target_produced": true
+      }
+    }
+  },
+  {
+    "sample_id": 20,
+    "original": "https://github.com/FudanSELab/train-",
+    "target": "https://github.com/FudanSELab/train-ticket/tree/master",
+    "pdf_sha256": "964f1bd22de99fc8725bcd3ea173db9d5535cb7a348e550376878e7ccea0cc3f",
+    "engines": {
+      "pymupdf": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      },
+      "poppler": {
+        "short_url_produced": true,
+        "complete_target_produced": false
+      }
+    }
+  }
+]

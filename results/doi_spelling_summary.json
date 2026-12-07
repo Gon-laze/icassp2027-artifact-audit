@@ -1,0 +1,55 @@
+{
+  "doi_spelling_targets_among_all_reference_entries": 0,
+  "methods": {
+    "LLM workflow": {
+      "candidates_after_doi_grouping": 15,
+      "original_candidates": 15,
+      "still_unmatched": 1,
+      "unmatched_at_url_level": 1
+    },
+    "URI-only control": {
+      "candidates_after_doi_grouping": 47,
+      "original_candidates": 47
+    },
+    "federer 2022": {
+      "attributed_background_or_documentation": 193,
+      "attributed_malformed_fragment": 33,
+      "candidates_after_doi_grouping": 592,
+      "original_candidates": 592,
+      "still_unmatched": 8,
+      "unmatched_at_url_level": 234
+    },
+    "host-agnostic PDF URI": {
+      "candidates_after_doi_grouping": 672,
+      "original_candidates": 672
+    },
+    "host-agnostic combined control": {
+      "candidates_after_doi_grouping": 964,
+      "original_candidates": 964,
+      "still_unmatched": 21,
+      "unmatched_at_url_level": 21
+    },
+    "host-agnostic text": {
+      "candidates_after_doi_grouping": 593,
+      "original_candidates": 593,
+      "still_unmatched": 2,
+      "unmatched_at_url_level": 2
+    },
+    "host-agnostic text + line repair": {
+      "candidates_after_doi_grouping": 739,
+      "original_candidates": 739,
+      "still_unmatched": 21,
+      "unmatched_at_url_level": 21
+    },
+    "mix workflow": {
+      "candidates_after_doi_grouping": 53,
+      "original_candidates": 53,
+      "still_unmatched": 1,
+      "unmatched_at_url_level": 1
+    },
+    "script workflow": {
+      "candidates_after_doi_grouping": 47,
+      "original_candidates": 47
+    }
+  }
+}

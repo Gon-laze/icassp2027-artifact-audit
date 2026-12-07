@@ -1,0 +1,11 @@
+venue,kind,n_pdfs,text_extraction_unknown,strict_k,strict_pct,strict_pct_if_all_unknown_match,strict_plus_3_k,strict_plus_3_pct,strict_plus_5_k,strict_plus_5_pct,parsed_host_k,parsed_host_pct
+IMC,demo,1,0,0,0.0,0.0,0,0.0,0,0.0,0,0.0
+IMC,full,285,4,186,65.263,66.667,219,76.842,221,77.544,186,65.263
+IMC,keynote,2,0,0,0.0,0.0,0,0.0,0,0.0,0,0.0
+IMC,poster,65,0,10,15.385,15.385,16,24.615,17,26.154,10,15.385
+IMC,short,23,0,15,65.217,65.217,16,69.565,16,69.565,14,60.87
+SIGCOMM,demo,13,0,4,30.769,30.769,4,30.769,4,30.769,4,30.769
+SIGCOMM,full,313,4,207,66.134,67.412,213,68.051,213,68.051,207,66.134
+SIGCOMM,poster,25,0,7,28.0,28.0,10,40.0,10,40.0,7,28.0
+SIGCOMM,short,15,0,4,26.667,26.667,6,40.0,6,40.0,4,26.667
+NSDI,full,427,0,286,66.979,66.979,293,68.618,293,68.618,286,66.979

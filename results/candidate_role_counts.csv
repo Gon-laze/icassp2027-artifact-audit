@@ -1,0 +1,72 @@
+method,category,n_candidate_pairs
+LLM workflow,author_confirmed,6
+LLM workflow,author_not_confirmed,1
+LLM workflow,third_party_software,3
+LLM workflow,unmatched_to_source_census,1
+LLM workflow,used_data_confirmed,3
+LLM workflow,used_data_not_confirmed,1
+script workflow,author_confirmed,8
+script workflow,author_not_confirmed,1
+script workflow,background_or_documentation,2
+script workflow,malformed_fragment,14
+script workflow,third_party_software,20
+script workflow,used_data_confirmed,2
+URI-only control,author_confirmed,9
+URI-only control,author_not_confirmed,1
+URI-only control,background_or_documentation,4
+URI-only control,malformed_fragment,1
+URI-only control,third_party_software,30
+URI-only control,used_data_confirmed,2
+mix workflow,author_confirmed,10
+mix workflow,author_not_confirmed,1
+mix workflow,background_or_documentation,4
+mix workflow,malformed_fragment,1
+mix workflow,third_party_software,30
+mix workflow,unmatched_to_source_census,1
+mix workflow,used_data_confirmed,5
+mix workflow,used_data_not_confirmed,1
+federer 2022,author_confirmed,9
+federer 2022,author_not_confirmed,1
+federer 2022,background_or_documentation,99
+federer 2022,invalid_url_string,2
+federer 2022,malformed_fragment,189
+federer 2022,service_or_infrastructure,5
+federer 2022,third_party_software,42
+federer 2022,unmatched_to_source_census,234
+federer 2022,used_data_confirmed,7
+federer 2022,used_data_not_confirmed,4
+host-agnostic text,author_confirmed,9
+host-agnostic text,author_not_confirmed,1
+host-agnostic text,background_or_documentation,280
+host-agnostic text,malformed_fragment,242
+host-agnostic text,service_or_infrastructure,5
+host-agnostic text,third_party_software,42
+host-agnostic text,unmatched_to_source_census,2
+host-agnostic text,used_data_confirmed,7
+host-agnostic text,used_data_not_confirmed,5
+host-agnostic text + line repair,author_confirmed,9
+host-agnostic text + line repair,author_not_confirmed,1
+host-agnostic text + line repair,background_or_documentation,396
+host-agnostic text + line repair,malformed_fragment,242
+host-agnostic text + line repair,service_or_infrastructure,5
+host-agnostic text + line repair,third_party_software,49
+host-agnostic text + line repair,unmatched_to_source_census,21
+host-agnostic text + line repair,used_data_confirmed,10
+host-agnostic text + line repair,used_data_not_confirmed,6
+host-agnostic PDF URI,author_confirmed,10
+host-agnostic PDF URI,author_not_confirmed,1
+host-agnostic PDF URI,background_or_documentation,582
+host-agnostic PDF URI,malformed_fragment,4
+host-agnostic PDF URI,service_or_infrastructure,4
+host-agnostic PDF URI,third_party_software,53
+host-agnostic PDF URI,used_data_confirmed,11
+host-agnostic PDF URI,used_data_not_confirmed,7
+host-agnostic combined control,author_confirmed,11
+host-agnostic combined control,author_not_confirmed,1
+host-agnostic combined control,background_or_documentation,609
+host-agnostic combined control,malformed_fragment,246
+host-agnostic combined control,service_or_infrastructure,5
+host-agnostic combined control,third_party_software,53
+host-agnostic combined control,unmatched_to_source_census,21
+host-agnostic combined control,used_data_confirmed,11
+host-agnostic combined control,used_data_not_confirmed,7

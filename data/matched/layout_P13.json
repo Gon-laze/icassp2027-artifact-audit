@@ -1,0 +1,35 @@
+{
+  "paper_id": "P13",
+  "visible_tokens": [
+    "http://aws.amazon.com/cloudwatch/.",
+    "http://www.gurobi.com.",
+    "https://doi.org/10.1145/3651890.3672244",
+    "https://github.com/p4lang/p4c.",
+    "https://www.barefootnetworks.com/",
+    "https://www.electronicdesign.com/technologies/embedded/article/21268245/",
+    "https://www.gurobi.com/documentation/9.",
+    "https://www.ibm.com/analytics/cplex-optimizer.",
+    "https://www.intel.com/content/www/us/en/products/network-io/",
+    "https://www.telecomtv.com/content/digital-platforms-services/data-center-"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 12,
+      "layout_line": 31,
+      "prefix": "https://www.electronicdesign.com/technologies/embedded/article/21268245/",
+      "next_token": "electronic-design-compact-128-core-cpu-elevates-efficiency-of-cloud-data-"
+    },
+    {
+      "page": 12,
+      "layout_line": 40,
+      "prefix": "https://www.barefootnetworks.com/",
+      "next_token": "technology/#tofino."
+    },
+    {
+      "page": 13,
+      "layout_line": 12,
+      "prefix": "https://www.telecomtv.com/content/digital-platforms-services/data-center-",
+      "next_token": "switch-silicon-developments-keep-the-market-future-proof-39271/."
+    }
+  ]
+}

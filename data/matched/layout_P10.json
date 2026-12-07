@@ -1,0 +1,164 @@
+{
+  "paper_id": "P10",
+  "visible_tokens": [
+    "https://doi.",
+    "https://doi.org/10.",
+    "https://doi.org/10.1016/j.comnet.2021.108323",
+    "https://doi.org/10.1016/j.jalgor.2003.12.001",
+    "https://doi.org/10.1016/j.jnca.2022.103561",
+    "https://doi.org/10.1109/FCCM48280.2020.00015",
+    "https://doi.org/10.1109/MM.2014.61",
+    "https://doi.org/10.1109/TNET.2022.",
+    "https://doi.org/10.1109/TPDS.2021.3136575",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/2070562.2070569",
+    "https://doi.org/10.1145/2486001.2486011",
+    "https://doi.org/10.1145/2934872.2934906",
+    "https://doi.org/10.1145/2999572.2999607",
+    "https://doi.org/10.1145/3050220.3063772",
+    "https://doi.org/10.1145/3318464.3389698",
+    "https://doi.org/10.1145/3359989.3365408",
+    "https://doi.org/10.1145/3457175.3457178",
+    "https://doi.org/10.1145/3603269.3604835",
+    "https://doi.org/10.1145/3651890.3672230",
+    "https://github.com/",
+    "https://github.com/P4runpro/",
+    "https://github.com/Z3Prover/z3.",
+    "https://github.com/appneta/tcpreplay.",
+    "https://github.com/dabeaz/ply.",
+    "https://github.com/netx-repo/",
+    "https://github.com/p4lang/p4c.",
+    "https://github.com/p4lang/tutorials.",
+    "https://github.com/the-tcpdump-group/libpcap.",
+    "https://p4.org.",
+    "https://riscv.org.",
+    "https://trex-tgn.cisco.com.",
+    "https://www.intel.com/content/www/us/en/products/details/",
+    "https://www.intel.com/content/www/us/en/products/details/network-",
+    "https://www.usenix.",
+    "https://www.usenix.org/",
+    "https://www.usenix.org/conference/",
+    "https://www.usenix.org/conference/nsdi22/presentation/",
+    "https://www.usenix.org/conference/nsdi23/presentation/qiu",
+    "https://www.usenix.org/conference/nsdi24/presentation/gao-jiaqi",
+    "https://www.usenix.org/conference/nsdi24/presentation/khashab",
+    "www.intel.com/content/www/us/en/products/network-io/programmable-",
+    "www.usenix.org/conference/nsdi22/presentation/hogan"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 7,
+      "prefix": "https://www.intel.com/content/www/us/en/products/details/",
+      "next_token": "network-io/intelligent-fabric-processors/p4-insight.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 11,
+      "prefix": "https://github.com/P4runpro/",
+      "next_token": "P4runpro."
+    },
+    {
+      "page": 13,
+      "layout_line": 20,
+      "prefix": "https://www.usenix.org/conference/nsdi22/presentation/",
+      "next_token": "addanki"
+    },
+    {
+      "page": 13,
+      "layout_line": 26,
+      "prefix": "https://www.usenix.org/conference/",
+      "next_token": "nsdi20/presentation/barbette"
+    },
+    {
+      "page": 13,
+      "layout_line": 40,
+      "prefix": "www.intel.com/content/www/us/en/products/network-io/programmable-",
+      "next_token": "ethernet-switch/tofino-series/tofino.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 43,
+      "prefix": "https://www.intel.com/content/www/us/en/products/details/network-",
+      "next_token": "io/intelligent-fabric-processors/tofino-2.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 45,
+      "prefix": "https://github.com/netx-repo/",
+      "next_token": "netcache-p4."
+    },
+    {
+      "page": 13,
+      "layout_line": 47,
+      "prefix": "https://github.com/",
+      "next_token": "Princeton-Cabernet/p4-projects/tree/master/HyperLogLog-tofino."
+    },
+    {
+      "page": 13,
+      "layout_line": 60,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3098822.3098823"
+    },
+    {
+      "page": 13,
+      "layout_line": 68,
+      "prefix": "https://www.usenix.org/",
+      "next_token": "conference/nsdi21/presentation/lao"
+    },
+    {
+      "page": 13,
+      "layout_line": 69,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3603269.3604864"
+    },
+    {
+      "page": 13,
+      "layout_line": 75,
+      "prefix": "https://www.usenix.org/conference/nsdi22/presentation/",
+      "next_token": "feng"
+    },
+    {
+      "page": 14,
+      "layout_line": 4,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3230543.3230552"
+    },
+    {
+      "page": 14,
+      "layout_line": 21,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3452296.3472889"
+    },
+    {
+      "page": 14,
+      "layout_line": 21,
+      "prefix": "https://www.usenix.org/conference/",
+      "next_token": "nsdi21/presentation/zhao"
+    },
+    {
+      "page": 14,
+      "layout_line": 34,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "2342356.2342427"
+    },
+    {
+      "page": 14,
+      "layout_line": 41,
+      "prefix": "https://www.usenix.org/conference/",
+      "next_token": "nsdi22/presentation/zhu"
+    },
+    {
+      "page": 14,
+      "layout_line": 45,
+      "prefix": "https://www.usenix.org/conference/",
+      "next_token": "nsdi21/presentation/sapio"
+    },
+    {
+      "page": 14,
+      "layout_line": 60,
+      "prefix": "https://www.usenix.org/",
+      "next_token": "conference/nsdi22/presentation/wang-tao"
+    }
+  ]
+}

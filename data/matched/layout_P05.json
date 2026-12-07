@@ -1,0 +1,122 @@
+{
+  "paper_id": "P05",
+  "visible_tokens": [
+    "https://5g-tools.com/5g-nr-throughput-",
+    "https://5gstore.com/blog/2021/04/08/",
+    "https://aws.amazon.com/",
+    "https://azure.microsoft.com/en-us/",
+    "https://bitmovin.com/mpeg-dash-hls-segment-length/",
+    "https://cloud.google.com",
+    "https://doi.org/10.1109/TMM.2021.3079288",
+    "https://doi.org/10.114",
+    "https://doi.org/10.1145/3339825.3394",
+    "https://doi.org/10.1145/3387514.3405882",
+    "https://doi.org/10.1145/3477086.3480",
+    "https://doi.org/10.1145/35",
+    "https://doi.org/10.1145/3523230.",
+    "https://doi.org/10.1145/3544216.3544217",
+    "https://doi.org/10.1145/3618257.3624814",
+    "https://doi.org/10.1145/3651890.3672250",
+    "https://doi.org/10.1145/3651890.3672269",
+    "https://en.wikipedia",
+    "https://en.wikipedia.org/wiki/Bounded_variation",
+    "https://git2.networks.imde",
+    "https://github.c",
+    "https://github.com/Dash-Industry-",
+    "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+    "https://github.com/SIGCOMM24-5GinMidBands/artifacts.",
+    "https://gyokovsolutions.com/g-nettrack/.",
+    "https://signalsresearch.com/issue/srgs-",
+    "https://software.es.net/iperf/.",
+    "https://spectrum.ieee.org/5g-rollout-disappointments",
+    "https://telecoms.com/483122/infographic-who-are-the-mno-market-",
+    "https://www.accuver.com/sub/products/view.php?idx=6&",
+    "https://www.etsi.org/d",
+    "https://www.etsi.org/deliver/etsi_ts/13810",
+    "https://www.etsi.org/deliver/etsi_ts/138200_138299/1",
+    "https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/16",
+    "https://www.etsi.org/deliver/etsi_ts/138200_138299/138214/16",
+    "https://www.forbes.com/sites/forbestechcouncil/2022/02/17/the-reality-",
+    "https://www.forbes.com/sites/tmobile/2021/04/20/why-mid-band-spectrum-is-",
+    "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5",
+    "https://www.li",
+    "https://www.luxcarta.com/blog/rf-planning/mmwave-5g/.",
+    "https://www.mwcbarcelona.com",
+    "https://www.nperf.com/en/map/5g",
+    "https://www.speedtest.net/.",
+    "https://www.t-mobile.com/news/network/t-mobile-",
+    "https://www.verizon.com/about/news/customers-chicago-and-minneapolis-",
+    "www.etsi.org/deliver/etsi_ts/138100_138199/13810102/15.04.00_60/ts_13810",
+    "www.fiercewireless.com/tech/att-dials-5g-sa-uplink-2-carrier-aggregation",
+    "www.lightreading.com/5g/how-and-why-t-mobile-sidestepped-mmwave-",
+    "www.statista.com/statistics/199359/market-share-of-wireless-carriers-in-"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 9,
+      "prefix": "https://www.forbes.com/sites/tmobile/2021/04/20/why-mid-band-spectrum-is-",
+      "next_token": "the-5g-sweet-spot/."
+    },
+    {
+      "page": 13,
+      "layout_line": 10,
+      "prefix": "https://5g-tools.com/5g-nr-throughput-",
+      "next_token": "calculator/"
+    },
+    {
+      "page": 13,
+      "layout_line": 13,
+      "prefix": "https://www.verizon.com/about/news/customers-chicago-and-minneapolis-",
+      "next_token": "are-first-world-get-5g-enabled-smartphones-connected-5g"
+    },
+    {
+      "page": 13,
+      "layout_line": 31,
+      "prefix": "https://signalsresearch.com/issue/srgs-",
+      "next_token": "super-bowl-scouting-report-of-lte-and-5g-cellular-capacity/"
+    },
+    {
+      "page": 13,
+      "layout_line": 36,
+      "prefix": "https://www.forbes.com/sites/forbestechcouncil/2022/02/17/the-reality-",
+      "next_token": "of-5g-in-the-us-and-what-needs-to-be-done."
+    },
+    {
+      "page": 13,
+      "layout_line": 58,
+      "prefix": "www.lightreading.com/5g/how-and-why-t-mobile-sidestepped-mmwave-",
+      "next_token": "5g/d/d-id/773678."
+    },
+    {
+      "page": 13,
+      "layout_line": 60,
+      "prefix": "https://github.com/Dash-Industry-",
+      "next_token": "Forum/dash.js"
+    },
+    {
+      "page": 13,
+      "layout_line": 63,
+      "prefix": "https://telecoms.com/483122/infographic-who-are-the-mno-market-",
+      "next_token": "share-leaders-in-europe/"
+    },
+    {
+      "page": 13,
+      "layout_line": 64,
+      "prefix": "https://5gstore.com/blog/2021/04/08/",
+      "next_token": "understanding-rssi-rsrp-and-rsrq/"
+    },
+    {
+      "page": 14,
+      "layout_line": 5,
+      "prefix": "www.statista.com/statistics/199359/market-share-of-wireless-carriers-in-",
+      "next_token": "the-us-by-subscriptions/"
+    },
+    {
+      "page": 14,
+      "layout_line": 101,
+      "prefix": "https://www.t-mobile.com/news/network/t-mobile-",
+      "next_token": "supercharges-5g-standalone-uplink-speeds-with-carrier-aggregation-first"
+    }
+  ]
+}

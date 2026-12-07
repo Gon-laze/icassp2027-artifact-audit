@@ -1,0 +1,24 @@
+{
+  "paper_id": "P18",
+  "visible_tokens": [
+    "https://doi.org/10.1109/LCN.2014.6925770",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3651890.3672234",
+    "https://doi.org/10.17487/RFC3390",
+    "https://doi.org/10.17487/RFC4782",
+    "https://doi.org/10.17487/RFC5166",
+    "https://doi.org/10.17487/RFC6928",
+    "https://doi.org/10.17487/RFC8290",
+    "https://doi.org/10.17487/RFC9406",
+    "https://doi.org/10.17487/RFC9438",
+    "https://github.com/SUSSdeveloper/SUSS."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 1,
+      "layout_line": 78,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3651890.3672234"
+    }
+  ]
+}

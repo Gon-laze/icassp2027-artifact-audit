@@ -1,0 +1,83 @@
+{
+  "paper_id": "P15",
+  "visible_tokens": [
+    "https://docs.nvidia.com/https:/docs.",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3651890.3672214",
+    "https://eda.ncsu.edu/freepdk/",
+    "https://nplang.org/.",
+    "https://riscv.org/wp-content/uploads/2019/06/riscv-spec.pdf.",
+    "https://ultraethernet.org/.",
+    "https://www.amd.com/en/accelerators/pensando.",
+    "https://www.broadcom.com/products/",
+    "https://www.cisco.com/c/en/us/solutions/silicon-",
+    "https://www.intel.com/content/www/us/en/products/",
+    "https://www.marvell.com/content/",
+    "https://www.nvidia.",
+    "https://www.nvidia.com/en-us/networking/",
+    "https://www.synopsys.com/",
+    "www.intel.com/content/www/us/en/collections/products/ethernet/multi-"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 1,
+      "layout_line": 21,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3651890.3672214"
+    },
+    {
+      "page": 13,
+      "layout_line": 30,
+      "prefix": "https://www.marvell.com/content/",
+      "next_token": "dam/marvell/en/public-collateral/embedded-processors/marvell-liquidio-III-"
+    },
+    {
+      "page": 13,
+      "layout_line": 31,
+      "prefix": "https://www.broadcom.com/products/",
+      "next_token": "ethernet-connectivity/switching/strataxgs/bcm56880-series."
+    },
+    {
+      "page": 13,
+      "layout_line": 38,
+      "prefix": "https://www.cisco.com/c/en/us/solutions/silicon-",
+      "next_token": "one.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 42,
+      "prefix": "https://www.nvidia.com/en-us/networking/",
+      "next_token": "products/ethernet/."
+    },
+    {
+      "page": 13,
+      "layout_line": 43,
+      "prefix": "www.intel.com/content/www/us/en/collections/products/ethernet/multi-",
+      "next_token": "host-controllers/fm6000-controllers.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 57,
+      "prefix": "https://www.intel.com/content/www/us/en/products/",
+      "next_token": "details/network-io/ipu.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 59,
+      "prefix": "https://www.intel.com/content/www/us/en/products/",
+      "next_token": "details/network-io/intelligent-fabric-processors/tofino-2.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 75,
+      "prefix": "https://www.synopsys.com/",
+      "next_token": "implementation-and-signoff/rtl-synthesis-test/dc-ultra.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 78,
+      "prefix": "https://eda.ncsu.edu/freepdk/",
+      "next_token": "freepdk45/."
+    }
+  ]
+}

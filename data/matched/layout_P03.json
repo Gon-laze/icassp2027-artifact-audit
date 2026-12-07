@@ -1,0 +1,64 @@
+{
+  "paper_id": "P03",
+  "visible_tokens": [
+    "https://aws.amazon.com/vpc.",
+    "https://azure.microsoft.com/en-us/",
+    "https://cloud.google.com/containers.",
+    "https://cloud.google.com/vpc.",
+    "https://doi.org/10.",
+    "https://doi.org/10.1145/3229584.3229586",
+    "https://doi.org/10.1145/3651890.3672213",
+    "https://doi.org/10.17487/RFC1853",
+    "https://doi.org/10.17487/RFC2992",
+    "https://doi.org/10.17487/RFC8926",
+    "https://doi.org/10.17487/RFC9000",
+    "https://doi.org/10.17487/RFC9002",
+    "https://dropbox.tech/infrastructure/boosting-dropbox-upload-speed.",
+    "https://github.com/acsl-technion/SwitchV2P.",
+    "https://gvisor.dev/blog/2021/08/31/gvisor-rack/.",
+    "https://staging.",
+    "https://techcommunity.microsoft.com/t5/networking-blog/algorithmic-",
+    "https://www.cisco.com/",
+    "https://www.intel.com/content/www/us/en/products/",
+    "https://www.kernel.org/doc/",
+    "https://www.nsnam.org/."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 6,
+      "prefix": "https://www.intel.com/content/www/us/en/products/",
+      "next_token": "network-io/programmable-ethernet-switch/p4-suite/p4-studio.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 8,
+      "prefix": "https://www.intel.com/content/www/us/en/products/",
+      "next_token": "network-io/programmable-ethernet-switch/tofino-series/tofino.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 28,
+      "prefix": "https://www.cisco.com/",
+      "next_token": "c/en/us/solutions/collateral/data-center-virtualization/application-centric-"
+    },
+    {
+      "page": 13,
+      "layout_line": 67,
+      "prefix": "https://techcommunity.microsoft.com/t5/networking-blog/algorithmic-",
+      "next_token": "improvements-boost-tcp-performance-on-the-internet/ba-p/2347061."
+    },
+    {
+      "page": 13,
+      "layout_line": 69,
+      "prefix": "https://azure.microsoft.com/en-us/",
+      "next_token": "products/virtual-network."
+    },
+    {
+      "page": 14,
+      "layout_line": 21,
+      "prefix": "https://www.kernel.org/doc/",
+      "next_token": "Documentation/networking/ip-sysctl.txt."
+    }
+  ]
+}

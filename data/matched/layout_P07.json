@@ -1,0 +1,93 @@
+{
+  "paper_id": "P07",
+  "visible_tokens": [
+    "http://http2.github.io/compression-spec/compression-",
+    "http://lightstep.com/",
+    "http://www.deeplearningbook.org.",
+    "https://blog.postman.com/what-is-an-",
+    "https://cloud.google.com/kubernetes-",
+    "https://docs.oracle.com/en-us/iaas/Content/Functions/Tasks/",
+    "https://docs.px.dev/.",
+    "https://docs.python.org/3/library/http.client.html.",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3651890.3672254",
+    "https://en.wikipedia.org/wiki/",
+    "https://en.wikipedia.org/wiki/P-value#Usage",
+    "https://github.com/Gurobi.",
+    "https://github.com/algun/jaeger-nodejs-example",
+    "https://github.com/alibaba/clusterdata",
+    "https://github.com/giltene/wrk2",
+    "https://github.com/kubernetes/autoscaler/issues/4016.",
+    "https://grpc.io/.",
+    "https://http2.github.io/.",
+    "https://istio.io",
+    "https://kubernetes.io/",
+    "https://nodejs.org/.",
+    "https://opentelemetry.io/.",
+    "https://opentelemetry.io/docs/concepts/",
+    "https://scikit-learn.org/stable/modules/",
+    "https://thrift.apache.org/.",
+    "https://www.datadoghq.com/.",
+    "https://www.docker.com/",
+    "https://www.dynatrace.com/.",
+    "https://www.ibm.com/cloud/instana.",
+    "https://www.jaegertracing.io/.",
+    "https://zipkin.io/."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 10,
+      "prefix": "http://http2.github.io/compression-spec/compression-",
+      "next_token": "spec.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 23,
+      "prefix": "https://opentelemetry.io/docs/concepts/",
+      "next_token": "sampling/#head-sampling."
+    },
+    {
+      "page": 13,
+      "layout_line": 26,
+      "prefix": "https://docs.oracle.com/en-us/iaas/Content/Functions/Tasks/",
+      "next_token": "functionstracing.htm"
+    },
+    {
+      "page": 13,
+      "layout_line": 29,
+      "prefix": "https://en.wikipedia.org/wiki/",
+      "next_token": "Pearson_correlation_coefficient"
+    },
+    {
+      "page": 13,
+      "layout_line": 37,
+      "prefix": "https://scikit-learn.org/stable/modules/",
+      "next_token": "mixture.html#expectation-maximization."
+    },
+    {
+      "page": 13,
+      "layout_line": 39,
+      "prefix": "https://scikit-learn.org/stable/modules/",
+      "next_token": "mixture.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 56,
+      "prefix": "https://blog.postman.com/what-is-an-",
+      "next_token": "api-endpoint/"
+    },
+    {
+      "page": 13,
+      "layout_line": 60,
+      "prefix": "https://en.wikipedia.org/wiki/",
+      "next_token": "Bayesian_information_criterion."
+    },
+    {
+      "page": 13,
+      "layout_line": 75,
+      "prefix": "https://en.wikipedia.org/wiki/",
+      "next_token": "Student%27s_t-test#Independent_two-sample_t-test"
+    }
+  ]
+}

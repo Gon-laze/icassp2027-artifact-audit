@@ -1,0 +1,2753 @@
+{
+  "methods": [
+    {
+      "paper_id": "P01",
+      "imc_v6": [
+        "https://github.com/SIGCOMM24-5G-CA/artifact"
+      ],
+      "saved_llm": [
+        "https://github.com/SIGCOMM24-5G-CA/artifact"
+      ],
+      "imc_uri_control": [
+        "https://github.com/SIGCOMM24-5G-CA/artifact"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3339825",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3387514.3405882",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3477086",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3544216.3544217",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3618257.3624814",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3651890",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://doi.org/10.1145/3651890.3672250",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+          "url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P02",
+      "imc_v6": [
+        "https://github.com/ArchieGertsman/spark-sched-sim/tree/main/models/decima",
+        "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/",
+        "https://github.com/duowuyms/NetLLM"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/ArchieGertsman/spark-sched-sim",
+        "https://github.com/ArchieGertsman/spark-sched-sim/tree/main/models/decima",
+        "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/mahimahi_new_best_models/ADR_model",
+        "https://github.com/duowuyms/NetLLM"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "NetLLM_ Adapting Large Language Models for Networking",
+          "url": "https://doi.org/10.1145/3651890.3672268",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "NetLLM_ Adapting Large Language Models for Networking",
+          "url": "https://github.com/ArchieGertsman/spark-sched-sim/tree/main/models/decima",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "NetLLM_ Adapting Large Language Models for Networking",
+          "url": "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "NetLLM_ Adapting Large Language Models for Networking",
+          "url": "https://github.com/duowuyms/NetLLM",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/",
+          "exact_annotation_target": "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/mahimahi_new_best_models/ADR_model"
+        }
+      ]
+    },
+    {
+      "paper_id": "P03",
+      "imc_v6": [
+        "https://github.com/acsl-technion/SwitchV2P"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/acsl-technion/SwitchV2P"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.1145/3229584.3229586",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.1145/3651890.3672213",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.17487/RFC1853",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.17487/RFC2992",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.17487/RFC8926",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.17487/RFC9000",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://doi.org/10.17487/RFC9002",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "In-Network Address Caching for Virtual Networks",
+          "url": "https://github.com/acsl-technion/SwitchV2P",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P04",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "The Efficacy of the Connect America Fund in Addressing US Internet Access Inequities",
+          "url": "https://doi.org/10.1145/3651890.3672272",
+          "tags": "doi",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P05",
+      "imc_v6": [
+        "https://github.com/Dash-Industry-",
+        "https://github.com/SIGCOMM24-5GinMidBands/artifacts"
+      ],
+      "saved_llm": [
+        "https://github.com/SIGCOMM24-5GinMidBands/artifacts."
+      ],
+      "imc_uri_control": [
+        "https://github.com/Dash-Industry-Forum/dash.js",
+        "https://github.com/SIGCOMM24-5GinMidBands/artifacts"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1109/TMM.2021.3079288",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3339825.3394",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3387514.3405882",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3477086.3480",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/35",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3523230",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3544216.3544217",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3618257.3624814",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3651890.3672250",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://doi.org/10.1145/3651890.3672269",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://github.com/Dash-Industry-",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+          "url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/Dash-Industry-",
+          "exact_annotation_target": "https://github.com/Dash-Industry-Forum/dash.js"
+        }
+      ]
+    },
+    {
+      "paper_id": "P06",
+      "imc_v6": [
+        "https://github.com/CCX-Stingray/Getting-",
+        "https://github.com/Mellanox/sockperf",
+        "https://github.com/NetSys/"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/CCX-Stingray/Getting-Started",
+        "https://github.com/Mellanox/sockperf",
+        "https://github.com/NetSys/bess"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1016/j.comnet.2018.11.033",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1109/ANCS.2013.6665175",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1109/MICRO.2016.7783710",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1109/MM.2020.3016891",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1109/NFV-SDN.2015.7387411",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/1400097",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/2254756.2254766",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/2829988.2787472",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/2872362.2872367",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/2934872.2934891",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3050220.3060609",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3289602.3293924",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3387514.3405851",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3452296.3472914",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3544216.3544226",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3544216.3544227",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3544216.3544238",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3603269.3604859",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.1145/3651890.3672224",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.17487/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://doi.org/10.17487/RFC1885",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://github.com/CCX-Stingray/Getting-",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://github.com/Mellanox/sockperf",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+          "url": "https://github.com/NetSys/",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/CCX-Stingray/Getting-",
+          "exact_annotation_target": "https://github.com/CCX-Stingray/Getting-Started"
+        },
+        {
+          "prefix": "https://github.com/NetSys/",
+          "exact_annotation_target": "https://github.com/NetSys/bess"
+        }
+      ]
+    },
+    {
+      "paper_id": "P07",
+      "imc_v6": [
+        "https://github.com/Gurobi",
+        "https://github.com/algun/jaeger-nodejs-example",
+        "https://github.com/alibaba/clusterdata",
+        "https://github.com/giltene/wrk2",
+        "https://github.com/kubernetes/autoscaler/issues/4016"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/Gurobi",
+        "https://github.com/algun/jaeger-nodejs-example",
+        "https://github.com/alibaba/clusterdata",
+        "https://github.com/giltene/wrk2",
+        "https://github.com/kubernetes/autoscaler/issues/4016"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://doi.org/10.1145/3651890.3672254",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://github.com/Gurobi",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://github.com/algun/jaeger-nodejs-example",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://github.com/alibaba/clusterdata",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://github.com/giltene/wrk2",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "TraceWeaver_ Distributed Request Tracing for Microservices Without Application Modification",
+          "url": "https://github.com/kubernetes/autoscaler/issues/4016",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P08",
+      "imc_v6": [
+        "https://github.com/inet-tub/ns3-datacenter"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/inet-tub/ns3-datacenter"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1007/s10994-021-",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1109/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3387514.3405894",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3517745.3561430",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3544216",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3544216.3544251",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3603269.3604827",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3626111.3628196",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://doi.org/10.1145/3651890.3672225",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Zoom2Net_ Constrained Network Telemetry Imputation",
+          "url": "https://github.com/inet-tub/ns3-datacenter",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P09",
+      "imc_v6": [
+        "https://github.com/Mellanox/mlnx-",
+        "https://github.com/gengyl08/SENIC",
+        "https://github.com/linux-rdma/perftest/",
+        "https://github.com/vishal1303/PIEO-"
+      ],
+      "saved_llm": [
+        "https://github.com/vishal1303/PIEO-Scheduler.",
+        "https://github.com/gengyl08/SENIC.",
+        "https://github.com/linux-rdma/perftest/",
+        "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-center/documents/datasheet-nvidia-bluefield-3-dpu.pdf"
+      ],
+      "imc_uri_control": [
+        "https://github.com/Mellanox/mlnx-tools",
+        "https://github.com/gengyl08/SENIC",
+        "https://github.com/linux-rdma/perftest/",
+        "https://github.com/vishal1303/PIEO-Scheduler"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+          "url": "https://doi.org/10.1145/3651890.3672215",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+          "url": "https://github.com/Mellanox/mlnx-",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+          "url": "https://github.com/gengyl08/SENIC",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+          "url": "https://github.com/linux-rdma/perftest/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+          "url": "https://github.com/vishal1303/PIEO-",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/Mellanox/mlnx-",
+          "exact_annotation_target": "https://github.com/Mellanox/mlnx-tools"
+        },
+        {
+          "prefix": "https://github.com/vishal1303/PIEO-",
+          "exact_annotation_target": "https://github.com/vishal1303/PIEO-Scheduler"
+        }
+      ]
+    },
+    {
+      "paper_id": "P10",
+      "imc_v6": [
+        "https://github.com/",
+        "https://github.com/P4runpro/",
+        "https://github.com/Z3Prover/z3",
+        "https://github.com/appneta/tcpreplay",
+        "https://github.com/dabeaz/ply",
+        "https://github.com/netx-repo/",
+        "https://github.com/p4lang/p4c",
+        "https://github.com/p4lang/tutorials",
+        "https://github.com/the-tcpdump-group/libpcap"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/",
+        "https://github.com/P4runpro/P4runpro",
+        "https://github.com/Princeton-Cabernet/p4-projects/tree/master/HyperLogLog-tofino",
+        "https://github.com/Z3Prover/z3",
+        "https://github.com/appneta/tcpreplay",
+        "https://github.com/dabeaz/ply",
+        "https://github.com/netx-repo/netcache-p4",
+        "https://github.com/p4lang/p4c",
+        "https://github.com/p4lang/tutorials",
+        "https://github.com/the-tcpdump-group/libpcap"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1016/j.comnet.2021.108323",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1016/j.jalgor.2003.12.001",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1016/j.jnca.2022.103561",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1109/FCCM48280.2020.00015",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1109/MM.2014.61",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1109/TNET.2022",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1109/TPDS.2021.3136575",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/2070562.2070569",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/2486001.2486011",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/2934872.2934906",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/2999572.2999607",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3050220.3063772",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3318464.3389698",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3359989.3365408",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3457175.3457178",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3603269.3604835",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://doi.org/10.1145/3651890.3672230",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/P4runpro/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/Z3Prover/z3",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/appneta/tcpreplay",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/dabeaz/ply",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/netx-repo/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/p4lang/p4c",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/p4lang/tutorials",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "P4runpro_ Enabling Runtime Programmability for RMT Programmable Switches",
+          "url": "https://github.com/the-tcpdump-group/libpcap",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/P4runpro/",
+          "exact_annotation_target": "https://github.com/P4runpro/P4runpro"
+        },
+        {
+          "prefix": "https://github.com/netx-repo/",
+          "exact_annotation_target": "https://github.com/netx-repo/netcache-p4"
+        }
+      ]
+    },
+    {
+      "paper_id": "P11",
+      "imc_v6": [
+        "https://github.com/netiken/m3"
+      ],
+      "saved_llm": [
+        "https://github.com/netiken/m3.",
+        "https://github.com/netiken/m3"
+      ],
+      "imc_uri_control": [
+        "https://github.com/netiken/m3"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1002/0471791571.biblio",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1002/9780470400531.eorms0499",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1007/978-",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1007/978-3-642-",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1016/S0166-5316",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1016/S0167-6377",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1016/j.comnet.2005.10.002",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1016/j.simpat.2012.08.003",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1017/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1109/LES.2020.3013003",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1109/MDAT.2023.3310450",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1109/TVLSI.2011.2178620",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.1145/3651890.3672243",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://doi.org/10.52953/fbrb3688",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "m3_ Accurate Flow-Level Performance Estimation using Machine Learning",
+          "url": "https://github.com/netiken/m3",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P12",
+      "imc_v6": [
+        "https://github.com/FIGRET/figret"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/FIGRET/figret.git"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "FIGRET_ Fine-Grained Robustness-Enhanced Traffic Engineering",
+          "url": "https://doi.org/10.1145/3651890.3672258",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "FIGRET_ Fine-Grained Robustness-Enhanced Traffic Engineering",
+          "url": "https://github.com/FIGRET/figret",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/FIGRET/figret",
+          "exact_annotation_target": "https://github.com/FIGRET/figret.git"
+        }
+      ]
+    },
+    {
+      "paper_id": "P13",
+      "imc_v6": [
+        "https://github.com/p4lang/p4c"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/p4lang/p4c"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Eagle_ Toward Scalable and Near-Optimal Network-Wide Sketch Deployment in Network Measurement",
+          "url": "https://doi.org/10.1145/3651890.3672244",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Eagle_ Toward Scalable and Near-Optimal Network-Wide Sketch Deployment in Network Measurement",
+          "url": "https://github.com/p4lang/p4c",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P14",
+      "imc_v6": [
+        "https://github.com/Brown-NSG/inspector-gadget",
+        "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/",
+        "https://github.com/NetSys/bess",
+        "https://github.com/cisagov/findcdn",
+        "https://github.com/zakird/crux-top-lists"
+      ],
+      "saved_llm": [],
+      "imc_uri_control": [
+        "https://github.com/Brown-NSG/inspector-gadget",
+        "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/tcpClassify.py",
+        "https://github.com/NetSys/bess",
+        "https://github.com/cisagov/findcdn",
+        "https://github.com/zakird/crux-top-lists"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/2063166.2071893",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/2339530",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/2486001.2486020",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3236386.3241340",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3278532.3278574",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3355369.3355604",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3365609.3365855",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3484266.3487381",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3517745.3561444",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://doi.org/10.1145/3651890.3672255",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://github.com/Brown-NSG/inspector-gadget",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://github.com/NetSys/bess",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://github.com/cisagov/findcdn",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://github.com/zakird/crux-top-lists",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "CCAnalyzer_ An Efficient and Nearly-Passive Congestion Control Classifier",
+          "url": "https://www.flux.utah.edu/paper/duplyakin-atc19",
+          "tags": "university",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/",
+          "exact_annotation_target": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/tcpClassify.py"
+        }
+      ]
+    },
+    {
+      "paper_id": "P15",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "OptimusPrime_ Unleash Dataplane Programmability through a Transformable Architecture",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "OptimusPrime_ Unleash Dataplane Programmability through a Transformable Architecture",
+          "url": "https://doi.org/10.1145/3651890.3672214",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "OptimusPrime_ Unleash Dataplane Programmability through a Transformable Architecture",
+          "url": "https://eda.ncsu.edu/freepdk/",
+          "tags": "university",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P16",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://cs.stanford.edu/people/eroberts/cs201/projects/2010-11/",
+          "tags": "university",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/1282380.1282402",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/2656877.2656887",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/3340301.3341128",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/3341302.3342075",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/3464994.3464998",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/3649171.3649175",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.1145/3651890.3672261",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://doi.org/10.17487/RFC6770",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An Architecture For Edge Networking Services",
+          "url": "https://www.flux.utah.edu/",
+          "tags": "university",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P17",
+      "imc_v6": [
+        "https://github.com/NVIDIA/Megatron-LM/tree/",
+        "https://github.com/alibaba/alibaba-",
+        "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+        "https://github.com/alibaba/x-deeplearning",
+        "https://github.com/features/copilot",
+        "https://github.com/intel/pcm"
+      ],
+      "saved_llm": [
+        "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+      ],
+      "imc_uri_control": [
+        "https://github.com/NVIDIA/Megatron-LM/tree/main/examples/gpt3",
+        "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+        "https://github.com/alibaba/x-deeplearning",
+        "https://github.com/features/copilot",
+        "https://github.com/intel/pcm"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1016/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1016/J.JPDC.2008.09.002",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1109/HPCA47549.2020.00056",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1109/IPDPS47924.2020.00113",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1109/MM.2021.3091475",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/1080776.1080792",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/1592568.1592576",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2018436.2018448",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2619239.2626315",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2619239.2626322",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2619239.2626334",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2785956.2787480",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/2872362.2872368",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3230543.3230569",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3341301.3359642",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3341302.3342085",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3387514.3405894",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3419111.3421307",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3470496.3533044",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3544216.3544224",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3563766.3564115",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/3651890.3672239",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://doi.org/10.1145/800141.804691",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/NVIDIA/Megatron-LM/tree/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/alibaba/alibaba-",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/alibaba/x-deeplearning",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/features/copilot",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+          "url": "https://github.com/intel/pcm",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/NVIDIA/Megatron-LM/tree/",
+          "exact_annotation_target": "https://github.com/NVIDIA/Megatron-LM/tree/main/examples/gpt3"
+        },
+        {
+          "prefix": "https://github.com/alibaba/alibaba-",
+          "exact_annotation_target": "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+        }
+      ]
+    },
+    {
+      "paper_id": "P18",
+      "imc_v6": [
+        "https://github.com/SUSSdeveloper/SUSS"
+      ],
+      "saved_llm": [
+        "https://github.com/SUSSdeveloper/SUSS."
+      ],
+      "imc_uri_control": [
+        "https://github.com/SUSSdeveloper/SUSS"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.1109/LCN.2014.6925770",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.1145/3651890.3672234",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC3390",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC4782",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC5166",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC6928",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC8290",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC9406",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://doi.org/10.17487/RFC9438",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "SUSS_ Improving TCP Performance by Speeding Up Slow-Start",
+          "url": "https://github.com/SUSSdeveloper/SUSS",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P19",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An exabyte a day_ throughput-oriented, large scale, managed data transfers with Effingo",
+          "url": "https://doi.org/10.1109/TNSM",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "An exabyte a day_ throughput-oriented, large scale, managed data transfers with Effingo",
+          "url": "https://doi.org/10.1145/3651890.3672262",
+          "tags": "doi",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P20",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "http://deepblue.lib.umich.edu/handle/2027.42/163001",
+          "tags": "university",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1109/ISCAS.2005.1464519",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1109/RADAR.2017.7944444",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1109/TVLSI.2018.2883642",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1109/TWC.2023.3250263",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1145/3230543.3230565",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1145/3387514.3405866",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Integrated Two-way Radar Backscatter Communication and Sensing with Low-power IoT Tags",
+          "url": "https://doi.org/10.1145/3651890.3672226",
+          "tags": "doi",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P21",
+      "imc_v6": [
+        "https://github.com/PhantomQueuePolicer"
+      ],
+      "saved_llm": [
+        "https://github.com/PhantomQueuePolicer."
+      ],
+      "imc_uri_control": [
+        "https://github.com/PhantomQueuePolicer"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Efficient Policy-Rich Rate Enforcement with Phantom Queues",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Efficient Policy-Rich Rate Enforcement with Phantom Queues",
+          "url": "https://doi.org/10.1145/3651890.3672267",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Efficient Policy-Rich Rate Enforcement with Phantom Queues",
+          "url": "https://github.com/PhantomQueuePolicer",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P22",
+      "imc_v6": [
+        "https://github.com/",
+        "https://github.com/TritonNetworking/"
+      ],
+      "saved_llm": [
+        "https://reconfigurable-networks.github.io/."
+      ],
+      "imc_uri_control": [
+        "https://github.com/TritonNetworking/opera-sim"
+      ],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1109/IEEESTD.2011",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1109/PHOTWTM.2010",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1109/TNET.2019.2918782",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/1851182.1851222",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/1879141",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/2619239.2626328",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/2670518.2673885",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/2785956.2787492",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/2934872.2934885",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/2934872.2934911",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/3341302.3342090",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/3519935.3520020",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/3544216.3544266",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1145/3651890.3672248",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://doi.org/10.1364/OL.39.005244",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://github.com/",
+          "tags": "github",
+          "is_strict": 1
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "Shale_ A Practical, Scalable Oblivious Reconfigurable Network",
+          "url": "https://github.com/TritonNetworking/",
+          "tags": "github",
+          "is_strict": 1
+        }
+      ],
+      "uri_prefix_replacements": [
+        {
+          "prefix": "https://github.com/",
+          "exact_annotation_target": "https://github.com/TritonNetworking/opera-sim"
+        },
+        {
+          "prefix": "https://github.com/TritonNetworking/",
+          "exact_annotation_target": "https://github.com/TritonNetworking/opera-sim"
+        }
+      ]
+    },
+    {
+      "paper_id": "P23",
+      "imc_v6": [],
+      "saved_llm": [
+        "https://www.ripe.net/data-tools/stats/ris/",
+        "https://ris-live.ripe.net/",
+        "http://www.routeviews.org/peers/peering-status.html",
+        "https://www.caida.org/catalog/datasets/as-relationships/"
+      ],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "The Next Generation of BGP Data Collection Platforms",
+          "url": "http://www.caida.org/catalog/datasets/as-relationships/",
+          "tags": "caida",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "The Next Generation of BGP Data Collection Platforms",
+          "url": "https://asrank.caida.org/",
+          "tags": "caida",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "The Next Generation of BGP Data Collection Platforms",
+          "url": "https://atlas.ripe.net/",
+          "tags": "ripe_atlas",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "The Next Generation of BGP Data Collection Platforms",
+          "url": "https://doi.org/10.1145/3651890.3672251",
+          "tags": "doi",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    },
+    {
+      "paper_id": "P24",
+      "imc_v6": [],
+      "saved_llm": [],
+      "imc_uri_control": [],
+      "imc_all_emitted_urls": [
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1016/j.ins.2014.02.035",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/90.993304",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/ALLERTON.2019.8919967",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/DSN-W.2017.10",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/ICDE.2008.4497459",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/INFCOM.2012.6195626",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/JSAC.2011",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/MILCOM.2013.303",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/SP.2008.33",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/SURV.2011.081611.00040",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1109/TNSM.2015.2451032",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1142/S0218488502001648",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/1111322.1111330",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/1401890.1401904",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/1559845.1559850",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/1807167.1807218",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/1851275.1851199",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/3098822.3098834",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/3464994.3464997",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.1145/3651890.3672217",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.14722/ndss.2022.23154",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.14778/1687627.1687734",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://doi.org/10.48550/ARXIV.1208.4145",
+          "tags": "doi",
+          "is_strict": 0
+        },
+        {
+          "venue": "SIGCOMM",
+          "year": 2024,
+          "kind": "full",
+          "paper_id": "ConfMask_ Enabling Privacy-Preserving Configuration Sharing via Anonymization",
+          "url": "https://internet2.edu/",
+          "tags": "university",
+          "is_strict": 0
+        }
+      ],
+      "uri_prefix_replacements": []
+    }
+  ],
+  "imc_original_script_sha256": "cd077d1e507a046993f0dc69c5b324ccb4a4cb2ae91d9d33a622740235e25b39",
+  "scope": "No model re-run. Saved LLM resource-attribute URLs pooled within each paper; original frozen IMC strict-host code re-executed; annotation ablation label-free."
+}

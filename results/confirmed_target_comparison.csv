@@ -1,0 +1,23 @@
+paper_id,stratum,source_url,reported_hit_methods,llm_addition_over_restricted_uris,mix_hit_federer_miss,federer_hit_mix_miss,new_deterministic_combined_hit
+P02,used_data,http://mediapm.edgesuite.net/dash/public/nightly/samples/dash-if-reference-player/index.html,,0,0,0,1
+P02,author,https://github.com/duowuyms/NetLLM,script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P03,author,https://github.com/acsl-technion/SwitchV2P,script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P04,used_data,https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip,,0,0,0,1
+P04,used_data,https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data,,0,0,0,1
+P05,author,https://github.com/SIGCOMM24-5GinMidBands/artifacts,LLM workflow | script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P07,used_data,https://github.com/alibaba/clusterdata,script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P10,author,https://github.com/P4runpro/P4runpro,URI-only control | mix workflow,0,1,0,1
+P11,author,https://github.com/netiken/m3,LLM workflow | script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P12,author,https://github.com/FIGRET/figret.git,script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P14,used_data,https://github.com/zakird/crux-top-lists,script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P17,author,https://github.com/alibaba/alibaba-lingjun-dataset-2023,LLM workflow | script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P18,author,https://github.com/SUSSdeveloper/SUSS,LLM workflow | script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P21,author,https://github.com/PhantomQueuePolicer,LLM workflow | script workflow | URI-only control | mix workflow | federer 2022,0,0,0,1
+P22,author,https://reconfigurable-networks.github.io,LLM workflow | mix workflow,1,1,0,1
+P23,used_data,http://www.routeviews.org/peers/peering-status.html,LLM workflow | mix workflow,1,1,0,1
+P23,used_data,https://asrank.caida.org,federer 2022,0,0,1,1
+P23,author,https://bgproutes.io,federer 2022,0,0,1,1
+P23,used_data,https://ris-live.ripe.net,LLM workflow | mix workflow | federer 2022,1,0,0,1
+P23,used_data,https://www.cidr-report.org/as2.0/,federer 2022,0,0,1,1
+P23,used_data,https://www.peeringdb.com,federer 2022,0,0,1,1
+P23,used_data,https://www.ripe.net/data-tools/stats/ris/,LLM workflow | mix workflow | federer 2022,1,0,0,1

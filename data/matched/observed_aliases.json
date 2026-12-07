@@ -1,0 +1,189 @@
+[
+  {
+    "requested_url": "http://www.routeviews.org/peers/peering-status.html",
+    "final_url": "https://archive.routeviews.org/peers//peering-status.html",
+    "utc": "2026-09-23T19:17:20.813365+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "http://www.routeviews.org/peers/peering-status.html",
+        "status": 308,
+        "location": "https://www.routeviews.org/peers/peering-status.html"
+      },
+      {
+        "url": "https://www.routeviews.org/peers/peering-status.html",
+        "status": 308,
+        "location": "https://archive.routeviews.org/peers//peering-status.html"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://github.com/FIGRET/figret.git",
+    "final_url": "https://github.com/FIGRET/figret",
+    "utc": "2026-09-23T19:17:27.309204+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://github.com/FIGRET/figret.git",
+        "status": 301,
+        "location": "https://github.com/FIGRET/figret"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/",
+    "final_url": "https://github.com/NUS-SNL/Gordon/tree/master/Scripts",
+    "utc": "2026-09-23T19:17:41.255866+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/",
+        "status": 301,
+        "location": "https://github.com/NUS-SNL/Gordon/tree/master/Scripts"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://github.com/SUSSdeveloper/SUSS",
+    "final_url": "https://github.com/SUSSdeveloper/SUSSprg",
+    "utc": "2026-09-23T19:18:02.619324+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://github.com/SUSSdeveloper/SUSS",
+        "status": 301,
+        "location": "https://github.com/SUSSdeveloper/SUSSprg"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://github.com/facebookresearch/llama/blob/main/llama/model.py",
+    "final_url": "https://github.com/meta-llama/llama/blob/main/llama/model.py",
+    "utc": "2026-09-23T19:18:28.404961+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://github.com/facebookresearch/llama/blob/main/llama/model.py",
+        "status": 301,
+        "location": "https://github.com/meta-llama/llama/blob/main/llama/model.py"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://www.ripe.net/data-tools/stats/ris/",
+    "final_url": "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/",
+    "utc": "2026-09-23T19:19:02.889870+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://www.ripe.net/data-tools/stats/ris/",
+        "status": 301,
+        "location": "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/"
+      }
+    ]
+  },
+  {
+    "requested_url": "http://www.caida.org/catalog/datasets/as-relationships/",
+    "final_url": "https://www.caida.org/catalog/datasets/as-relationships/",
+    "utc": "2026-09-23T19:22:56.449603+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "http://www.caida.org/catalog/datasets/as-relationships/",
+        "status": 301,
+        "location": "https://www.caida.org/catalog/datasets/as-relationships/"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://azure.microsoft.com/en-us/",
+    "final_url": "https://azure.microsoft.com/en-us",
+    "utc": "2026-09-23T19:22:57.326967+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://azure.microsoft.com/en-us/",
+        "status": 301,
+        "location": "https://azure.microsoft.com/en-us"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://fabric-testbed.net",
+    "final_url": "https://portal.fabric-testbed.net",
+    "utc": "2026-09-23T19:22:58.894440+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://fabric-testbed.net",
+        "status": 301,
+        "location": "https://portal.fabric-testbed.net/"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://nodejs.org",
+    "final_url": "https://nodejs.org/en",
+    "utc": "2026-09-23T19:23:03.729761+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://nodejs.org",
+        "status": 307,
+        "location": "https://nodejs.org/en"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://www.nginx.com",
+    "final_url": "https://www.f5.com/products/nginx",
+    "utc": "2026-09-23T19:23:10.960191+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://www.nginx.com",
+        "status": 301,
+        "location": "https://www.f5.com/products/nginx"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/dc-ultra.html",
+    "final_url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/design-compiler.html",
+    "utc": "2026-09-23T19:23:12.850993+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/dc-ultra.html",
+        "status": 301,
+        "location": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/design-compiler.html"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://reconfigurable-networks.github.io/shale",
+    "final_url": "https://reconfigurable-networks.github.io/shale/",
+    "utc": "2026-09-23T19:20:32.992395+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://reconfigurable-networks.github.io/shale",
+        "status": 301,
+        "location": "https://reconfigurable-networks.github.io/shale/"
+      }
+    ]
+  },
+  {
+    "requested_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+    "final_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships/",
+    "utc": "2026-09-23T19:25:19.072776+00:00",
+    "status": 200,
+    "redirects": [
+      {
+        "url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+        "status": 301,
+        "location": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships/"
+      }
+    ]
+  }
+]

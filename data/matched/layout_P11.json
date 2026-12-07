@@ -1,0 +1,49 @@
+{
+  "paper_id": "P11",
+  "visible_tokens": [
+    "https://arxiv.org/abs/2307.09288",
+    "https://docs.broadcom.com/doc/12398014",
+    "https://doi.org/10.1002/0471791571.biblio",
+    "https://doi.org/10.1002/9780470400531.eorms0499",
+    "https://doi.org/10.1007/978-",
+    "https://doi.org/10.1007/978-3-642-",
+    "https://doi.org/10.1016/S0166-5316",
+    "https://doi.org/10.1016/S0167-6377",
+    "https://doi.org/10.1016/j.comnet.2005.10.002",
+    "https://doi.org/10.1016/j.simpat.2012.08.003",
+    "https://doi.org/10.1017/",
+    "https://doi.org/10.1109/LES.2020.3013003",
+    "https://doi.org/10.1109/MDAT.2023.3310450",
+    "https://doi.org/10.1109/TVLSI.2011.2178620",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3651890.3672243",
+    "https://doi.org/10.52953/fbrb3688",
+    "https://github.com/netiken/m3."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 1,
+      "layout_line": 49,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3651890.3672243"
+    },
+    {
+      "page": 13,
+      "layout_line": 24,
+      "prefix": "https://doi.org/10.1017/",
+      "next_token": "CBO9780511667572"
+    },
+    {
+      "page": 14,
+      "layout_line": 7,
+      "prefix": "https://doi.org/10.1007/978-3-642-",
+      "next_token": "12331-3_2"
+    },
+    {
+      "page": 14,
+      "layout_line": 23,
+      "prefix": "https://doi.org/10.1007/978-",
+      "next_token": "3-030-12842-5_1"
+    }
+  ]
+}

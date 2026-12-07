@@ -1,0 +1,81 @@
+{
+  "paper_id": "P24",
+  "visible_tokens": [
+    "https://blog.networktocode.com/post/state-network-",
+    "https://doi.org/",
+    "https://doi.org/10.",
+    "https://doi.org/10.1016/j.ins.2014.02.035",
+    "https://doi.org/10.1109/90.993304",
+    "https://doi.org/10.1109/ALLERTON.2019.8919967",
+    "https://doi.org/10.1109/DSN-W.2017.10",
+    "https://doi.org/10.1109/ICDE.2008.4497459",
+    "https://doi.org/10.1109/INFCOM.2012.6195626",
+    "https://doi.org/10.1109/JSAC.2011.",
+    "https://doi.org/10.1109/MILCOM.2013.303",
+    "https://doi.org/10.1109/SP.2008.33",
+    "https://doi.org/10.1109/SURV.2011.081611.00040",
+    "https://doi.org/10.1109/TNSM.2015.2451032",
+    "https://doi.org/10.1142/S0218488502001648",
+    "https://doi.org/10.1145/1111322.1111330",
+    "https://doi.org/10.1145/1401890.1401904",
+    "https://doi.org/10.1145/1559845.1559850",
+    "https://doi.org/10.1145/1807167.1807218",
+    "https://doi.org/10.1145/1851275.1851199",
+    "https://doi.org/10.1145/3098822.3098834",
+    "https://doi.org/10.1145/3464994.3464997",
+    "https://doi.org/10.1145/3651890.3672217",
+    "https://doi.org/10.14722/ndss.2022.23154",
+    "https://doi.org/10.14778/1687627.1687734",
+    "https://doi.org/10.48550/ARXIV.1208.4145",
+    "https://internet2.edu/",
+    "https://internet2.edu/.",
+    "https://ita.ee.lbl.gov/",
+    "https://ita.ee.lbl.gov/html/contrib/",
+    "https://networkengineering.stackexchange.",
+    "https://networkengineering.stackexchange.com/questions/83133/cisco-",
+    "https://openai.com/",
+    "https://openai.com/policies/",
+    "https://serverfault.com/",
+    "https://www.usenix.org/conference/nsdi20/presentation/birkner",
+    "https://youtu.be/W7KtYF0gDJU",
+    "https://youtu.be/W7KtYF0gDJU."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 8,
+      "prefix": "https://serverfault.com/",
+      "next_token": "questions/257000/cisco-bgp-question-about-advertising-routes"
+    },
+    {
+      "page": 13,
+      "layout_line": 13,
+      "prefix": "https://networkengineering.stackexchange.com/questions/83133/cisco-",
+      "next_token": "triangle-network-with-static-routing-not-working"
+    },
+    {
+      "page": 13,
+      "layout_line": 16,
+      "prefix": "https://doi.org/",
+      "next_token": "10.1145/1028788.1028819"
+    },
+    {
+      "page": 13,
+      "layout_line": 28,
+      "prefix": "https://ita.ee.lbl.gov/html/contrib/",
+      "next_token": "tcpdpriv.html"
+    },
+    {
+      "page": 13,
+      "layout_line": 41,
+      "prefix": "https://openai.com/policies/",
+      "next_token": "privacy-policy"
+    },
+    {
+      "page": 13,
+      "layout_line": 58,
+      "prefix": "https://blog.networktocode.com/post/state-network-",
+      "next_token": "operations-netdevops-survey-2019/"
+    }
+  ]
+}

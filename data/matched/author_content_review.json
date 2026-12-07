@@ -1,0 +1,350 @@
+[
+  {
+    "paper_id": "P01",
+    "url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+    "access_label": "http_failure",
+    "identity_reason": "The exact repository cited in the source paper returns GitHub Page not found (HTTP 404) at this observation.",
+    "proof_url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+    "content_kind": "none",
+    "limitations": "No mirror or guessed repair was substituted; current HTTP failure does not establish permanent loss.",
+    "proof_observation": {
+      "requested_url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+      "utc": "2026-09-23T19:17:59.374327+00:00",
+      "method": "GET",
+      "status": 404,
+      "final_url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 268174,
+      "sample_sha256": "97dff2b9e90a8f9b9fa3885338137a295433a1bc56dfe84a85b815ad1c11d7d5"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+      "utc": "2026-09-23T19:17:59.374327+00:00",
+      "method": "GET",
+      "status": 404,
+      "final_url": "https://github.com/SIGCOMM24-5G-CA/artifact",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 268174,
+      "sample_sha256": "97dff2b9e90a8f9b9fa3885338137a295433a1bc56dfe84a85b815ad1c11d7d5"
+    }
+  },
+  {
+    "paper_id": "P02",
+    "url": "https://github.com/duowuyms/NetLLM",
+    "access_label": "content_confirmed",
+    "identity_reason": "The source footnote releases code at this repository; the matching official NetLLM repository exposes a downloaded ABR LLM training/evaluation entry point importing plm_special training, policy and data modules.",
+    "proof_url": "https://raw.githubusercontent.com/duowuyms/NetLLM/master/adaptive_bitrate_streaming/run_plm.py",
+    "content_kind": "source_code",
+    "limitations": "Code bytes are retrievable; model weights, all datasets, dependencies and numerical reproduction were not verified. The initial recursive tree exceeded the 1 MiB cap; a small contents request located the file instead.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/duowuyms/NetLLM/master/adaptive_bitrate_streaming/run_plm.py",
+      "utc": "2026-09-23T19:22:27.660706+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/duowuyms/NetLLM/master/adaptive_bitrate_streaming/run_plm.py",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 15347,
+      "sample_sha256": "a910840f9b8f70f1db6d9e75aa5f669f309f1fd2f55f0160aaffe7dddf7ad25d"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/duowuyms/NetLLM",
+      "utc": "2026-09-23T19:18:26.697559+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/duowuyms/NetLLM",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 266745,
+      "sample_sha256": "b96194f5c7f9e4b594d11179639b71a809e7fd65a6b46dad89699d66aacef356"
+    }
+  },
+  {
+    "paper_id": "P03",
+    "url": "https://github.com/acsl-technion/SwitchV2P",
+    "access_label": "content_confirmed",
+    "identity_reason": "The paper releases a SwitchV2P prototype; the matching repository contains a downloaded P4 Cache control with key registers and hashing.",
+    "proof_url": "https://raw.githubusercontent.com/acsl-technion/SwitchV2P/main/p4-prototype/p4/switchv2p_cache.p4",
+    "content_kind": "source_code",
+    "limitations": "One implementation payload is confirmed; NS3 results, full completeness, compilation and Tofino execution are untested.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/acsl-technion/SwitchV2P/main/p4-prototype/p4/switchv2p_cache.p4",
+      "utc": "2026-09-23T19:21:38.979276+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/acsl-technion/SwitchV2P/main/p4-prototype/p4/switchv2p_cache.p4",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 7371,
+      "sample_sha256": "5bb08f26ae42d08f2c04802c3e346dfbfe90f51217abdaf59798b7230192d46f"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/acsl-technion/SwitchV2P",
+      "utc": "2026-09-23T19:18:09.248092+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/acsl-technion/SwitchV2P",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 271814,
+      "sample_sha256": "1a1b2ccbf9e3538cce1d6797ea42c751194c87e759282c4ed2b93fef9ea40b64"
+    }
+  },
+  {
+    "paper_id": "P05",
+    "url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+    "access_label": "content_confirmed",
+    "identity_reason": "The paper explicitly releases datasets and tools by paper section; the fetched curated data file contains a T_Phy(in ms)/Operators header and numerical rows for measured operators.",
+    "proof_url": "https://raw.githubusercontent.com/SIGCOMM24-5GinMidBands/artifacts/main/Sec4-Mid-Band-PhyPerformance/CuratedData/T_Phy_NoReTxs.txt",
+    "content_kind": "measurement_data",
+    "limitations": "This confirms an actual measurement-data payload, not all raw measurements, every paper figure, or full reproduction.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/SIGCOMM24-5GinMidBands/artifacts/main/Sec4-Mid-Band-PhyPerformance/CuratedData/T_Phy_NoReTxs.txt",
+      "utc": "2026-09-23T19:21:38.984389+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/SIGCOMM24-5GinMidBands/artifacts/main/Sec4-Mid-Band-PhyPerformance/CuratedData/T_Phy_NoReTxs.txt",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 3769,
+      "sample_sha256": "9117c537cc78409a858e6df0796fbfde9d81807ae493566fd092b0db61953bee"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+      "utc": "2026-09-23T19:18:00.848400+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 280702,
+      "sample_sha256": "9415f18333b62298dd61979b96dc31813be542fde969d341d8bc88cfdc6098ae"
+    }
+  },
+  {
+    "paper_id": "P10",
+    "url": "https://github.com/P4runpro/P4runpro",
+    "access_label": "content_confirmed",
+    "identity_reason": "Repository name/title match P4runpro; the fetched code defines RPB configurations and generates the P4 source from templates.",
+    "proof_url": "https://raw.githubusercontent.com/P4runpro/P4runpro/main/p4codegen.py",
+    "content_kind": "source_code",
+    "limitations": "One actual code payload is accessible; hardware, dependencies and result reproduction remain untested.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/P4runpro/P4runpro/main/p4codegen.py",
+      "utc": "2026-09-23T19:21:40.012039+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/P4runpro/P4runpro/main/p4codegen.py",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 2818,
+      "sample_sha256": "45b7e6c2fb350441a4d6fa7691d2795a6d011052d8766c8f2b8ff42770e41bba"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/P4runpro/P4runpro",
+      "utc": "2026-09-23T19:17:54.208236+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/P4runpro/P4runpro",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 358378,
+      "sample_sha256": "df9ff6053797e31d4e4896252c0e45bbf707f09397296298f3b0b1840876dfc2"
+    }
+  },
+  {
+    "paper_id": "P11",
+    "url": "https://github.com/netiken/m3",
+    "access_label": "content_confirmed",
+    "identity_reason": "The repository identifies the SIGCOMM 2024 m3 paper; downloaded training code uses FlowSimTransformer_Path and PathDataModule.",
+    "proof_url": "https://raw.githubusercontent.com/netiken/m3/main/main_train.py",
+    "content_kind": "source_code",
+    "limitations": "Code access confirmed; trained weights, all flow traces and reported accuracy are not validated.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/netiken/m3/main/main_train.py",
+      "utc": "2026-09-23T19:21:40.032256+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/netiken/m3/main/main_train.py",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 9896,
+      "sample_sha256": "90e60755fe5da9b3dbac9f06e326e7ecc5804d28a7a21afb4ee72d198895f52c"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/netiken/m3",
+      "utc": "2026-09-23T19:18:44.423007+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/netiken/m3",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 331241,
+      "sample_sha256": "800ebf4bd3a975d9688e418c451471ff58475203d1be9f312f6dc957a9c1ecfc"
+    }
+  },
+  {
+    "paper_id": "P12",
+    "url": "https://github.com/FIGRET/figret.git",
+    "access_label": "content_confirmed",
+    "identity_reason": "The original .git URL redirects to the FIGRET repository; downloaded figret.py imports FigretEnv, FigretNetWork and FigretDataset and invokes benchmark execution.",
+    "proof_url": "https://raw.githubusercontent.com/FIGRET/figret/main/figret.py",
+    "content_kind": "source_code",
+    "limitations": "The observed redirect is preserved, not an invented URL repair; all datasets and numerical results remain untested.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/FIGRET/figret/main/figret.py",
+      "utc": "2026-09-23T19:21:41.367269+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/FIGRET/figret/main/figret.py",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 1688,
+      "sample_sha256": "579b7da802194f59434d56295522d69052936f98a5457552141a6dba1162e8c2"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/FIGRET/figret.git",
+      "utc": "2026-09-23T19:17:27.309204+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/FIGRET/figret",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 290340,
+      "sample_sha256": "ef542dc2418ce58a5114584d313d73913d040549515a405e9d7854d0b310908d"
+    }
+  },
+  {
+    "paper_id": "P17",
+    "url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+    "access_label": "content_confirmed",
+    "identity_reason": "The paper cites the Alibaba GPU cluster trace release; downloaded topo.csv has ip,DSW,PSW,ASW columns and rows of anonymized identifiers and switch assignments.",
+    "proof_url": "https://raw.githubusercontent.com/alibaba/alibaba-lingjun-dataset-2023/main/data/topo.csv",
+    "content_kind": "topology_data",
+    "limitations": "One topology table is confirmed; full job/trace data completeness and exact experiment inputs are unverified. Authorship/resource-role classification is left to independent source review.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/alibaba/alibaba-lingjun-dataset-2023/main/data/topo.csv",
+      "utc": "2026-09-23T19:21:42.878553+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/alibaba/alibaba-lingjun-dataset-2023/main/data/topo.csv",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 64002,
+      "sample_sha256": "95b67f62c4ecb25fd1be816a96c5b10808c4604a83effd4a79d13461a05a3af6"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+      "utc": "2026-09-23T19:18:15.804150+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 245825,
+      "sample_sha256": "2e116019b66b9a5ac13974c4b70d645ae887ccae6f772988431bc2b829fa01c7"
+    }
+  },
+  {
+    "paper_id": "P18",
+    "url": "https://github.com/SUSSdeveloper/SUSS",
+    "access_label": "content_confirmed",
+    "identity_reason": "The paper promises Linux 5.19.10 SUSS code. The original repository redirects to SUSSprg, and the downloaded kernel file includes SUSS variables, module parameters and implementation blocks.",
+    "proof_url": "https://raw.githubusercontent.com/SUSSdeveloper/SUSSprg/main/sourceCode/linux-5.19.10/suss/tcp_cubic.c",
+    "content_kind": "source_code",
+    "limitations": "The redirect is an observed server action. Kernel build, safety, dependencies and performance are not tested.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/SUSSdeveloper/SUSSprg/main/sourceCode/linux-5.19.10/suss/tcp_cubic.c",
+      "utc": "2026-09-23T19:21:44.219458+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/SUSSdeveloper/SUSSprg/main/sourceCode/linux-5.19.10/suss/tcp_cubic.c",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 26856,
+      "sample_sha256": "8636c7398864b4ba666cb408b1adbac6a24ef3f2b7e2b8c21c8116cf662d6cdf"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/SUSSdeveloper/SUSS",
+      "utc": "2026-09-23T19:18:02.619324+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/SUSSdeveloper/SUSSprg",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 269749,
+      "sample_sha256": "c7f02c373e4ca7d5c2b08001a4d3a1b94968f777511bf8b39baaf78ec12cbf11"
+    }
+  },
+  {
+    "paper_id": "P21",
+    "url": "https://github.com/PhantomQueuePolicer",
+    "access_label": "content_confirmed",
+    "identity_reason": "The source points to the PhantomQueuePolicer organization, which visibly links the BCPQP repository. Its description identifies the paper and the retrieved bcpqp.cc defines BCPQP queue/rate/flow logic.",
+    "proof_url": "https://raw.githubusercontent.com/PhantomQueuePolicer/BCPQP/main/emulation/mahimahi/src/packet/bcpqp.cc",
+    "content_kind": "source_code",
+    "limitations": "Navigation through an explicitly linked matching repository is required; the organization page alone was not counted as content. Testbed execution and performance remain unverified.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/PhantomQueuePolicer/BCPQP/main/emulation/mahimahi/src/packet/bcpqp.cc",
+      "utc": "2026-09-23T19:22:27.661708+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/PhantomQueuePolicer/BCPQP/main/emulation/mahimahi/src/packet/bcpqp.cc",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 7748,
+      "sample_sha256": "0d7506cccc03fbf23afa7b469488bc11f2b77803f48dc1ef854d6d3f3ae81a0f"
+    },
+    "entry_observation": {
+      "requested_url": "https://github.com/PhantomQueuePolicer",
+      "utc": "2026-09-23T19:17:55.785866+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/PhantomQueuePolicer",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 193786,
+      "sample_sha256": "b8584b83b9012cc32782d879de62231817331f2a7ea11bf84a326d68446fb8a0"
+    }
+  },
+  {
+    "paper_id": "P22",
+    "url": "https://reconfigurable-networks.github.io",
+    "access_label": "content_confirmed",
+    "identity_reason": "The paper releases the Shale simulator/prototype at this domain. Its Shale link leads to a page explicitly linking shale-simulator; that repository describes the packet simulator and exposes a downloaded C++ simulator entry point.",
+    "proof_url": "https://raw.githubusercontent.com/reconfigurable-networks/shale-simulator/main/src/main.cpp",
+    "content_kind": "source_code",
+    "limitations": "Only simulator source payload was checked; FPGA prototype, large trace releases and published figures were not reproduced.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/reconfigurable-networks/shale-simulator/main/src/main.cpp",
+      "utc": "2026-09-23T19:22:43.044350+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/reconfigurable-networks/shale-simulator/main/src/main.cpp",
+      "content_type": "text/plain; charset=utf-8",
+      "sample_bytes": 28572,
+      "sample_sha256": "451a417fe679e92485de3030c60d79b508c341a0a2a3de7a68ba461bfad4d2f8"
+    },
+    "entry_observation": {
+      "requested_url": "https://reconfigurable-networks.github.io",
+      "utc": "2026-09-23T19:19:00.047512+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://reconfigurable-networks.github.io",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 319,
+      "sample_sha256": "1edbc22496a4d9a5fb9f12d33f64f2244e1ded76eab97315f95404a2c775b434"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://bgproutes.io",
+    "access_label": "content_confirmed",
+    "identity_reason": "The source says GILL is deployed at bgproutes.io and publishes BGP data. The current landing page links its MRT archive; navigation reaches a 36,840-byte Bzip2 payload. A bounded decompression sample has successive MRT headers with timestamps on 2026-09-10, type 17 and subtype 4.",
+    "proof_url": "https://mrt.bgproutes.io/bgp/133504_103.230.123.219/2026/09/10/updates.1788998400.mrt.bz2",
+    "content_kind": "routing_measurement_data",
+    "limitations": "This proves current routing-data content is downloadable, not preservation of the exact 2024 study inputs, all history, or numerical reproduction. Decompression was capped at 4 KiB and no downloaded code was executed.",
+    "proof_observation": {
+      "requested_url": "https://mrt.bgproutes.io/bgp/133504_103.230.123.219/2026/09/10/updates.1788998400.mrt.bz2",
+      "utc": "2026-09-23T19:23:37.805052+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://mrt.bgproutes.io/bgp/133504_103.230.123.219/2026/09/10/updates.1788998400.mrt.bz2",
+      "content_type": "application/x-bzip2",
+      "sample_bytes": 36840,
+      "sample_sha256": "8caf2631ac443a9016394fadfe569f09a953edc3c1d0d30c8e3527b4863fac33"
+    },
+    "entry_observation": {
+      "requested_url": "https://bgproutes.io",
+      "utc": "2026-09-23T19:22:57.586050+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://bgproutes.io",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 56929,
+      "sample_sha256": "850554158df7ceec1fa01a267ac06d30832994d3cfed623995129fcf5a6e2a31"
+    }
+  }
+]

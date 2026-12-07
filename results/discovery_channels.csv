@@ -1,0 +1,6 @@
+arm,candidate_pairs,author_hits,used_data_hits
+Text,593,9,7
+Text + line repair,739,9,10
+Embedded URI,672,10,11
+Text + embedded URI,945,11,11
+Text + line repair + embedded URI,964,11,11

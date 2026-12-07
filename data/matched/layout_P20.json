@@ -1,0 +1,52 @@
+{
+  "paper_id": "P20",
+  "visible_tokens": [
+    "http://deepblue.lib.umich.edu/handle/2027.42/163001",
+    "https://digital-library.theiet.org/content/journals/10.1049/ip-cdt_20041224",
+    "https://doi.org/10.1109/ISCAS.2005.1464519",
+    "https://doi.org/10.1109/RADAR.2017.7944444",
+    "https://doi.org/10.1109/TVLSI.2018.2883642",
+    "https://doi.org/10.1109/TWC.2023.3250263",
+    "https://doi.org/10.1145/3230543.3230565",
+    "https://doi.org/10.1145/3387514.3405866",
+    "https://doi.org/10.1145/3651890.3672226",
+    "https://www.analog.com/en/products/",
+    "https://www.analog.com/en/resources/",
+    "https://www.analog.com/media/en/technical-",
+    "https://www.minicircuits.com/pdfs/ZC2PD-",
+    "https://www.usenix.org/conference/nsdi21/presentation/katanbaf",
+    "https://www.usenix.org/conference/nsdi22/presentation/"
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 12,
+      "layout_line": 27,
+      "prefix": "https://www.usenix.org/conference/nsdi22/presentation/",
+      "next_token": "guo"
+    },
+    {
+      "page": 12,
+      "layout_line": 42,
+      "prefix": "https://www.analog.com/media/en/technical-",
+      "next_token": "documentation/user-guides/ev-tinyrad24g-ug-1709.pdf."
+    },
+    {
+      "page": 12,
+      "layout_line": 44,
+      "prefix": "https://www.analog.com/en/resources/",
+      "next_token": "evaluation-hardware-and-software/evaluation-boards-kits/eval-adl6010.html."
+    },
+    {
+      "page": 12,
+      "layout_line": 46,
+      "prefix": "https://www.analog.com/en/products/",
+      "next_token": "adrf5144.html."
+    },
+    {
+      "page": 12,
+      "layout_line": 48,
+      "prefix": "https://www.minicircuits.com/pdfs/ZC2PD-",
+      "next_token": "18263-S+.pdf."
+    }
+  ]
+}

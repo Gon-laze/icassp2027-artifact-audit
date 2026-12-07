@@ -1,0 +1,107 @@
+{
+  "paper_id": "P16",
+  "visible_tokens": [
+    "http://www.timwu.org/network_",
+    "https://arstechnica.com/information-",
+    "https://arstechnica.com/information-technology/2018/04/suspicious-",
+    "https://arstechnica.com/information-technology/2019/06/bgp-",
+    "https://arstechnica.com/information-technology/2022/09/how-",
+    "https://blog.apnic.net/",
+    "https://blog.cloudflare.com/rpki-",
+    "https://books.google.com/books?id=",
+    "https://cloud.google.com/blog/products/identity-security/announcing-psp-",
+    "https://cs.stanford.edu/people/eroberts/cs201/projects/2010-11/",
+    "https://developers.cloudflare.com/queues/.",
+    "https://developers.cloudflare.com/r2/.",
+    "https://doi.org/10.",
+    "https://doi.org/10.1145/1282380.1282402",
+    "https://doi.org/10.1145/2656877.2656887",
+    "https://doi.org/10.1145/3340301.3341128",
+    "https://doi.org/10.1145/3341302.3342075",
+    "https://doi.org/10.1145/3464994.3464998",
+    "https://doi.org/10.1145/3649171.3649175",
+    "https://doi.org/10.1145/3651890.3672261",
+    "https://doi.org/10.17487/RFC6770",
+    "https://fabric-testbed.net.",
+    "https://goo.gl/0VvQ8G",
+    "https://netflixtechblog.com/edge-",
+    "https://pc.nanog.org/static/",
+    "https://raw.githubusercontent.",
+    "https://support.apple.com/en-us/",
+    "https://web.dev/articles/fast-ads-matter.",
+    "https://www.",
+    "https://www.aol.com/.",
+    "https://www.flux.utah.edu/",
+    "https://www.kentik.",
+    "https://www.svta.org/product/svta2007/.",
+    "https://www.zadara.com/federated-edge/."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 16,
+      "prefix": "https://support.apple.com/en-us/",
+      "next_token": "HT212614."
+    },
+    {
+      "page": 13,
+      "layout_line": 16,
+      "prefix": "https://arstechnica.com/information-technology/2018/04/suspicious-",
+      "next_token": "event-hijacks-amazon-traffic-for-2-hours-steals-cryptocurrency/."
+    },
+    {
+      "page": 13,
+      "layout_line": 19,
+      "prefix": "https://arstechnica.com/information-technology/2019/06/bgp-",
+      "next_token": "mishap-sends-european-mobile-traffic-through-china-telecom-for-2-hours/."
+    },
+    {
+      "page": 13,
+      "layout_line": 22,
+      "prefix": "https://arstechnica.com/information-technology/2022/09/how-",
+      "next_token": "3-hours-of-inaction-from-amazon-cost-cryptocurrency-holders-235000/."
+    },
+    {
+      "page": 13,
+      "layout_line": 46,
+      "prefix": "https://netflixtechblog.com/edge-",
+      "next_token": "authentication-and-token-agnostic-identity-propagation-514e47e0b602."
+    },
+    {
+      "page": 13,
+      "layout_line": 46,
+      "prefix": "https://cs.stanford.edu/people/eroberts/cs201/projects/2010-11/",
+      "next_token": "NetNeutrality/Articles/Proponents.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 54,
+      "prefix": "https://pc.nanog.org/static/",
+      "next_token": "published/meetings/NANOG76/1972/20190610_Labovitz_Internet_Traffic_"
+    },
+    {
+      "page": 13,
+      "layout_line": 77,
+      "prefix": "https://www.flux.utah.edu/",
+      "next_token": "paper/duplyakin-atc19"
+    },
+    {
+      "page": 14,
+      "layout_line": 19,
+      "prefix": "https://blog.cloudflare.com/rpki-",
+      "next_token": "updates-data/."
+    },
+    {
+      "page": 14,
+      "layout_line": 33,
+      "prefix": "https://blog.apnic.net/",
+      "next_token": "2022/04/14/creating-an-extensible-internet/"
+    },
+    {
+      "page": 14,
+      "layout_line": 40,
+      "prefix": "https://cloud.google.com/blog/products/identity-security/announcing-psp-",
+      "next_token": "security-protocol-is-now-open-source."
+    }
+  ]
+}

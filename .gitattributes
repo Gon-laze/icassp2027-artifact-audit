@@ -1,0 +1,5 @@
+# Preserve byte hashes of the archived and generated replay inputs.
+data/** -text
+references/** -text
+scripts/federer_adapter.py -text
+*.md text eol=lf

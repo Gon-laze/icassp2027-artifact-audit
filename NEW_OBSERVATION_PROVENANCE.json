@@ -1,0 +1,27 @@
+{
+  "date_local": "2026-12-07",
+  "time_zone": "Asia/Shanghai",
+  "poppler": "25.02.0",
+  "python": "3.12.7",
+  "pymupdf": "1.26.3",
+  "scripts": [
+    "scripts/check_corpus_annotations.py",
+    "scripts/check_corpus_text.py"
+  ],
+  "new_http_requests": 0,
+  "hashes": {
+    "data/longitudinal/corpus_annotation_flags.csv": "8ee929427c3574be67118bb49dcc01138290100db5e9a0d570a7c940b0566e7d",
+    "data/longitudinal/current_text_replay.csv": "2a2c2b344095b0c785d9eb6d84ad05e157dcec88a0a797441267c5e4d5735159",
+    "data/longitudinal/recent_program_types.csv": "cea95d9db33a0ea58f0962b2263142766eadca66bca659f7995070d368259753",
+    "data/longitudinal/historical_layout_index.csv": "c97f30038339277544b043544bfae766b0f60740d24578da7fb3022a2f4e5c5d",
+    "data/matched/saved_response_batches.json": "7df103e707777d06c0c400670e049d672f679167220921002ec23af842a7e2ba"
+  },
+  "source": "PDF bytes verified against corpus_manifest.csv",
+  "paper_type_audit": {
+    "date_local": "2026-12-07",
+    "sources": "Public conference program and proceedings pages cited per row in recent_program_types.csv",
+    "scope": "Collected 2021-2025 PDF records. The main full-paper comparison uses 2022-2025. IMC 2021 has a separate technical-length sensitivity because its public list does not distinguish the tracks.",
+    "artifact_url_rechecks": 0
+  },
+  "archived_layout_verification": "All 2759 historical research PDF text successes matched character counts, distinct eligible URL counts, and exact selected URLs. 16 historical unknowns have no corresponding layout file."
+}

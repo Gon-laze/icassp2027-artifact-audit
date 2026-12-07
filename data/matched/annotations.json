@@ -1,0 +1,2882 @@
+[
+  {
+    "paper_id": "P01",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672250&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890. 3672250"
+      },
+      {
+        "page": 3,
+        "url": "https://github.com/SIGCOMM24-5G-CA/artifact"
+      },
+      {
+        "page": 12,
+        "url": "https://www.3gpp.org/technologies/101-carrier-aggregation-explained"
+      },
+      {
+        "page": 12,
+        "url": "https://www.accuver.com/sub/products/view.php?idx=6&ckattempt=2"
+      },
+      {
+        "page": 12,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138100_138199/13810102/15.04.00_60/ts_13810102v150400p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://5g-tools.com/5g-nr-tbs-transport-block-size-calculator/"
+      },
+      {
+        "page": 13,
+        "url": "https://developer.android.com/reference/android/telephony/TelephonyManager"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3339825.3394938"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3477086.3480843"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544217"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3618257.3624814"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3651890.3672269"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/5G_NR_frequency_bands"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/LTE_frequency_bands"
+      },
+      {
+        "page": 13,
+        "url": "https://signalsresearch.com/issue/srgs-super-bowl-scouting-report-of-lte-and-5g-cellular-capacity/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fiercewireless.com/tech/att-dials-5g-sa-uplink-2-carrier-aggregation"
+      },
+      {
+        "page": 13,
+        "url": "https://www.itu.int/pub/R-REP-M.2410-2017"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nokia.com/about-us/news/releases/2023/02/28/nokia-qualcomm-and-t-mobile-achieve-industry-first-5g-carrier-aggregation-combining-5-component-carriers-mwc23/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nokia.com/about-us/newsroom/articles/5g-carrier-aggregation-explained/#:~:text=Carrier%20Aggregation%20is%20a%20software,enhance%20the%20end%20user%20experience"
+      },
+      {
+        "page": 13,
+        "url": "https://www.t-mobile.com/news/network/t-mobile-delivers-another-worlds-first-with-6-carrier-aggregation"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3387514.3405882"
+      },
+      {
+        "page": 17,
+        "url": "https://facebook.github.io/prophet/docs/diagnostics.html"
+      }
+    ]
+  },
+  {
+    "paper_id": "P02",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672268&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672268"
+      },
+      {
+        "page": 3,
+        "url": "https://github.com/duowuyms/NetLLM"
+      },
+      {
+        "page": 13,
+        "url": "http://mediapm.edgesuite.net/dash/public/nightly/samples/dash-if-reference-player/index.html."
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/ArchieGertsman/spark-sched-sim"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016"
+      },
+      {
+        "page": 14,
+        "url": "https://chat.openai.com/chat"
+      },
+      {
+        "page": 15,
+        "url": "https://spark.apache.org/docs/latest/job-scheduling.html"
+      },
+      {
+        "page": 17,
+        "url": "https://github.com/ArchieGertsman/spark-sched-sim/tree/main/models/decima"
+      },
+      {
+        "page": 17,
+        "url": "https://github.com/GenetProject/Genet/tree/main/src/emulator/abr/pensieve/data/mahimahi_new_best_models/ADR_model"
+      }
+    ]
+  },
+  {
+    "paper_id": "P03",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672213&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672213"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 6,
+        "url": "https://github.com/acsl-technion/SwitchV2P"
+      },
+      {
+        "page": 13,
+        "url": "https://aws.amazon.com/vpc"
+      },
+      {
+        "page": 13,
+        "url": "https://azure.microsoft.com/en-us/products/virtual-network"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/containers"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/vpc"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3229584.3229586"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC1853"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC2992"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC8926"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC8985"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC9000"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC9002"
+      },
+      {
+        "page": 13,
+        "url": "https://dropbox.tech/infrastructure/boosting-dropbox-upload-speed"
+      },
+      {
+        "page": 13,
+        "url": "https://gvisor.dev/blog/2021/08/31/gvisor-rack/"
+      },
+      {
+        "page": 13,
+        "url": "https://techcommunity.microsoft.com/t5/networking-blog/algorithmic-improvements-boost-tcp-performance-on-the-internet/ba-p/2347061"
+      },
+      {
+        "page": 13,
+        "url": "https://www.cisco.com/c/en/us/solutions/collateral/data-center-virtualization/application-centric-infrastructure/white-paper-c11-739989.html "
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/network-io/programmable-ethernet-switch/p4-suite/p4-studio.html "
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/network-io/programmable-ethernet-switch/tofino-series/tofino.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nsnam.org/"
+      },
+      {
+        "page": 14,
+        "url": "https://staging.p4.org/p4-spec/docs/P4-16-v1.2.4.html"
+      },
+      {
+        "page": 14,
+        "url": "https://www.kernel.org/doc/Documentation/networking/ip-sysctl.txt"
+      }
+    ]
+  },
+  {
+    "paper_id": "P04",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672272&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672272"
+      },
+      {
+        "page": 13,
+        "url": "https://arxiv.org/abs/2310.16136"
+      },
+      {
+        "page": 13,
+        "url": "https://casetext.com/case/hiq-labs-inc-v-linkedin-corp-5"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.fcc.gov/public/attachments/DA-23-1172A1.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip"
+      },
+      {
+        "page": 13,
+        "url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data"
+      },
+      {
+        "page": 13,
+        "url": "https://ssrn.com/abstract=3897867"
+      },
+      {
+        "page": 13,
+        "url": "https://www.capito.senate.gov/news/press-releases/capito-cautions-fcc-on-rdof-funding-for-frontier"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fastly.com/blog/digital-divide"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/affordable-connectivity-program"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/general/e-rate-schools-libraries-usf-program"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/general/lifeline-program-low-income-consumers"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/general/rural-health-care-program"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fcc.gov/implementing-rural-digital-opportunity-fund-rdof-auction"
+      },
+      {
+        "page": 13,
+        "url": "https://www.google.com/search?q=ctc+alabama+speed+test&oq=ctc+alabama+speed+test&aqs=chrome..69i57j33i160.6405j0j4&sourceid=chrome&ie=UTF-8"
+      },
+      {
+        "page": 13,
+        "url": "https://www.justice.gov/opa/press-release/file/1507126/download"
+      },
+      {
+        "page": 13,
+        "url": "https://www.ookla.com/analysis"
+      },
+      {
+        "page": 13,
+        "url": "https://www.psc.ms.gov/sites/default/files/2020-09/Presley_Issues_Investigative_Subpoena_to_AT_T.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usac.org/high-cost/annual-requirements/submit-data-in-the-hubb/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usac.org/high-cost/funds/caf-phase-ii/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usac.org/high-cost/resources/fcc-rural-broadband-accountability-plan/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usac.org/high-cost/resources/fund-verification-reviews/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.wsj.com/business/telecom/charter-internet-low-income-funding-037a9531"
+      },
+      {
+        "page": 13,
+        "url": "https://www.zillow.com/"
+      },
+      {
+        "page": 14,
+        "url": "https://arxiv.org/abs/2110.12038"
+      },
+      {
+        "page": 14,
+        "url": "https://broadbandbreakfast.com/north-carolina-reaches-20-million-settlement-with-frontier/?ref=alerts-newsletter"
+      },
+      {
+        "page": 14,
+        "url": "https://broadbandusa.ntia.gov/funding-programs/broadband-equity-access-and-deployment-bead-program"
+      },
+      {
+        "page": 14,
+        "url": "https://broadbandusa.ntia.gov/funding-programs/digital-equity-act-programs"
+      },
+      {
+        "page": 14,
+        "url": "https://ssrn.com/abstract=3748769"
+      },
+      {
+        "page": 14,
+        "url": "https://www.gao.gov/products/gao-20-27"
+      }
+    ]
+  },
+  {
+    "paper_id": "P05",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672269&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672269"
+      },
+      {
+        "page": 1,
+        "url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 2,
+        "url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts"
+      },
+      {
+        "page": 13,
+        "url": "https://5g-tools.com/5g-nr-throughput-calculator/"
+      },
+      {
+        "page": 13,
+        "url": "https://5gstore.com/blog/2021/04/08/understanding-rssi-rsrp-and-rsrq/"
+      },
+      {
+        "page": 13,
+        "url": "https://aws.amazon.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://aws.amazon.com/about-aws/whats-new/2021/12/aws-general-availability-aws-wavelength-germany/"
+      },
+      {
+        "page": 13,
+        "url": "https://azure.microsoft.com/en-us/"
+      },
+      {
+        "page": 13,
+        "url": "https://bitmovin.com/mpeg-dash-hls-segment-length/"
+      },
+      {
+        "page": 13,
+        "url": "https://books.google.com/books?id=NoRjyAEACAAJ"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/TMM.2021.3079288"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3339825.3397042"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3517745.3561465"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3523230.3523236"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544217"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3618257.3624814"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Bounded_variation"
+      },
+      {
+        "page": 13,
+        "url": "https://git2.networks.imdea.org/wng/5g-eu-roaming"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Dash-Industry-Forum/dash.js"
+      },
+      {
+        "page": 13,
+        "url": "https://gyokovsolutions.com/g-nettrack/"
+      },
+      {
+        "page": 13,
+        "url": "https://signalsresearch.com/issue/srgs-super-bowl-scouting-report-of-lte-and-5g-cellular-capacity/"
+      },
+      {
+        "page": 13,
+        "url": "https://software.es.net/iperf/"
+      },
+      {
+        "page": 13,
+        "url": "https://spectrum.ieee.org/5g-rollout-disappointments"
+      },
+      {
+        "page": 13,
+        "url": "https://telecoms.com/483122/infographic-who-are-the-mno-market-share-leaders-in-europe/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.accuver.com/sub/products/view.php?idx=6&ckattempt=2"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138100_138199/13810101/17.05.00_60/ts_13810101v170500p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138100_138199/13810102/15.04.00_60/ts_13810102v150400p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138100_138199/138104/15.02.00_60/ts_138104v150200p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/16.02.00_60/ts_138211v160200p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138213/17.01.00_60/ts_138213v170100p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138214/16.02.00_60/ts_138214v160200p.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.fiercewireless.com/tech/att-dials-5g-sa-uplink-2-carrier-aggregation"
+      },
+      {
+        "page": 13,
+        "url": "https://www.forbes.com/sites/forbestechcouncil/2022/02/17/the-reality-of-5g-in-the-us-and-what-needs-to-be-done"
+      },
+      {
+        "page": 13,
+        "url": "https://www.forbes.com/sites/tmobile/2021/04/20/why-mid-band-spectrum-is-the-5g-sweet-spot/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Documents/S01-1_Requirements%20for%20IMT-2020_Rev.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.lightreading.com/5g/how-and-why-t-mobile-sidestepped-mmwave-5g/d/d-id/773678"
+      },
+      {
+        "page": 13,
+        "url": "https://www.mwcbarcelona.com/press-releases/second-wave-of-5g-30-countries-to-launch-services-in-2023"
+      },
+      {
+        "page": 13,
+        "url": "https://www.speedtest.net/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.verizon.com/about/news/customers-chicago-and-minneapolis-are-first-world-get-5g-enabled-smartphones-connected-5g"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3339825.3394938"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3387514.3405882"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3477086.3480843"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3651890.3672250"
+      },
+      {
+        "page": 14,
+        "url": "https://en.wikipedia.org/wiki/C_band_(IEEE)"
+      },
+      {
+        "page": 14,
+        "url": "https://www.lifewire.com/why-5g-has-been-disappointing-so-far-5115299"
+      },
+      {
+        "page": 14,
+        "url": "https://www.luxcarta.com/blog/rf-planning/mmwave-5g/"
+      },
+      {
+        "page": 14,
+        "url": "https://www.nperf.com/en/map/5g"
+      },
+      {
+        "page": 14,
+        "url": "https://www.statista.com/statistics/199359/market-share-of-wireless-carriers-in-the-us-by-subscriptions/"
+      },
+      {
+        "page": 14,
+        "url": "https://www.t-mobile.com/news/network/t-mobile-supercharges-5g-standalone-uplink-speeds-with-carrier-aggregation-first"
+      },
+      {
+        "page": 15,
+        "url": "https://github.com/SIGCOMM24-5GinMidBands/artifacts"
+      }
+    ]
+  },
+  {
+    "paper_id": "P06",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672224&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672224"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/blog/topics/systems/introducing-falcon-a-reliable-low-latency-hardware-transport"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/j.comnet.2018.11.033"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/MICRO.2016.7783710"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2254756.2254766"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2872362.2872367"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2934872.2934891"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3050220.3060609"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3289602.3293924"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3341301.3359657"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3387514.3405851"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3445814.3446724"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544230"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC0777"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC0879"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC1885"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/CCX-Stingray/Getting-Started"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Mellanox/sockperf"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/NetSys/bess"
+      },
+      {
+        "page": 13,
+        "url": "https://hewlettpackard.github.io/netperf/"
+      },
+      {
+        "page": 13,
+        "url": "https://iperf.fr/"
+      },
+      {
+        "page": 13,
+        "url": "https://man7.org/linux/man-pages/man8/iptables.8.html"
+      },
+      {
+        "page": 13,
+        "url": "https://man7.org/linux/man-pages/man8/tc.8.html"
+      },
+      {
+        "page": 13,
+        "url": "https://network.nvidia.com/files/doc-2020/sb-asap2.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://redis.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.alibabacloud.com/blog/599183?spm=a3c0i.23458820.2359477120.3.76806e9bESi3SD"
+      },
+      {
+        "page": 13,
+        "url": "https://www.alibabacloud.com/help/en/virtual-private-cloud/latest/flow-logs-overview"
+      },
+      {
+        "page": 13,
+        "url": "https://www.alibabacloud.com/help/en/virtual-private-cloud/latest/traffic-mirroring-overview"
+      },
+      {
+        "page": 13,
+        "url": "https://www.broadcom.com/solutions/data-center/cloud-scale-networking"
+      },
+      {
+        "page": 13,
+        "url": "https://www.dpdk.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.hcltech.com/sites/default/files/documents/inline-migration/hcls_ovs_acceleration_solution_brief-1-8-2020.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/asics/easics.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.netfilter.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.netronome.com/media/documents/WP_OVS-TC_40G.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nginx.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/firestone"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi18/presentation/dalton"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi18/presentation/firestone"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/ghasemirahni"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/osdi20/presentation/brunella"
+      },
+      {
+        "page": 13,
+        "url": "https://www.xilinx.com/publications/solution-briefs/partner/vvdn-ovs-solution-brief.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://zeek.org/"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1109/ANCS.2013.6665175"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1109/MM.2020.3016891"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1109/NFV-SDN.2015.7387411"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/1400097.1400108"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2413176.2413185"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2829988.2787472"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3452296.3472914"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3503222.3507711"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544226"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544227"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544238"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3603269.3604859"
+      },
+      {
+        "page": 14,
+        "url": "https://www.microsoft.com/en-us/research/publication/a-reconfigurable-fabric-for-accelerating-large-scale-datacenter-services/"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/atc12/technical-sessions/presentation/rizzo"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi19/presentation/pontarelli"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/sanaee"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/zhou"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/scazzariello"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/osdi23/presentation/sadok"
+      }
+    ]
+  },
+  {
+    "paper_id": "P07",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672254&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672254"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0001-5878-0765"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0001-8925-4661"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0003-4082-7865"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0009-0003-2930-1982"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0009-0004-4767-945X"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0009-0005-8203-1242"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 13,
+        "url": "http://http2.github.io/compression-spec/compression-spec.html"
+      },
+      {
+        "page": 13,
+        "url": "http://lightstep.com/"
+      },
+      {
+        "page": 13,
+        "url": "http://www.deeplearningbook.org"
+      },
+      {
+        "page": 13,
+        "url": "https://blog.postman.com/what-is-an-api-endpoint/"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/kubernetes-engine/docs/concepts/horizontalpodautoscaler"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/kubernetes-engine/docs/concepts/verticalpodautoscaler"
+      },
+      {
+        "page": 13,
+        "url": "https://cloudnativeebpfdayna22.sched.com/event/1Auyh/opentelemetry-or-ebpf-that-is-the-question-omid-azizi-new-relic-pixie"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.oracle.com/en-us/iaas/Content/Functions/Tasks/functionstracing.htm"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.px.dev/"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.python.org/3/library/http.client.html"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Bayesian_information_criterion"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Central_limit_theorem"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/P-value#Usage"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Student%27s_t-test#Independent_two-sample_t-test"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Water_filling_algorithm"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Gurobi"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/algun/jaeger-nodejs-example"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/alibaba/clusterdata"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/giltene/wrk2"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/kubernetes/autoscaler/issues/4016"
+      },
+      {
+        "page": 13,
+        "url": "https://grpc.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://http2.github.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://istio.io"
+      },
+      {
+        "page": 13,
+        "url": "https://kubernetes.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://nodejs.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://opentelemetry.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://opentelemetry.io/docs/concepts/sampling/#head-sampling"
+      },
+      {
+        "page": 13,
+        "url": "https://scikit-learn.org/stable/modules/mixture.html"
+      },
+      {
+        "page": 13,
+        "url": "https://scikit-learn.org/stable/modules/mixture.html#expectation-maximization"
+      },
+      {
+        "page": 13,
+        "url": "https://thrift.apache.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.datadoghq.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.docker.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.dynatrace.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.ibm.com/cloud/instana"
+      },
+      {
+        "page": 13,
+        "url": "https://www.jaegertracing.io/"
+      },
+      {
+        "page": 13,
+        "url": "https://zipkin.io/"
+      }
+    ]
+  },
+  {
+    "paper_id": "P08",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672225&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672225"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1007/s10994-021-05946-3"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3359989.3365408"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3387514.3405894"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3517745.3561430"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544257"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3603269.3604827"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3626111.3628196"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC1157"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/inet-tub/ns3-datacenter"
+      },
+      {
+        "page": 13,
+        "url": "https://proceedings.mlr.press/v168/djeumou22a.html"
+      },
+      {
+        "page": 13,
+        "url": "https://proceedings.mlr.press/v48/gal16.html"
+      },
+      {
+        "page": 13,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/734e6bfcd358e25ac1db0a4241b95651-Paper.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.arista.com/assets/data/pdf/Whitepapers/Arista_LANZ_Overview_TechBulletin_0213.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm56850-series"
+      },
+      {
+        "page": 13,
+        "url": "https://www.gurobi.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nsnam.org/"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1109/TSC.2023.3323697"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3529836.3529861"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544222"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544251"
+      },
+      {
+        "page": 14,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+      }
+    ]
+  },
+  {
+    "paper_id": "P09",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672215&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672215"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.nvidia.com/sdk-v2.2.0/pdf/pcc-programming-guide.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Mellanox/mlnx-tools"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/gengyl08/SENIC"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/linux-rdma/perftest/"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/vishal1303/PIEO-Scheduler"
+      },
+      {
+        "page": 13,
+        "url": "https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-6-en-card.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/sku/225389/intel-agilex-7-fpga-fseries-023-r25a/specifications.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/documents/datasheet-nvidia-bluefield-3-dpu.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/networking/ethernet-adapters/connectx-7-datasheet-Final.pdf"
+      }
+    ]
+  },
+  {
+    "paper_id": "P10",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672230&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672230"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/j.comnet.2021.108323"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/j.jalgor.2003.12.001"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/j.jnca.2022.103561"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/FCCM48280.2020.00015"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/TNET.2022.3142126"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/TPDS.2021.3136575"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2486001.2486011"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2656877.2656890"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2999572.2999607"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3098822.3098823"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3341302.3342085"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3359989.3365408"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3387514.3405852"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3457175.3457178"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3603269.3604864"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/P4runpro/P4runpro"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Princeton-Cabernet/p4-projects/tree/master/HyperLogLog-tofino"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Z3Prover/z3"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/appneta/tcpreplay"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/dabeaz/ply"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/netx-repo/netcache-p4"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/p4lang/p4c"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/p4lang/tutorials"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/the-tcpdump-group/libpcap"
+      },
+      {
+        "page": 13,
+        "url": "https://p4.org"
+      },
+      {
+        "page": 13,
+        "url": "https://riscv.org"
+      },
+      {
+        "page": 13,
+        "url": "https://trex-tgn.cisco.com"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/network-io/intelligent-fabric-processors/p4-insight.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/network-io/intelligent-fabric-processors/tofino-2.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/network-io/programmable-ethernet-switch/tofino-series/tofino.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi20/presentation/barbette"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi21/presentation/lao"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/addanki"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/feng"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/hogan"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi24/presentation/gao-jiaqi"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi24/presentation/khashab"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1109/MM.2014.61"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2070562.2070569"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2342356.2342427"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2934872.2934906"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3050220.3063772"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3098822.3098824"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3230543.3230552"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3318464.3389698"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3386367.3431298"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3452296.3472889"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3603269.3604835"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi21/presentation/sapio"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi21/presentation/zhao"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/wang-tao"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/zeng"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/zhu"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/qiu"
+      }
+    ]
+  },
+  {
+    "paper_id": "P11",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672243&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      }
+    ]
+  },
+  {
+    "paper_id": "P12",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672258&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672258"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/FIGRET/figret.git"
+      }
+    ]
+  },
+  {
+    "paper_id": "P13",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672244&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672244"
+      },
+      {
+        "page": 12,
+        "url": "http://aws.amazon.com/cloudwatch/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.barefootnetworks.com/technology/#tofino"
+      },
+      {
+        "page": 12,
+        "url": "https://www.electronicdesign.com/technologies/embedded/article/21268245/electronic-design-compact-128-core-cpu-elevates-efficiency-of-cloud-data-centers"
+      },
+      {
+        "page": 13,
+        "url": "http://www.gurobi.com"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/p4lang/p4c"
+      },
+      {
+        "page": 13,
+        "url": "https://www.ibm.com/analytics/cplex-optimizer"
+      },
+      {
+        "page": 13,
+        "url": "https://www.telecomtv.com/content/digital-platforms-services/data-center-switch-silicon-developments-keep-the-market-future-proof-39271/"
+      },
+      {
+        "page": 14,
+        "url": "https://www.gurobi.com/documentation/9.0/refman/working_with_multiple_obje.html"
+      },
+      {
+        "page": 14,
+        "url": "https://www.intel.com/content/www/us/en/products/network-io/programmable-ethernet-switch/tofino-2-series.html"
+      }
+    ]
+  },
+  {
+    "paper_id": "P14",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672255&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672255"
+      },
+      {
+        "page": 13,
+        "url": "http://dl.acm.org/citation.cfm?id=1367985.1367993"
+      },
+      {
+        "page": 13,
+        "url": "http://dl.acm.org/citation.cfm?id=2789770.2789798"
+      },
+      {
+        "page": 13,
+        "url": "http://dl.acm.org/citation.cfm?id=3000850.3000887"
+      },
+      {
+        "page": 13,
+        "url": "https://cloud.google.com/blog/products/networking/tcp-bbr-congestion-control-comes-to-gcp-your-internet-just-got-faster"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1400097.1400105"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2063166.2071893"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2339530.2339576"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3236386.3241340"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3278532.3278574"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3341216.3342211"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3366693"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3452296.3472928"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3484266.3487381"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3517745.3561444"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/383059.383083"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.23919/IFIPNetworking57963.2023.10186432"
+      },
+      {
+        "page": 13,
+        "url": "https://engineering.fb.com/2019/11/17/video-engineering/copa/"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/Brown-NSG/inspector-gadget"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/NUS-SNL/Gordon/blob/master/Scripts/tcpClassify.py"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/NetSys/bess"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/cisagov/findcdn"
+      },
+      {
+        "page": 13,
+        "url": "https://nghttp2.org/documentation/h2load.1.html"
+      },
+      {
+        "page": 13,
+        "url": "https://software.es.net/iperf/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.flux.utah.edu/paper/duplyakin-atc19"
+      },
+      {
+        "page": 13,
+        "url": "https://www.prnewswire.com/news-releases/akamai-acquires-fastsoft-169678966.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi18/presentation/arun"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi18/presentation/dong"
+      },
+      {
+        "page": 14,
+        "url": "http://dl.acm.org/citation.cfm?id=1972457.1972468"
+      },
+      {
+        "page": 14,
+        "url": "http://dl.acm.org/citation.cfm?id=2482626.2482670"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2486001.2486020"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3355369.3355604"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3365609.3365855"
+      },
+      {
+        "page": 14,
+        "url": "https://github.com/zakird/crux-top-lists"
+      }
+    ]
+  },
+  {
+    "paper_id": "P15",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672214&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672214"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.nvidia.com/https:/docs.nvidia.com/dgx-superpod-reference-architecture-dgx-h100.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://eda.ncsu.edu/freepdk/freepdk45/"
+      },
+      {
+        "page": 13,
+        "url": "https://nplang.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://ultraethernet.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.amd.com/en/accelerators/pensando"
+      },
+      {
+        "page": 13,
+        "url": "https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm56880-series"
+      },
+      {
+        "page": 13,
+        "url": "https://www.cisco.com/c/en/us/solutions/silicon-one.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/collections/products/ethernet/multi-host-controllers/fm6000-controllers.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/network-io/intelligent-fabric-processors/tofino-2.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/network-io/ipu.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.marvell.com/content/dam/marvell/en/public-collateral/embedded-processors/marvell-liquidio-III-solutions-brief.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nvidia.com/en-us/networking/products/data-processing-unit/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.nvidia.com/en-us/networking/products/ethernet/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/dc-ultra.html"
+      },
+      {
+        "page": 14,
+        "url": "https://arxiv.org/abs/2307.12169"
+      },
+      {
+        "page": 14,
+        "url": "https://riscv.org/wp-content/uploads/2019/06/riscv-spec.pdf"
+      }
+    ]
+  },
+  {
+    "paper_id": "P16",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672261&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672261"
+      },
+      {
+        "page": 13,
+        "url": "https://books.google.com/books?id=BpkALHFTnhUC"
+      },
+      {
+        "page": 13,
+        "url": "https://cs.stanford.edu/people/eroberts/cs201/projects/2010-11/NetNeutrality/Articles/Proponents.html"
+      },
+      {
+        "page": 13,
+        "url": "https://developers.cloudflare.com/queues/"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/65.690972"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/90.974523"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1282380.1282402"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3341302.3342075"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3464994.3464998"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3649171.3649175"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC6770"
+      },
+      {
+        "page": 13,
+        "url": "https://fabric-testbed.net"
+      },
+      {
+        "page": 13,
+        "url": "https://netflixtechblog.com/edge-authentication-and-token-agnostic-identity-propagation-514e47e0b602"
+      },
+      {
+        "page": 13,
+        "url": "https://pc.nanog.org/static/published/meetings/NANOG76/1972/20190610_Labovitz_Internet_Traffic_2009-2019_v1.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://raw.githubusercontent.com/google/psp/main/doc/PSP_Arch_Spec.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://support.apple.com/en-us/HT212614"
+      },
+      {
+        "page": 13,
+        "url": "https://www.aol.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.cdnplanet.com/cdns-by-country/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.flux.utah.edu/paper/duplyakin-atc19"
+      },
+      {
+        "page": 13,
+        "url": "https://www.kentik.com/blog/exploring-the-latest-rpki-rov-adoption-numbers/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.svta.org/product/svta2007/"
+      },
+      {
+        "page": 14,
+        "url": "http://www.timwu.org/network_neutrality.html"
+      },
+      {
+        "page": 14,
+        "url": "https://blog.apnic.net/2022/04/14/creating-an-extensible-internet/"
+      },
+      {
+        "page": 14,
+        "url": "https://blog.cloudflare.com/rpki-updates-data/"
+      },
+      {
+        "page": 14,
+        "url": "https://cloud.google.com/blog/products/identity-security/announcing-psp-security-protocol-is-now-open-source"
+      },
+      {
+        "page": 14,
+        "url": "https://developers.cloudflare.com/r2/"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2656877.2656887"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3340301.3341128"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3626111.3628213"
+      },
+      {
+        "page": 14,
+        "url": "https://goo.gl/0VvQ8G"
+      },
+      {
+        "page": 14,
+        "url": "https://web.dev/articles/fast-ads-matter"
+      },
+      {
+        "page": 14,
+        "url": "https://www.zadara.com/federated-edge/"
+      }
+    ]
+  },
+  {
+    "paper_id": "P17",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672239&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672239"
+      },
+      {
+        "page": 2,
+        "url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+      },
+      {
+        "page": 13,
+        "url": "https://developer.nvidia.com/nccl"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/S0167-8191(06)80021-9"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/HPCA47549.2020.00056"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/IPDPS47924.2020.00113"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/MM.2021.3091475"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1080776.1080792"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1592568.1592576"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2018436.2018448"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2390231.2390237"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2619239.2626315"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2619239.2626322"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2619239.2626334"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2785956.2787480"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2872362.2872368"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2934872.2934888"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3230543.3230569"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3387514.3405894"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3419111.3421307"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.21437/INTERSPEECH.2017-556"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Equal-cost_multi-path_routing"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/Multi-commodity_flow_problem"
+      },
+      {
+        "page": 13,
+        "url": "https://en.wikipedia.org/wiki/RDMA_over_Converged_Ethernet"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/NVIDIA/Megatron-LM/tree/main/examples/gpt3"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/alibaba/x-deeplearning"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/features/copilot"
+      },
+      {
+        "page": 13,
+        "url": "https://github.com/intel/pcm"
+      },
+      {
+        "page": 13,
+        "url": "https://pytorch.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.adobe.com/sensei/generative-ai/firefly.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.amd.com/en/developer/uprof.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.microsoft.com/en-us/microsoft-365"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/atc19/presentation/jeon"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/atc23/presentation/li-jiamin"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/hotcloud20/presentation/jyothi"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi15/technical-sessions/presentation/bai"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi19/presentation/gu"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi21/presentation/lao"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/grandl_graphene"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/osdi20/presentation/jiang"
+      },
+      {
+        "page": 14,
+        "url": "https://arxiv.org/abs/2107.07442"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1016/J.JPDC.2008.09.002"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/2741948.2741957"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3341301.3359642"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3341302.3342085"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3470496.3533044"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3544216.3544224"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3563766.3564096"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/3563766.3564115"
+      },
+      {
+        "page": 14,
+        "url": "https://doi.org/10.1145/800141.804691"
+      },
+      {
+        "page": 14,
+        "url": "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi20/presentation/mahajan"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/liu-kefei"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/liu-tianfeng"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/mahajan"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/shah"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/wang-weitao"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi23/presentation/zheng"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/nsdi24/presentation/rajasekaran"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/osdi18/presentation/xiao"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/osdi20/presentation/xiao"
+      },
+      {
+        "page": 14,
+        "url": "https://www.usenix.org/conference/osdi20/presentation/zhao-hanyu"
+      }
+    ]
+  },
+  {
+    "paper_id": "P18",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672234&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672234"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 2,
+        "url": "https://github.com/SUSSdeveloper/SUSS"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1109/LCN.2014.6925770"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC3390"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC4782"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC5166"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC6928"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC8290"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.17487/RFC9406"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.17487/RFC9438"
+      }
+    ]
+  },
+  {
+    "paper_id": "P19",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672262&domain=pdf&date_stamp=2024-08-04"
+      }
+    ]
+  },
+  {
+    "paper_id": "P20",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672226&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672226"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 12,
+        "url": "http://deepblue.lib.umich.edu/handle/2027.42/163001"
+      },
+      {
+        "page": 12,
+        "url": "https://digital-library.theiet.org/content/journals/10.1049/ip-cdt_20041224"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1109/JSEN.2022.3163548"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1109/TVLSI.2018.2883642"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1109/TWC.2023.3250263"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/3387514.3405866"
+      },
+      {
+        "page": 12,
+        "url": "https://www.analog.com/en/products/adrf5144.html"
+      },
+      {
+        "page": 12,
+        "url": "https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/eval-adl6010.html"
+      },
+      {
+        "page": 12,
+        "url": "https://www.analog.com/media/en/technical-documentation/user-guides/ev-tinyrad24g-ug-1709.pdf"
+      },
+      {
+        "page": 12,
+        "url": "https://www.minicircuits.com/pdfs/ZC2PD-18263-S+.pdf"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi21/presentation/katanbaf"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi22/presentation/guo"
+      },
+      {
+        "page": 13,
+        "url": "https://arxiv.org/abs/1611.00096"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/ISCAS.2005.1464519"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/RADAR.2017.7944444"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3230543.3230565"
+      }
+    ]
+  },
+  {
+    "paper_id": "P21",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672267&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672267"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 12,
+        "url": "http://luxik.cdi.cz/~devik/qos/htb/"
+      },
+      {
+        "page": 12,
+        "url": "https://docs.vmware.com/en/VMware-SD-WAN/3.3/VMware-SD-WAN-by-VeloCloud-Administration-Guide/GUID-EE8C35B8-FA4E-4C59-9AC2-4FD14509F60C.html"
+      },
+      {
+        "page": 12,
+        "url": "https://github.com/PhantomQueuePolicer"
+      },
+      {
+        "page": 12,
+        "url": "https://www.att.com/support/article/wireless/KM1169198/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/sd-wan/what-is-sd-wan.html"
+      },
+      {
+        "page": 12,
+        "url": "https://www.cisco.com/c/en/us/support/docs/quality-of-service-qos/qos-policing/19645-policevsshape.html#traffic"
+      },
+      {
+        "page": 13,
+        "url": "https://www.t-mobile.com/tv-streaming/binge-on"
+      },
+      {
+        "page": 13,
+        "url": "https://www.verizon.com/about/news/verizon-customers-can-save-more-2024"
+      }
+    ]
+  },
+  {
+    "paper_id": "P22",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672248&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672248"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0002-5968-0106"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0002-6294-9604"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0002-6361-7687"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0002-8306-3407"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0003-2579-1147"
+      },
+      {
+        "page": 1,
+        "url": "https://orcid.org/0000-0003-2770-4799"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 12,
+        "url": "http://wiki.bluespec.com/bluespec-systemverilog-and-compiler"
+      },
+      {
+        "page": 12,
+        "url": "http://www.qsfp-dd.com/wp-content/uploads/2020/08/QSFP-DD-Hardware-rev5.1.pdf"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1109/PHOTWTM.2010.5421958"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/1851182.1851223"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/1879141.1879175"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/2486001.2486007"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/2619239.2626328"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/2785956.2787492"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/2934872.2934885"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/2934872.2934911"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/3098822.3098838"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1145/3519935.3520020"
+      },
+      {
+        "page": 12,
+        "url": "https://doi.org/10.1364/OL.39.005244"
+      },
+      {
+        "page": 12,
+        "url": "https://github.com/TritonNetworking/opera-sim"
+      },
+      {
+        "page": 12,
+        "url": "https://reconfigurable-networks.github.io/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.intel.com/content/www/us/en/software-kit/750637/modelsim-intel-fpgas-standard-edition-software-version-20-1.html"
+      },
+      {
+        "page": 12,
+        "url": "https://www.macom.com/products/product-detail/M21605/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi15/technical-sessions/presentation/grosvenor"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/legtchenko"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi20/presentation/mellette"
+      },
+      {
+        "page": 12,
+        "url": "https://www.usenix.org/conference/nsdi24/presentation/lei"
+      },
+      {
+        "page": 13,
+        "url": "http://de5-net.terasic.com.tw"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/IEEESTD.2011.6032693"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/TNET.2019.2918782"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1851182.1851222"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/2670518.2673885"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3341302.3342090"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544266"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3544216.3544269"
+      },
+      {
+        "page": 13,
+        "url": "https://www.intel.com/content/www/us/en/products/details/fpga/stratix.html"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/chen_kai"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi19/presentation/shrivastav"
+      }
+    ]
+  },
+  {
+    "paper_id": "P23",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672251&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://bgproutes.io/"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672251"
+      },
+      {
+        "page": 2,
+        "url": "https://bgproutes.io"
+      },
+      {
+        "page": 8,
+        "url": "https://bgproutes.io"
+      },
+      {
+        "page": 9,
+        "url": "https://bgproutes.io"
+      },
+      {
+        "page": 12,
+        "url": "https://asrank.caida.org/"
+      },
+      {
+        "page": 12,
+        "url": "https://bgp.tools/"
+      },
+      {
+        "page": 12,
+        "url": "https://bgpwatch.cgtf.net/"
+      },
+      {
+        "page": 12,
+        "url": "https://blog.bgpkit.com/"
+      },
+      {
+        "page": 12,
+        "url": "https://citizenlab.ca/2012/12/"
+      },
+      {
+        "page": 12,
+        "url": "https://labs.ripe.net/author/emileaben/"
+      },
+      {
+        "page": 12,
+        "url": "https://labs.ripe.net/author/emileaben/two-years-of-selective-peering-with-ris/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.caida.org/catalog/datasets/as-relationships/"
+      },
+      {
+        "page": 12,
+        "url": "https://www.cidr-report.org/as2.0/"
+      },
+      {
+        "page": 13,
+        "url": "http://www.ripe.net/internet-coordination/news/industry-developments/"
+      },
+      {
+        "page": 13,
+        "url": "http://www.routeviews.org/peers/peering-status.html"
+      },
+      {
+        "page": 13,
+        "url": "https://arstechnica.com/security/2017/04/"
+      },
+      {
+        "page": 13,
+        "url": "https://atlas.ripe.net/"
+      },
+      {
+        "page": 13,
+        "url": "https://content.cooperate.com/post/internet_history/"
+      },
+      {
+        "page": 13,
+        "url": "https://docs.fcc.gov/public/attachments/DOC-402609A1.pdf"
+      },
+      {
+        "page": 13,
+        "url": "https://frrouting.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://https://packetvis.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://labs.ripe.net/author/kistel/ripe-ncc-measurement-data-retention-principles/"
+      },
+      {
+        "page": 13,
+        "url": "https://manrs.org/"
+      },
+      {
+        "page": 13,
+        "url": "https://ris-live.ripe.net/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.pch.net/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.peeringdb.com/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.ripe.net/data-tools/stats/ris/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.ris.ripe.net/peerlist/"
+      },
+      {
+        "page": 13,
+        "url": "https://www.sciencealert.com/over-99-percent-of-large-hadron-collider-particle-collision-data-is-lost"
+      }
+    ]
+  },
+  {
+    "paper_id": "P24",
+    "annotations": [
+      {
+        "page": 1,
+        "url": "http://crossmark.crossref.org/dialog/?doi=10.1145%2F3651890.3672217&domain=pdf&date_stamp=2024-08-04"
+      },
+      {
+        "page": 1,
+        "url": "https://doi.org/10.1145/3651890.3672217"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#available"
+      },
+      {
+        "page": 1,
+        "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current#functional"
+      },
+      {
+        "page": 13,
+        "url": "https://blog.networktocode.com/post/state-network-operations-netdevops-survey-2019/"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1016/j.ins.2014.02.035"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/90.993304"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/ALLERTON.2019.8919967"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/DSN-W.2017.10"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/ICDE.2008.4497459"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/ICNP.2002.1181415"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/INFCOM.2012.6195626"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/JSAC.2011.111002"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/MILCOM.2013.303"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/SP.2008.33"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/SURV.2011.081611.00040"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1109/TNSM.2015.2451032"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1142/S0218488502001648"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1028788.1028819"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1111322.1111330"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1376616.1376629"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1401890.1401904"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1559845.1559850"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1807167.1807218"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/1851275.1851199"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3098822.3098834"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3230543.3230583"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3243734.3243809"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.1145/3464994.3464997"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.14722/ndss.2022.23154"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.14778/1687627.1687734"
+      },
+      {
+        "page": 13,
+        "url": "https://doi.org/10.48550/ARXIV.1208.4145"
+      },
+      {
+        "page": 13,
+        "url": "https://internet2.edu/"
+      },
+      {
+        "page": 13,
+        "url": "https://ita.ee.lbl.gov/html/contrib/tcpdpriv.html"
+      },
+      {
+        "page": 13,
+        "url": "https://networkengineering.stackexchange.com/questions/16873/cisco-bgp-wrong-next-hop"
+      },
+      {
+        "page": 13,
+        "url": "https://networkengineering.stackexchange.com/questions/83133/cisco-triangle-network-with-static-routing-not-working"
+      },
+      {
+        "page": 13,
+        "url": "https://openai.com/policies/privacy-policy"
+      },
+      {
+        "page": 13,
+        "url": "https://serverfault.com/questions/257000/cisco-bgp-question-about-advertising-routes"
+      },
+      {
+        "page": 13,
+        "url": "https://www.usenix.org/conference/nsdi20/presentation/birkner"
+      },
+      {
+        "page": 13,
+        "url": "https://youtu.be/W7KtYF0gDJU"
+      }
+    ]
+  }
+]

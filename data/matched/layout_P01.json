@@ -1,0 +1,59 @@
+{
+  "paper_id": "P01",
+  "visible_tokens": [
+    "https://5g-tools.com/5g-nr-tbs-transport-block-size-calculator/.",
+    "https://developer.android.com/reference/android/telephony/",
+    "https://doi.org/10.1145/3339825.",
+    "https://doi.org/10.1145/3387514.3405882",
+    "https://doi.org/10.1145/3477086.",
+    "https://doi.org/10.1145/3544216.3544217",
+    "https://doi.org/10.1145/3618257.3624814",
+    "https://doi.org/10.1145/3651890.",
+    "https://doi.org/10.1145/3651890.3672250",
+    "https://en.wikipedia.org/wiki/5G_NR_",
+    "https://en.wikipedia.org/wiki/LTE_",
+    "https://facebook.github.io/prophet/docs/diagnostics.html",
+    "https://github.com/SIGCOMM24-5G-CA/artifact",
+    "https://signalsresearch.com/issue/srgs-",
+    "https://www.3gpp.org/technologies/",
+    "https://www.accuver.com/sub/products/view.php?idx=6&",
+    "https://www.etsi.org/deliver/etsi_ts/138100_138199/13810102/15.04.00_",
+    "https://www.itu.int/pub/R-REP-M.2410-2017.",
+    "https://www.nokia.com/about-us/news/releases/2023/02/28/nokia-",
+    "https://www.nokia.com/about-us/newsroom/articles/5g-carrier-aggregation-",
+    "https://www.t-mobile.com/news/network/t-mobile-delivers-another-",
+    "www.fiercewireless.com/tech/att-dials-5g-sa-uplink-2-carrier-aggregation."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 12,
+      "layout_line": 67,
+      "prefix": "https://www.3gpp.org/technologies/",
+      "next_token": "101-carrier-aggregation-explained."
+    },
+    {
+      "page": 13,
+      "layout_line": 14,
+      "prefix": "https://www.t-mobile.com/news/network/t-mobile-delivers-another-",
+      "next_token": "worlds-first-with-6-carrier-aggregation."
+    },
+    {
+      "page": 13,
+      "layout_line": 24,
+      "prefix": "https://www.nokia.com/about-us/newsroom/articles/5g-carrier-aggregation-",
+      "next_token": "explained/#:~:text=Carrier%20Aggregation%20is%20a%20software"
+    },
+    {
+      "page": 13,
+      "layout_line": 41,
+      "prefix": "https://www.nokia.com/about-us/news/releases/2023/02/28/nokia-",
+      "next_token": "qualcomm-and-t-mobile-achieve-industry-first-5g-carrier-aggregation-"
+    },
+    {
+      "page": 13,
+      "layout_line": 48,
+      "prefix": "https://signalsresearch.com/issue/srgs-",
+      "next_token": "super-bowl-scouting-report-of-lte-and-5g-cellular-capacity/"
+    }
+  ]
+}

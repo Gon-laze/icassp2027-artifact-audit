@@ -1,0 +1,58 @@
+{
+  "paper_id": "P23",
+  "visible_tokens": [
+    "http://www.ripe.",
+    "http://www.routeviews.org/",
+    "https://arstechnica.com/security/2017/04/.",
+    "https://asrank.caida.org/.",
+    "https://atlas.ripe.net/.",
+    "https://bgp.tools/.",
+    "https://bgproutes.io",
+    "https://bgpwatch.cgtf.net/.",
+    "https://blog.bgpkit.com/.",
+    "https://citizenlab.",
+    "https://content.cooperate.com/post/internet_history/.",
+    "https://docs.fcc.gov/public/",
+    "https://doi.org/10.1145/3651890.3672251",
+    "https://frrouting.org/.",
+    "https://https://packetvis.",
+    "https://labs.ripe.net/",
+    "https://labs.ripe.net/author/emileaben/.",
+    "https://manrs.org/.",
+    "https://ris-live.ripe.net/.",
+    "https://www.cidr-report.org/as2.0/.",
+    "https://www.pch.net/.",
+    "https://www.peeringdb.com/.",
+    "https://www.ripe.net/data-tools/stats/ris/.",
+    "https://www.ris.ripe.net/peerlist/.",
+    "https://www.sciencealert.com/over-99-percent-of-large-hadron-collider-",
+    "www.caida.org/catalog/datasets/as-relationships/.",
+    "www.routeviews.org/."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 12,
+      "layout_line": 29,
+      "prefix": "https://labs.ripe.net/",
+      "next_token": "author/emileaben/two-years-of-selective-peering-with-ris/."
+    },
+    {
+      "page": 13,
+      "layout_line": 27,
+      "prefix": "http://www.routeviews.org/",
+      "next_token": "peers/peering-status.html."
+    },
+    {
+      "page": 13,
+      "layout_line": 65,
+      "prefix": "https://www.sciencealert.com/over-99-percent-of-large-hadron-collider-",
+      "next_token": "particle-collision-data-is-lost."
+    },
+    {
+      "page": 13,
+      "layout_line": 84,
+      "prefix": "https://docs.fcc.gov/public/",
+      "next_token": "attachments/DOC-402609A1.pdf."
+    }
+  ]
+}

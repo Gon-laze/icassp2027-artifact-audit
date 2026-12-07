@@ -1,0 +1,477 @@
+{
+  "status": "PASS",
+  "longitudinal": {
+    "paper_count": 2775,
+    "venue_year_cells": 46,
+    "legacy_positive_papers": 1086,
+    "parsed_host_positive_papers": 1085,
+    "annotation_channel": {
+      "scan_ok": 2775,
+      "embedded_strict_k": 947,
+      "text_or_embedded_strict_k": 1181,
+      "strict_added_by_embedded": 95,
+      "text_or_embedded_wider_k": 1359,
+      "recovered_strict_annotation_among_text_unknown": 7
+    },
+    "current_text_replay": {
+      "successful": 2760,
+      "unknown": 15,
+      "strict_k": 1108,
+      "both_extraction_succeeded_flag_changes": 32,
+      "gains": 27,
+      "losses": 5
+    },
+    "l1_recent_all": [
+      {
+        "venue": "IMC",
+        "era": "2021-2025",
+        "paper_types": "all",
+        "n_pdfs": 376,
+        "text_extraction_unknown": 4,
+        "strict_k": 211,
+        "strict_pct": 56.117,
+        "strict_pct_if_all_unknown_match": 57.181,
+        "strict_plus_3_k": 251,
+        "strict_plus_3_pct": 66.755,
+        "strict_plus_5_k": 254,
+        "strict_plus_5_pct": 67.553,
+        "parsed_host_k": 210,
+        "parsed_host_pct": 55.851
+      },
+      {
+        "venue": "SIGCOMM",
+        "era": "2021-2025",
+        "paper_types": "all",
+        "n_pdfs": 366,
+        "text_extraction_unknown": 4,
+        "strict_k": 222,
+        "strict_pct": 60.656,
+        "strict_pct_if_all_unknown_match": 61.749,
+        "strict_plus_3_k": 233,
+        "strict_plus_3_pct": 63.661,
+        "strict_plus_5_k": 233,
+        "strict_plus_5_pct": 63.661,
+        "parsed_host_k": 222,
+        "parsed_host_pct": 60.656
+      },
+      {
+        "venue": "NSDI",
+        "era": "2021-2025",
+        "paper_types": "all",
+        "n_pdfs": 427,
+        "text_extraction_unknown": 0,
+        "strict_k": 286,
+        "strict_pct": 66.979,
+        "strict_pct_if_all_unknown_match": 66.979,
+        "strict_plus_3_k": 293,
+        "strict_plus_3_pct": 68.618,
+        "strict_plus_5_k": 293,
+        "strict_plus_5_pct": 68.618,
+        "parsed_host_k": 286,
+        "parsed_host_pct": 66.979
+      }
+    ],
+    "l1_recent_full_legacy_path": [
+      {
+        "venue": "IMC",
+        "era": "2021-2025",
+        "paper_types": "full",
+        "n_pdfs": 285,
+        "text_extraction_unknown": 4,
+        "strict_k": 186,
+        "strict_pct": 65.263,
+        "strict_pct_if_all_unknown_match": 66.667,
+        "strict_plus_3_k": 219,
+        "strict_plus_3_pct": 76.842,
+        "strict_plus_5_k": 221,
+        "strict_plus_5_pct": 77.544,
+        "parsed_host_k": 186,
+        "parsed_host_pct": 65.263
+      },
+      {
+        "venue": "SIGCOMM",
+        "era": "2021-2025",
+        "paper_types": "full",
+        "n_pdfs": 313,
+        "text_extraction_unknown": 4,
+        "strict_k": 207,
+        "strict_pct": 66.134,
+        "strict_pct_if_all_unknown_match": 67.412,
+        "strict_plus_3_k": 213,
+        "strict_plus_3_pct": 68.051,
+        "strict_plus_5_k": 213,
+        "strict_plus_5_pct": 68.051,
+        "parsed_host_k": 207,
+        "parsed_host_pct": 66.134
+      },
+      {
+        "venue": "NSDI",
+        "era": "2021-2025",
+        "paper_types": "full",
+        "n_pdfs": 427,
+        "text_extraction_unknown": 0,
+        "strict_k": 286,
+        "strict_pct": 66.979,
+        "strict_pct_if_all_unknown_match": 66.979,
+        "strict_plus_3_k": 293,
+        "strict_plus_3_pct": 68.618,
+        "strict_plus_5_k": 293,
+        "strict_plus_5_pct": 68.618,
+        "parsed_host_k": 286,
+        "parsed_host_pct": 66.979
+      }
+    ],
+    "l1_recent_full_annual_ranges_legacy_path": [
+      {
+        "venue": "IMC",
+        "min_year_pct": 45.333,
+        "max_year_pct": 80.0
+      },
+      {
+        "venue": "SIGCOMM",
+        "min_year_pct": 55.714,
+        "max_year_pct": 72.222
+      },
+      {
+        "venue": "NSDI",
+        "min_year_pct": 60.256,
+        "max_year_pct": 72.289
+      }
+    ],
+    "l1_2022_2025_program_full": [
+      {
+        "venue": "IMC",
+        "period": "2022-2025",
+        "selection": "program_full",
+        "n_pdfs": 152,
+        "text_extraction_unknown": 3,
+        "strict_k": 111,
+        "strict_pct": 73.026,
+        "strict_pct_if_all_unknown_match": 75.0,
+        "strict_plus_3_k": 120,
+        "strict_plus_3_pct": 78.947,
+        "strict_plus_5_k": 120,
+        "strict_plus_5_pct": 78.947,
+        "parsed_host_k": 111,
+        "parsed_host_pct": 73.026,
+        "current_text_k": 113,
+        "legacy_or_embedded_k": 117
+      },
+      {
+        "venue": "NSDI",
+        "period": "2022-2025",
+        "selection": "program_full",
+        "n_pdfs": 368,
+        "text_extraction_unknown": 0,
+        "strict_k": 250,
+        "strict_pct": 67.935,
+        "strict_pct_if_all_unknown_match": 67.935,
+        "strict_plus_3_k": 256,
+        "strict_plus_3_pct": 69.565,
+        "strict_plus_5_k": 256,
+        "strict_plus_5_pct": 69.565,
+        "parsed_host_k": 250,
+        "parsed_host_pct": 67.935,
+        "current_text_k": 261,
+        "legacy_or_embedded_k": 287
+      },
+      {
+        "venue": "SIGCOMM",
+        "period": "2022-2025",
+        "selection": "program_full",
+        "n_pdfs": 261,
+        "text_extraction_unknown": 4,
+        "strict_k": 169,
+        "strict_pct": 64.751,
+        "strict_pct_if_all_unknown_match": 66.284,
+        "strict_plus_3_k": 174,
+        "strict_plus_3_pct": 66.667,
+        "strict_plus_5_k": 174,
+        "strict_plus_5_pct": 66.667,
+        "parsed_host_k": 169,
+        "parsed_host_pct": 64.751,
+        "current_text_k": 169,
+        "legacy_or_embedded_k": 178
+      }
+    ],
+    "l1_added_platform_papers": {
+      "caida": 147,
+      "censys": 5,
+      "mlab": 24,
+      "ripe_atlas": 48,
+      "shodan": 1
+    },
+    "l2_total": 1986,
+    "l2_counts": {
+      "200_OK": 1419,
+      "200_REDIRECT": 164,
+      "401_AUTH": 5,
+      "403_FORBIDDEN": 5,
+      "404_GONE": 347,
+      "DNS_FAIL": 3,
+      "OTHER": 4,
+      "TIMEOUT": 39
+    },
+    "first_tag_host_counts": {
+      "bitbucket": 17,
+      "doi_data": 21,
+      "github": 1900,
+      "gitlab": 12,
+      "huggingface": 21,
+      "kaggle": 11,
+      "osf": 2,
+      "zenodo": 2
+    },
+    "github_parsed_host_count_in_legacy_pool": 1896,
+    "real_hostname_mismatches": [
+      "http://web.archive.org/web/20180517153826/https://github.com/hoshsadiq/",
+      "http://web.archive.org/web/20180517161942/https://github.com/",
+      "http://www.virustotal.com://github.com/",
+      "https://web.archive.org/web/20160829052958/https://github.com/"
+    ],
+    "l3": {
+      "cited_repo_population": 1246,
+      "sampled": 199,
+      "http_statuses": {
+        "200": 181,
+        "404": 17,
+        "0": 1
+      },
+      "literal_false_positive": {
+        "saved_match": "CC protocols.",
+        "repos": [
+          "terabit-ethernet/hostcc"
+        ]
+      },
+      "by_era": [
+        {
+          "era": "2010-2015",
+          "sampled": 49,
+          "resolving": 48,
+          "license_text_matches": 20,
+          "match_pct": 41.667,
+          "archive_phrase_matches": 0,
+          "stored_last_commit_field": 9
+        },
+        {
+          "era": "2016-2020",
+          "sampled": 75,
+          "resolving": 69,
+          "license_text_matches": 24,
+          "match_pct": 34.783,
+          "archive_phrase_matches": 0,
+          "stored_last_commit_field": 15
+        },
+        {
+          "era": "2021-2025",
+          "sampled": 75,
+          "resolving": 64,
+          "license_text_matches": 34,
+          "match_pct": 53.125,
+          "archive_phrase_matches": 0,
+          "stored_last_commit_field": 29
+        }
+      ]
+    }
+  },
+  "source_target": {
+    "paper_url_relationships": 379,
+    "paper_url_pairs_with_unique_target_and_anchor": 142,
+    "unique_urls_with_global_unique_target_and_anchor": 124,
+    "eligible_urls": 120,
+    "selected_pairs": 20,
+    "distinct_pdfs": 17,
+    "status_reversals": 17,
+    "reversal_and_two_engine_replay": 14,
+    "reversal_and_identity": 16,
+    "all_three": 13
+  },
+  "matched": {
+    "paper_count": 24,
+    "eligible": 62,
+    "labeled_source_candidates": 948,
+    "initial_role_disagreements": 27,
+    "source_refs_by_role": {
+      "author": 12,
+      "used_data": 18
+    },
+    "confirmed_refs_by_role": {
+      "author": 11,
+      "used_data": 11
+    },
+    "confirmed_used_data_papers": 5,
+    "shale_deterministic_checks": {
+      "paper_id": "P22",
+      "role": "author",
+      "source_url": "https://reconfigurable-networks.github.io",
+      "original_text": 0,
+      "line_repair": 0,
+      "pdf_uri": 1,
+      "combined": 1
+    },
+    "methods": [
+      {
+        "method": "LLM workflow",
+        "candidate_pairs": 15,
+        "author_confirmed": 6,
+        "author_recall_pct": 54.55,
+        "used_data_confirmed": 3,
+        "used_data_recall_pct": 27.27,
+        "author_confirmed_per_returned_pct": 40.0,
+        "data_confirmed_per_returned_pct": 20.0,
+        "returned_author_source_match": 7,
+        "returned_data_source_match": 4,
+        "source_matched_non_target": 3,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 1
+      },
+      {
+        "method": "script workflow",
+        "candidate_pairs": 47,
+        "author_confirmed": 8,
+        "author_recall_pct": 72.73,
+        "used_data_confirmed": 2,
+        "used_data_recall_pct": 18.18,
+        "author_confirmed_per_returned_pct": 17.02,
+        "data_confirmed_per_returned_pct": 4.26,
+        "returned_author_source_match": 9,
+        "returned_data_source_match": 2,
+        "source_matched_non_target": 36,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 0
+      },
+      {
+        "method": "URI-only control",
+        "candidate_pairs": 47,
+        "author_confirmed": 9,
+        "author_recall_pct": 81.82,
+        "used_data_confirmed": 2,
+        "used_data_recall_pct": 18.18,
+        "author_confirmed_per_returned_pct": 19.15,
+        "data_confirmed_per_returned_pct": 4.26,
+        "returned_author_source_match": 10,
+        "returned_data_source_match": 2,
+        "source_matched_non_target": 35,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 0
+      },
+      {
+        "method": "mix workflow",
+        "candidate_pairs": 53,
+        "author_confirmed": 10,
+        "author_recall_pct": 90.91,
+        "used_data_confirmed": 5,
+        "used_data_recall_pct": 45.45,
+        "author_confirmed_per_returned_pct": 18.87,
+        "data_confirmed_per_returned_pct": 9.43,
+        "returned_author_source_match": 11,
+        "returned_data_source_match": 6,
+        "source_matched_non_target": 35,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 1
+      },
+      {
+        "method": "federer 2022",
+        "candidate_pairs": 592,
+        "author_confirmed": 9,
+        "author_recall_pct": 81.82,
+        "used_data_confirmed": 7,
+        "used_data_recall_pct": 63.64,
+        "author_confirmed_per_returned_pct": 1.52,
+        "data_confirmed_per_returned_pct": 1.18,
+        "returned_author_source_match": 10,
+        "returned_data_source_match": 11,
+        "source_matched_non_target": 335,
+        "invalid_url_string": 2,
+        "unmatched_to_source_census": 234
+      },
+      {
+        "method": "host-agnostic text",
+        "candidate_pairs": 593,
+        "author_confirmed": 9,
+        "author_recall_pct": 81.82,
+        "used_data_confirmed": 7,
+        "used_data_recall_pct": 63.64,
+        "author_confirmed_per_returned_pct": 1.52,
+        "data_confirmed_per_returned_pct": 1.18,
+        "returned_author_source_match": 10,
+        "returned_data_source_match": 12,
+        "source_matched_non_target": 569,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 2
+      },
+      {
+        "method": "host-agnostic text + line repair",
+        "candidate_pairs": 739,
+        "author_confirmed": 9,
+        "author_recall_pct": 81.82,
+        "used_data_confirmed": 10,
+        "used_data_recall_pct": 90.91,
+        "author_confirmed_per_returned_pct": 1.22,
+        "data_confirmed_per_returned_pct": 1.35,
+        "returned_author_source_match": 10,
+        "returned_data_source_match": 16,
+        "source_matched_non_target": 692,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 21
+      },
+      {
+        "method": "host-agnostic PDF URI",
+        "candidate_pairs": 672,
+        "author_confirmed": 10,
+        "author_recall_pct": 90.91,
+        "used_data_confirmed": 11,
+        "used_data_recall_pct": 100.0,
+        "author_confirmed_per_returned_pct": 1.49,
+        "data_confirmed_per_returned_pct": 1.64,
+        "returned_author_source_match": 11,
+        "returned_data_source_match": 18,
+        "source_matched_non_target": 643,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 0
+      },
+      {
+        "method": "host-agnostic combined control",
+        "candidate_pairs": 964,
+        "author_confirmed": 11,
+        "author_recall_pct": 100.0,
+        "used_data_confirmed": 11,
+        "used_data_recall_pct": 100.0,
+        "author_confirmed_per_returned_pct": 1.14,
+        "data_confirmed_per_returned_pct": 1.14,
+        "returned_author_source_match": 12,
+        "returned_data_source_match": 18,
+        "source_matched_non_target": 913,
+        "invalid_url_string": 0,
+        "unmatched_to_source_census": 21
+      }
+    ],
+    "used_data_without_p23": [
+      {
+        "method": "LLM workflow",
+        "input_hits_without_P23": 0,
+        "input_reference_without_P23": 5
+      },
+      {
+        "method": "script workflow",
+        "input_hits_without_P23": 2,
+        "input_reference_without_P23": 5
+      },
+      {
+        "method": "URI-only control",
+        "input_hits_without_P23": 2,
+        "input_reference_without_P23": 5
+      },
+      {
+        "method": "mix workflow",
+        "input_hits_without_P23": 2,
+        "input_reference_without_P23": 5
+      },
+      {
+        "method": "federer 2022",
+        "input_hits_without_P23": 2,
+        "input_reference_without_P23": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "paper_id": "P08",
+  "visible_tokens": [
+    "https://doi.org/10.1007/s10994-021-",
+    "https://doi.org/10.1109/",
+    "https://doi.org/10.1145/",
+    "https://doi.org/10.1145/3387514.3405894",
+    "https://doi.org/10.1145/3517745.3561430",
+    "https://doi.org/10.1145/3544216.",
+    "https://doi.org/10.1145/3544216.3544251",
+    "https://doi.org/10.1145/3603269.3604827",
+    "https://doi.org/10.1145/3626111.3628196",
+    "https://doi.org/10.1145/3651890.3672225",
+    "https://github.com/inet-tub/ns3-datacenter.",
+    "https://proceedings.mlr.press/v168/djeumou22a.html",
+    "https://proceedings.neurips.cc/paper_files/",
+    "https://proceedings.neurips.cc/paper_files/paper/2018/file/",
+    "https://proceedings.neurips.cc/paper_files/paper/2020/",
+    "https://www.arista.com/assets/data/pdf/",
+    "https://www.broadcom.com/products/ethernet-connectivity/",
+    "https://www.gurobi.com/.",
+    "https://www.nsnam.org/."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 11,
+      "prefix": "https://www.broadcom.com/products/ethernet-connectivity/",
+      "next_token": "switching/strataxgs/bcm56850-series."
+    },
+    {
+      "page": 13,
+      "layout_line": 39,
+      "prefix": "https://doi.org/10.1007/s10994-021-",
+      "next_token": "05946-3"
+    },
+    {
+      "page": 13,
+      "layout_line": 42,
+      "prefix": "https://proceedings.neurips.cc/paper_files/paper/2020/",
+      "next_token": "file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf"
+    },
+    {
+      "page": 13,
+      "layout_line": 67,
+      "prefix": "https://doi.org/10.1145/",
+      "next_token": "3544216.3544257"
+    },
+    {
+      "page": 14,
+      "layout_line": 6,
+      "prefix": "https://doi.org/10.1109/",
+      "next_token": "TSC.2023.3323697"
+    },
+    {
+      "page": 14,
+      "layout_line": 27,
+      "prefix": "https://proceedings.neurips.cc/paper_files/",
+      "next_token": "paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+    }
+  ]
+}

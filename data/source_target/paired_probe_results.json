@@ -1,0 +1,1637 @@
+[
+  {
+    "sample_id": 1,
+    "original_extracted_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+    "exact_embedded_target": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+    "evidence": {
+      "paper_id": "Measuring Ethereum Network Peers",
+      "venue": "IMC",
+      "year": "2018",
+      "pdf_path": "experiments/raw_data/Papers/IMC2018/No_Section/Measuring Ethereum Network Peers.pdf",
+      "page": 14,
+      "target": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+      "rect": [
+        332.3949890136719,
+        486.36700439453125,
+        502.3900146484375,
+        494.7969970703125
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:14.324467+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.234,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:15.559885+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.032,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:17:57.763240+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.687
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+        "method": "GET",
+        "variant": "exact_original_target",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:17:59.443868+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.359
+      }
+    ]
+  },
+  {
+    "sample_id": 2,
+    "original_extracted_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+    "exact_embedded_target": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+    "evidence": {
+      "paper_id": "Measuring Ethereum Network Peers",
+      "venue": "IMC",
+      "year": "2018",
+      "pdf_path": "experiments/raw_data/Papers/IMC2018/No_Section/Measuring Ethereum Network Peers.pdf",
+      "page": 14,
+      "target": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+      "rect": [
+        68.23799896240234,
+        701.5599975585938,
+        290.0379943847656,
+        709.989990234375
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:16.664647+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.031,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:17.769735+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.078,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:00.808591+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.188
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+        "method": "GET",
+        "variant": "exact_original_target",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:02.003369+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.453
+      }
+    ]
+  },
+  {
+    "sample_id": 3,
+    "original_extracted_url": "https://github.com/firecracker-",
+    "exact_embedded_target": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+    "evidence": {
+      "paper_id": "nsdi23-yu",
+      "venue": "NSDI",
+      "year": "2023",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2023/nsdi23-yu.pdf",
+      "page": 15,
+      "target": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+      "rect": [
+        404.57501220703125,
+        86.12701416015625,
+        558.9959716796875,
+        96.64801025390625
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/firecracker-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:18.874399+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/firecracker-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.047,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:19.974573+00:00",
+        "redirects": [],
+        "status": 0,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>",
+        "seconds": 15.094,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/firecracker-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:03.451111+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/firecracker-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.281
+      },
+      {
+        "requested_url": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+        "method": "GET",
+        "variant": "exact_original_target",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:04.735277+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "seconds": 1.391
+      }
+    ]
+  },
+  {
+    "sample_id": 4,
+    "original_extracted_url": "https://github.com/SIGCOMM22-",
+    "exact_embedded_target": "https://github.com/SIGCOMM22-5GMobility/artifact",
+    "evidence": {
+      "paper_id": "Vivisecting mobility management in 5G cellular networks",
+      "venue": "SIGCOMM",
+      "year": "2022",
+      "pdf_path": "experiments/raw_data/Papers/SIGCOMM2022/5G networks/Vivisecting mobility management in 5G cellular networks.pdf",
+      "page": 1,
+      "target": "https://github.com/SIGCOMM22-5GMobility/artifact",
+      "rect": [
+        99.31900024414062,
+        382.6520080566406,
+        293.989990234375,
+        392.9200134277344
+      ],
+      "complete_target_saved_status": "200",
+      "complete_target_saved_class": "200_OK"
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/SIGCOMM22-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:35.075328+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/SIGCOMM22-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.953,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/SIGCOMM22-5GMobility/artifact",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:36.175012+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/SIGCOMM22-5GMobility/artifact",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.437,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/SIGCOMM22-5GMobility/artifact",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:37.599950+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/SIGCOMM22-5GMobility/artifact",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.438,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/SIGCOMM22-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:06.116765+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/SIGCOMM22-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.266
+      }
+    ]
+  },
+  {
+    "sample_id": 5,
+    "original_extracted_url": "https://github.com/WICG/origin-ag",
+    "exact_embedded_target": "https://github.com/WICG/origin-agent-cluster",
+    "evidence": {
+      "paper_id": "HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML",
+      "venue": "IMC",
+      "year": "2022",
+      "pdf_path": "experiments/raw_data/Papers/IMC2022/No_Section/HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML.pdf",
+      "page": 14,
+      "target": "https://github.com/WICG/origin-agent-cluster",
+      "rect": [
+        164.85699462890625,
+        152.2459716796875,
+        295.0409851074219,
+        162.5150146484375
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/WICG/origin-ag",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:39.048068+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/WICG/origin-ag",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.047,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/WICG/origin-agent-cluster",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:40.147225+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/WICG/origin-agent-cluster",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.438,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/WICG/origin-agent-cluster",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:41.581995+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/WICG/origin-agent-cluster",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.265,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/WICG/origin-ag",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:07.389337+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/WICG/origin-ag",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.296
+      }
+    ]
+  },
+  {
+    "sample_id": 6,
+    "original_extracted_url": "https://github.com/Azure/azure-storage-",
+    "exact_embedded_target": "https://github.com/Azure/azure-storage-fuse",
+    "evidence": {
+      "paper_id": "nsdi23-yang-zongheng",
+      "venue": "NSDI",
+      "year": "2023",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2023/nsdi23-yang-zongheng.pdf",
+      "page": 15,
+      "target": "https://github.com/Azure/azure-storage-fuse",
+      "rect": [
+        121.52400207519531,
+        470.6579895019531,
+        295.1159973144531,
+        480.96600341796875
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/Azure/azure-storage-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:42.857272+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/Azure/azure-storage-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.188,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/Azure/azure-storage-fuse",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:44.039497+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/Azure/azure-storage-fuse",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.437,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/Azure/azure-storage-fuse",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:45.472820+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/Azure/azure-storage-fuse",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.969,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/Azure/azure-storage-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:08.688543+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/Azure/azure-storage-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.391
+      }
+    ]
+  },
+  {
+    "sample_id": 7,
+    "original_extracted_url": "https://github.com/linux-rdma/perfte",
+    "exact_embedded_target": "https://github.com/linux-rdma/perftest",
+    "evidence": {
+      "paper_id": "nsdi25-liu-wei",
+      "venue": "NSDI",
+      "year": "2025",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2025/nsdi25-liu-wei.pdf",
+      "page": 15,
+      "target": "https://github.com/linux-rdma/perftest",
+      "rect": [
+        109.71199798583984,
+        700.2940063476562,
+        295.1159973144531,
+        711.197998046875
+      ],
+      "complete_target_saved_status": "200",
+      "complete_target_saved_class": "200_OK"
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/linux-rdma/perfte",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:46.574201+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/linux-rdma/perfte",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.984,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/linux-rdma/perftest",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:47.672980+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/linux-rdma/perftest",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.25,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/linux-rdma/perftest",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:48.909971+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/linux-rdma/perftest",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.984,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/linux-rdma/perfte",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:10.071305+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/linux-rdma/perfte",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.734
+      }
+    ]
+  },
+  {
+    "sample_id": 8,
+    "original_extracted_url": "https://github.com/netlab-",
+    "exact_embedded_target": "https://github.com/netlab-wisconsin/LEED",
+    "evidence": {
+      "paper_id": "LEED_ A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs",
+      "venue": "SIGCOMM",
+      "year": "2023",
+      "pdf_path": "experiments/raw_data/Papers/SIGCOMM2023/Caching and Provisioning/LEED_ A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs.pdf",
+      "page": 9,
+      "target": "https://github.com/netlab-wisconsin/LEED",
+      "rect": [
+        200.4409942626953,
+        398.60101318359375,
+        295.0409851074219,
+        409.0350036621094
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/netlab-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:50.020772+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/netlab-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.031,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/netlab-wisconsin/LEED",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:51.121860+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/netlab-wisconsin/LEED",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.328,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/netlab-wisconsin/LEED",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:52.455986+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/netlab-wisconsin/LEED",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.984,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/netlab-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:11.810099+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/netlab-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.282
+      }
+    ]
+  },
+  {
+    "sample_id": 9,
+    "original_extracted_url": "https://github.com/litespeedtech/lsqui",
+    "exact_embedded_target": "https://github.com/litespeedtech/lsquic",
+    "evidence": {
+      "paper_id": "nsdi24-wang-chengke",
+      "venue": "NSDI",
+      "year": "2024",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2024/nsdi24-wang-chengke.pdf",
+      "page": 15,
+      "target": "https://github.com/litespeedtech/lsquic",
+      "rect": [
+        363.9289855957031,
+        301.2279968261719,
+        558.9959716796875,
+        312.1319885253906
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/litespeedtech/lsqui",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:53.551962+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/litespeedtech/lsqui",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.0,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/litespeedtech/lsquic",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:54.655916+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/litespeedtech/lsquic",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.469,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/litespeedtech/lsquic",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:56.123765+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/litespeedtech/lsquic",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.25,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/litespeedtech/lsqui",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:13.094910+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/litespeedtech/lsqui",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.281
+      }
+    ]
+  },
+  {
+    "sample_id": 10,
+    "original_extracted_url": "https://github.com/microsoft/azure-",
+    "exact_embedded_target": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+    "evidence": {
+      "paper_id": "nsdi25-howard",
+      "venue": "NSDI",
+      "year": "2025",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2025/nsdi25-howard.pdf",
+      "page": 17,
+      "target": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+      "rect": [
+        119.65499877929688,
+        645.1279907226562,
+        295.1159973144531,
+        655.0999755859375
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/microsoft/azure-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:57.376665+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/microsoft/azure-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.984,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:14:58.474511+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.375,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+        "method": "GET",
+        "utc": "2026-09-16T08:14:59.850361+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.985,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/microsoft/azure-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:14.375331+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/microsoft/azure-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.219
+      }
+    ]
+  },
+  {
+    "sample_id": 11,
+    "original_extracted_url": "https://github.com/axboe/f",
+    "exact_embedded_target": "https://github.com/axboe/fio",
+    "evidence": {
+      "paper_id": "nsdi25-jiang",
+      "venue": "NSDI",
+      "year": "2025",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2025/nsdi25-jiang.pdf",
+      "page": 14,
+      "target": "https://github.com/axboe/fio",
+      "rect": [
+        155.93899536132812,
+        184.43597412109375,
+        295.1159973144531,
+        194.781982421875
+      ],
+      "complete_target_saved_status": "200",
+      "complete_target_saved_class": "200_OK"
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/axboe/f",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:00.952448+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/axboe/f",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.016,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/axboe/fio",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:02.051026+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/axboe/fio",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.344,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/axboe/fio",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:03.400344+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/axboe/fio",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.031,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/axboe/f",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:15.593819+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/axboe/f",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.312
+      }
+    ]
+  },
+  {
+    "sample_id": 12,
+    "original_extracted_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+    "exact_embedded_target": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+    "evidence": {
+      "paper_id": "Composing Dataplane Programs with μP4",
+      "venue": "SIGCOMM",
+      "year": "2020",
+      "pdf_path": "experiments/raw_data/Papers/SIGCOMM2020/No_Section/Composing Dataplane Programs with μP4.pdf",
+      "page": 13,
+      "target": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+      "rect": [
+        117.60700225830078,
+        199.4429931640625,
+        295.0409851074219,
+        207.87200927734375
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:04.495698+00:00",
+        "redirects": [
+          {
+            "code": 302,
+            "from": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+            "to": "https://github.com/p4lang/p4c/blob/main/p4include/v1model"
+          }
+        ],
+        "status": 404,
+        "final_url": "https://github.com/p4lang/p4c/blob/main/p4include/v1model",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.984,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:06.476445+00:00",
+        "redirects": [
+          {
+            "code": 302,
+            "from": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+            "to": "https://github.com/p4lang/p4c/blob/main/p4include/v1model.p4"
+          }
+        ],
+        "status": 200,
+        "final_url": "https://github.com/p4lang/p4c/blob/main/p4include/v1model.p4",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 2.141,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:08.618617+00:00",
+        "redirects": [
+          {
+            "code": 302,
+            "from": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+            "to": "https://github.com/p4lang/p4c/blob/main/p4include/v1model.p4"
+          }
+        ],
+        "status": 200,
+        "final_url": "https://github.com/p4lang/p4c/blob/main/p4include/v1model.p4",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.875,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:16.902185+00:00",
+        "redirects": [
+          {
+            "code": 302,
+            "from": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+            "to": "https://github.com/p4lang/p4c/blob/main/p4include/v1model"
+          }
+        ],
+        "status": 404,
+        "final_url": "https://github.com/p4lang/p4c/blob/main/p4include/v1model",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "seconds": 2.625
+      }
+    ]
+  },
+  {
+    "sample_id": 13,
+    "original_extracted_url": "https://github.com/matiskay/html-",
+    "exact_embedded_target": "https://github.com/matiskay/html-similarity",
+    "evidence": {
+      "paper_id": "A First Look at Related Website Sets",
+      "venue": "IMC",
+      "year": "2024",
+      "pdf_path": "experiments/raw_data/Papers/IMC2024/Session_ Web/A First Look at Related Website Sets.pdf",
+      "page": 4,
+      "target": "https://github.com/matiskay/html-similarity",
+      "rect": [
+        322.427001953125,
+        700.3300170898438,
+        450.7879943847656,
+        710.7349853515625
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/matiskay/html-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:10.489828+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/matiskay/html-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.031,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/matiskay/html-similarity",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:11.593253+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/matiskay/html-similarity",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.375,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/matiskay/html-similarity",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:12.965555+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/matiskay/html-similarity",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.953,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/matiskay/html-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:19.536520+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/matiskay/html-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.297
+      }
+    ]
+  },
+  {
+    "sample_id": 14,
+    "original_extracted_url": "https://github.com/tlaplus/Examples/tree/",
+    "exact_embedded_target": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+    "evidence": {
+      "paper_id": "nsdi25-howard",
+      "venue": "NSDI",
+      "year": "2025",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2025/nsdi25-howard.pdf",
+      "page": 18,
+      "target": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+      "rect": [
+        338.4630126953125,
+        358.1669921875,
+        558.9959716796875,
+        367.9809875488281
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/tlaplus/Examples/tree/",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:14.064732+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/tlaplus/Examples/tree/",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.907,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:15.165209+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.609,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:16.778163+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.031,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/tlaplus/Examples/tree/",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:20.847864+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/tlaplus/Examples/tree/",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.484
+      }
+    ]
+  },
+  {
+    "sample_id": 15,
+    "original_extracted_url": "https://github.com/p4lang/p4-",
+    "exact_embedded_target": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+    "evidence": {
+      "paper_id": "nsdi21-kannan",
+      "venue": "NSDI",
+      "year": "2021",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2021/nsdi21-kannan.pdf",
+      "page": 14,
+      "target": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+      "rect": [
+        191.58299255371094,
+        257.9530029296875,
+        295.1159973144531,
+        268.85699462890625
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/p4lang/p4-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:17.874655+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/p4lang/p4-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.969,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:18.971752+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.734,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:20.701335+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.266,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/p4lang/p4-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:22.324531+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/p4lang/p4-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.469
+      }
+    ]
+  },
+  {
+    "sample_id": 16,
+    "original_extracted_url": "https://github.com/CongGro",
+    "exact_embedded_target": "https://github.com/CongGroup/boomerang",
+    "evidence": {
+      "paper_id": "nsdi23-jiang",
+      "venue": "NSDI",
+      "year": "2023",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2023/nsdi23-jiang.pdf",
+      "page": 11,
+      "target": "https://github.com/CongGroup/boomerang",
+      "rect": [
+        424.8999938964844,
+        700.2940063476562,
+        558.9959716796875,
+        711.197998046875
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/CongGro",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:21.968795+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/CongGro",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.125,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/CongGroup/boomerang",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:23.087303+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/CongGroup/boomerang",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.343,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/CongGroup/boomerang",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:24.428272+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/CongGroup/boomerang",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.016,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/CongGro",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:23.801226+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/CongGro",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.437
+      }
+    ]
+  },
+  {
+    "sample_id": 17,
+    "original_extracted_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+    "exact_embedded_target": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+    "evidence": {
+      "paper_id": "Measuring Ethereum Network Peers",
+      "venue": "IMC",
+      "year": "2018",
+      "pdf_path": "experiments/raw_data/Papers/IMC2018/No_Section/Measuring Ethereum Network Peers.pdf",
+      "page": 14,
+      "target": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+      "rect": [
+        68.23799896240234,
+        191.4730224609375,
+        241.677001953125,
+        199.9019775390625
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:25.530689+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.985,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:26.621320+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.984,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:25.235966+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.453
+      },
+      {
+        "requested_url": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+        "method": "GET",
+        "variant": "exact_original_target",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:26.689581+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.407
+      }
+    ]
+  },
+  {
+    "sample_id": 18,
+    "original_extracted_url": "https://github.com/nsnam/ns-",
+    "exact_embedded_target": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+    "evidence": {
+      "paper_id": "DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization",
+      "venue": "SIGCOMM",
+      "year": "2023",
+      "pdf_path": "experiments/raw_data/Papers/SIGCOMM2023/Well Tested/DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization.pdf",
+      "page": 3,
+      "target": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+      "rect": [
+        320.0050048828125,
+        683.3150024414062,
+        559.197998046875,
+        692.9739990234375
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/nsnam/ns-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:27.728270+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/nsnam/ns-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.032,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:28.833971+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.328,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:30.162384+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 0.984,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/nsnam/ns-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:28.087558+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/nsnam/ns-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.312
+      }
+    ]
+  },
+  {
+    "sample_id": 19,
+    "original_extracted_url": "https://github.com/NU-",
+    "exact_embedded_target": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+    "evidence": {
+      "paper_id": "Ten years of the Venezuelan crisis - An Internet perspective",
+      "venue": "SIGCOMM",
+      "year": "2024",
+      "pdf_path": "experiments/raw_data/Papers/SIGCOMM2024/Making Networks Secure and Fair/Ten years of the Venezuelan crisis - An Internet perspective.pdf",
+      "page": 2,
+      "target": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+      "rect": [
+        55.847999572753906,
+        700.3300170898438,
+        211.2949981689453,
+        710.7349853515625
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/NU-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:31.264552+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/NU-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 1.0,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:32.368986+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.406,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:33.774798+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.047,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/NU-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:29.409264+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/NU-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.281
+      }
+    ]
+  },
+  {
+    "sample_id": 20,
+    "original_extracted_url": "https://github.com/FudanSELab/train-",
+    "exact_embedded_target": "https://github.com/FudanSELab/train-ticket/tree/master",
+    "evidence": {
+      "paper_id": "nsdi25-ekane",
+      "venue": "NSDI",
+      "year": "2025",
+      "pdf_path": "experiments/raw_data/Papers/NSDI2025/nsdi25-ekane.pdf",
+      "page": 14,
+      "target": "https://github.com/FudanSELab/train-ticket/tree/master",
+      "rect": [
+        373.2929992675781,
+        632.5140380859375,
+        558.9959716796875,
+        643.0050048828125
+      ],
+      "complete_target_saved_status": null,
+      "complete_target_saved_class": null
+    },
+    "historical_extracted_status": "404",
+    "candidate_pool_n": 120,
+    "observations": [
+      {
+        "requested_url": "https://github.com/FudanSELab/train-",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:34.880704+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/FudanSELab/train-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "seconds": 0.968,
+        "variant": "original"
+      },
+      {
+        "requested_url": "https://github.com/FudanSELab/train-ticket/tree/master",
+        "method": "HEAD",
+        "utc": "2026-09-16T08:15:35.994343+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/FudanSELab/train-ticket/tree/master",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 0,
+        "sample_sha256": null,
+        "seconds": 1.594,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/FudanSELab/train-ticket/tree/master",
+        "method": "GET",
+        "utc": "2026-09-16T08:15:37.585879+00:00",
+        "redirects": [],
+        "status": 200,
+        "final_url": "https://github.com/FudanSELab/train-ticket/tree/master",
+        "content_type": "text/html; charset=utf-8",
+        "content_length": "",
+        "sample_bytes": 16384,
+        "sample_sha256": "bb370f265852d558e27586ea6236fbf7324991df9efdfcb0d9a0d3d499c19505",
+        "title": "",
+        "seconds": 1.343,
+        "variant": "exact_original_target"
+      },
+      {
+        "requested_url": "https://github.com/FudanSELab/train-",
+        "method": "GET",
+        "variant": "original",
+        "phase": "get_validation_followup",
+        "utc": "2026-09-16T08:18:30.681788+00:00",
+        "redirects": [],
+        "status": 404,
+        "final_url": "https://github.com/FudanSELab/train-",
+        "content_type": "text/html; charset=utf-8",
+        "error_type": "HTTPError",
+        "sample_bytes": 16384,
+        "sample_sha256": "711624e9ff2688a891a1ad1fab9436cf780f5af9d7299feecb9f72eb764fcb14",
+        "seconds": 1.235
+      }
+    ]
+  }
+]

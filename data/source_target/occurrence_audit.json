@@ -1,0 +1,4178 @@
+[
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Protocol Compliance in Popular RTC Applications",
+    "extracted_url": "http://github.com/DanieleDeSensi/peafowl/blob/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "http://github.com/DanieleDeSensi/peafowl/blob/89fdf35a18df6d1f13f4449067744999ff37ad85/src/inspectors/rtp.c",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-zhang-junxue",
+    "extracted_url": "http://www.kaggle.com/arslanali4343/credit-card-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://www.kaggle.com/arslanali4343/credit-card-cheating-detection-cccd",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-li-quanxi",
+    "extracted_url": "http://www.kaggle.com/datasets/bulter22/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://www.kaggle.com/datasets/bulter22/airline-data",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-friess",
+    "extracted_url": "http://www.kaggle.com/datasets/cheedcheed/top1m",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-tao",
+    "extracted_url": "http://www.kaggle.com/datasets/rhammell/ships-in-satellite-imagery",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Coming of Age_ A Longitudinal Study of TLS Deployment",
+    "extracted_url": "http://www.virustotal.com://github.com/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "http://www.virustotal.com://github.com/LeeBrotherston/tls-fingerprinting",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-hu",
+    "extracted_url": "https://bigscience.huggingface.co/bl",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://bigscience.huggingface.co/blog/bloom",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2016",
+    "paper_id": "nsdi16-paper-heorhiadi",
+    "extracted_url": "https://bitbucket.org/progwriter/sol/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2016",
+    "paper_id": "BGPStream_ A Software Framework for Live and Historical BGP Data Analysis",
+    "extracted_url": "https://bitbucket.org/ripencc/bgpdump",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "DiffAudit_ Auditing Privacy Practices of Online Services for Children and Adolescents",
+    "extracted_url": "https://doi.org/10.5281/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://doi.org/10.5281/ZENODO.4461050",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "LACeS_ An Open, Fast, Responsible and Efficient Longitudinal Anycast Census System",
+    "extracted_url": "https://doi.org/10.5281/zenodo",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "GRooT_ Proactive Verification of DNS Configurations",
+    "extracted_url": "https://doi.org/10.5281/zenodo",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://doi.org/10.5281/zenodo.3905968",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "A composition framework for change management",
+    "extracted_url": "https://doi.org/10.5281/zenodo",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://doi.org/10.5281/zenodo.3700700",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Understanding and Characterizing Intermediate Paths of Email Delivery_ The Hidden Dependencies",
+    "extracted_url": "https://gist.github.com/derlin/421d2bb55018a",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://gist.github.com/derlin/421d2bb55018a1538271227ff6b1299d",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations",
+    "extracted_url": "https://gist.github.com/mutin-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://gist.github.com/mutin-sa/5dcbd35ee436eb629db7872581093bc5",
+    "anchor_pages": [
+      8
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "The Prevalence of Single Sign-On on the Web_ Towards the Next Generation of Web Content Measurement",
+    "extracted_url": "https://gist.github.com/nicoandmee/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://gist.github.com/nicoandmee/1ec1b6a07c94f82df41d2496194ef3a6",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps",
+    "extracted_url": "https://gist.github.com/nicoandmee/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://gist.github.com/nicoandmee/62ecd1829d761fbed779dc3a3ba35c64",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "PrintQueue_ performance diagnosis via queue measurement in the data plane",
+    "extracted_url": "https://github.com/A-Dying-Pig/PrintQueue/tree/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/A-Dying-Pig/PrintQueue/tree/master",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic",
+    "extracted_url": "https://github.com/AdguardTeam/Adgua",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/AdguardTeam/AdguardFilters",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "Empowering smart buildings with self-sensing concrete for structural health monitoring",
+    "extracted_url": "https://github.com/Anplus/In-concrete-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Anplus/In-concrete-Backscatter",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "NetLLM_ Adapting Large Language Models for Networking",
+    "extracted_url": "https://github.com/ArchieGertsman/spark-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Attacks Come to Those Who Wait_ Long-Term Observations in an SSH Honeynet",
+    "extracted_url": "https://github.com/ArmstrongTechs/Indicators-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/ArmstrongTechs/Indicators-of-compromise-IOCs?tab=readme-ov-file",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-chen-yinfang",
+    "extracted_url": "https://github.com/Azure/azure-sdk-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-yang-zongheng",
+    "extracted_url": "https://github.com/Azure/azure-storage-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/Azure/azure-storage-fuse",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-newman",
+    "extracted_url": "https://github.com/BLAKE3-team/BLAKE3-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf",
+    "anchor_pages": [
+      18
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "The Age of DDoScovery_ An Empirical Comparison of Industry and Academic DDoS Assessments",
+    "extracted_url": "https://github.com/CAIDA/corsaro3/blob/master/libcorsaro/plugins/corsaro_",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      20
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Triton_ A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud",
+    "extracted_url": "https://github.com/CCX-Stingray/Getting-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/CCX-Stingray/Getting-Started",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Understanding the Privacy Risks of Popular Search Engine Advertising Systems",
+    "extracted_url": "https://github.com/CHOUAKIsalim/Search_",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/CHOUAKIsalim/Search_Engines_Privacy",
+    "anchor_pages": [
+      5
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhang-anlan",
+    "extracted_url": "https://github.com/CMU-Per",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "Can you see me now__ a measurement study of Zoom, Webex, and Meet",
+    "extracted_url": "https://github.com/CatxFish/obs-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-alomar",
+    "extracted_url": "https://github.com/CausalSim/Unbiased-Trace-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/CausalSim/Unbiased-Trace-Driven-Simulation",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Veritas_ Answering Causal Queries from Video Streaming Traces",
+    "extracted_url": "https://github.com/CausalSim/Unbiased-Trace-Driven-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/CausalSim/Unbiased-Trace-Driven-Simulation",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-jiang",
+    "extracted_url": "https://github.com/CongGro",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/CongGroup/boomerang",
+    "anchor_pages": [
+      11
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-pereira",
+    "extracted_url": "https://github.com/DPDK/dpdk/blob/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/DPDK/dpdk/blob/4fceceed5b5e9fbf04acffd66239c79d81e79260/lib/ethdev/rte_ethdev.h#L572",
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "A variegated look at 5G in the wild_ performance, power, and QoE implications",
+    "extracted_url": "https://github.com/Dash-Industry-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Dash-Industry-Forum/dash.js",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+    "extracted_url": "https://github.com/Dash-Industry-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Dash-Industry-Forum/dash.js",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Revisiting Transactional Statistics of High-scalability Blockchains",
+    "extracted_url": "https://github.com/EOSIO/eosio",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/EOSIO/eosio.contracts/blob/master/README.md",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2014",
+    "paper_id": "Evaluating the effect of centralization on routing convergence on a hybrid BGP-SDN emulation framework",
+    "extracted_url": "https://github.com/Exa-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-kim-taehyun",
+    "extracted_url": "https://github.com/F-Stack/f-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/F-Stack/f-stack",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network",
+    "extracted_url": "https://github.com/FR4NK-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/FR4NK-W/scion-go-multiping/tree/sigcomm-results",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-ekane",
+    "extracted_url": "https://github.com/FudanSELab/train-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/FudanSELab/train-ticket/tree/master",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Accept the Risk and Continue_ Measuring the Long Tail of Government https Adoption",
+    "extracted_url": "https://github.com/GSA/govt-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/GSA/govt-urls",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "A First Look at Related Website Sets",
+    "extracted_url": "https://github.com/GoogleChrome/related-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Palladium_ A DPU-enabled Multi-Tenant Serverless Cloud over Zero-copy Multi-node RDMA Fabrics",
+    "extracted_url": "https://github.com/GoogleCloudPlatform/microservices-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/GoogleCloudPlatform/microservices-demo",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "DarkSim_ A similarity-based time-series analytic framework for darknet traffic",
+    "extracted_url": "https://github.com/Gotchance/Dark-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/Gotchance/Dark-TRACER",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "DeepQueueNet_ towards scalable and generalized network performance estimation with packet-level visibility",
+    "extracted_url": "https://github.com/HUAWEI-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/HUAWEI-Theory-Lab/deepqueuenet",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Sibling Prefixes_ Identifying Similarities in IPv4 and IPv6 Prefixes",
+    "extracted_url": "https://github.com/InetIntel/Dataset-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/InetIntel/Dataset-AS-to-Organization-Mapping",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "The Wisdom of the Measurement Crowd_ Building the Internet Yellow Pages a Knowledge Graph for the Internet",
+    "extracted_url": "https://github.com/InternetHealthReport/internet-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      3,
+      4,
+      5,
+      11,
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "The Wisdom of the Measurement Crowd_ Building the Internet Yellow Pages a Knowledge Graph for the Internet",
+    "extracted_url": "https://github.com/InternetHealthReport/iyp-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/InternetHealthReport/iyp-notebooks",
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-zhang",
+    "extracted_url": "https://github.com/KaiyangZh",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "Gallium_ Automated Software Middlebox Offloading to Programmable Switches",
+    "extracted_url": "https://github.com/Kaiyuan-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/Kaiyuan-Zhang/Gallium-public",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "From WebGL to WebGPU_ A Reality Check of Browser-Based GPU Acceleration",
+    "extracted_url": "https://github.com/MatthiasJReisinger/PolyBenchC-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/MatthiasJReisinger/PolyBenchC-4.2.1",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+    "extracted_url": "https://github.com/Mellanox/mlnx-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Mellanox/mlnx-tools",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "DarkSim_ A similarity-based time-series analytic framework for darknet traffic",
+    "extracted_url": "https://github.com/Merit-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/Merit-Research/darknet-events",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2019",
+    "paper_id": "nsdi19-subramanya",
+    "extracted_url": "https://github.com/MicronSSD/unvme",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "revisiting the open vSwitch dataplane ten years later",
+    "extracted_url": "https://github.com/Microsoft/ebpf-for-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Coarse-grained Inference of BGP Community Intent",
+    "extracted_url": "https://github.com/NLNOG/lg",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NLNOG/lg.ring.nlnog.net",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Collecting Self-reported Semantics of BGP Communities and Investigating Their Consistency with Real-world Usage",
+    "extracted_url": "https://github.com/NLNOG/lg",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NLNOG/lg.ring.nlnog.net",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Containing the Cambrian Explosion in QUIC Congestion Control",
+    "extracted_url": "https://github.com/NTAP/quant",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Ten years of the Venezuelan crisis - An Internet perspective",
+    "extracted_url": "https://github.com/NU-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NU-AquaLab/2024-SIGCOMM-VE",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Understanding speciation in QUIC congestion control",
+    "extracted_url": "https://github.com/NUS-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NUS-SNL/QUICbench",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Containing the Cambrian Explosion in QUIC Congestion Control",
+    "extracted_url": "https://github.com/NUS-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NUS-SNL/QUICbench",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Performance of Cellular Networks on the Wheels",
+    "extracted_url": "https://github.com/NUWiNS/imc2023-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NUWiNS/imc2023-cellular-network-performance-on-wheels-data",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Replication_ Performance of Cellular Networks on the Wheels",
+    "extracted_url": "https://github.com/NUWiNS/imc2025-replication-cellular-network-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NUWiNS/imc2025-replication-cellular-network-performance-on-wheels-data/tree/main?tab=readme-ov-file",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+    "extracted_url": "https://github.com/NVIDIA/Megatron-LM/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NVIDIA/Megatron-LM/tree/main/examples/gpt3",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Alibaba Stellar_ A New Generation RDMA Network for Cloud AI",
+    "extracted_url": "https://github.com/NVIDIA/Megatron-LM/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NVIDIA/Megatron-LM/tree/main/megatron",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-xie",
+    "extracted_url": "https://github.com/NVIDIA/cu",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NVIDIA/cutlass",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-xie",
+    "extracted_url": "https://github.com/NVIDIA/gdrc",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NVIDIA/gdrcopy",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-liu-kefei",
+    "extracted_url": "https://github.com/NVIDIA/nc",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NVIDIA/nccl-tests",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-shah",
+    "extracted_url": "https://github.com/NVIDIA/nccl-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-wang-weiyang",
+    "extracted_url": "https://github.com/NVIDIA/nccl-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem",
+    "extracted_url": "https://github.com/NVIDIA/nccl-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/NVIDIA/nccl-tests/blob/d028efcf35101c6663ae8c5f33ad41bad00efb4d/doc/PERFORMANCE.md#algorithm-bandwidth",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-hu",
+    "extracted_url": "https://github.com/NVIDIA/nccl-tes",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/NVIDIA/nccl-tests",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "Solar superstorms_ planning for an internet apocalypse",
+    "extracted_url": "https://github.com/NetSAIL-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "BeauCoup_ Answering Many Network Traffic Queries, One Memory Update at a Time",
+    "extracted_url": "https://github.com/Princeton-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/Princeton-Cabernet/BeauCoup",
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "P4Testgen_ An Extensible Test Oracle For P4",
+    "extracted_url": "https://github.com/Princeton-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Princeton-Cabernet/p4-projects",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "PTPerf_ On the Performance Evaluation of Tor Pluggable Transports",
+    "extracted_url": "https://github.com/Psiphon-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Psiphon-Labs/psiphon-tunnel-core",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "RPKI is Coming of Age_ A Longitudinal Study of RPKI Deployment and Invalid Route Origins",
+    "extracted_url": "https://github.com/RIPE-NCC/rpki-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/RIPE-NCC/rpki-validator",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-shashidhara",
+    "extracted_url": "https://github.com/RedisLabs/memtier_",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/RedisLabs/memtier_benchmark",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-scazzariello",
+    "extracted_url": "https://github.com/Ribosome-Packet-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Are mobiles ready for BBR_",
+    "extracted_url": "https://github.com/SBUNetSys/BBR2-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/SBUNetSys/BBR2-on-Android",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "Vivisecting mobility management in 5G cellular networks",
+    "extracted_url": "https://github.com/SIGCOMM22-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/SIGCOMM22-5GMobility/artifact",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Dissecting Carrier Aggregation in 5G Networks_ Measurement, QoE Implications and Prediction",
+    "extracted_url": "https://github.com/SIGCOMM24-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/SIGCOMM24-5G-CA/artifact",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Unveiling the 5G Mid-Band Landscape_ From Network Deployment to Performance and Application QoE",
+    "extracted_url": "https://github.com/SIGCOMM24-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+    "anchor_pages": [
+      1,
+      2,
+      15
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-wang-zixuan",
+    "extracted_url": "https://github.com/SJTU-IPADS/ODRP",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-chen-yinfang",
+    "extracted_url": "https://github.com/SeanFeldman/ServiceBus",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "CacheGen_ KV Cache Compression and Streaming for Fast Large Language Model Serving",
+    "extracted_url": "https://github.com/Significant-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Significant-Gravitas/Auto-GPT",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "The Sweet Danger of Sugar_ Debunking Representation Learning for Encrypted Traffic Classification",
+    "extracted_url": "https://github.com/SmartData-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/SmartData-Polito/Debunk_Traffic_Representation",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "DNSLogzip_ A Novel Approach to Fast and High-Ratio Compression for DNS Logs",
+    "extracted_url": "https://github.com/THUBear-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/THUBear-wjy/LogReducer",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2018",
+    "paper_id": "Incentivizing censorship measurements via circumvention",
+    "extracted_url": "https://github.com/TheTorProject/ooni-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "ZENITH_ Towards A Formally Verified Highly-Available Control Plane",
+    "extracted_url": "https://github.com/USC-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/USC-NSL/ZENITH",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-cheng",
+    "extracted_url": "https://github.com/VQEG/siti",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/VQEG/siti-tools",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2017",
+    "paper_id": "nsdi17-gu",
+    "extracted_url": "https://github.com/VoltDB/voltdb",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML",
+    "extracted_url": "https://github.com/WICG/origin-ag",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/WICG/origin-agent-cluster",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-zhong",
+    "extracted_url": "https://github.com/WICG/privacy-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/WICG/privacy-preserving-ads/blob/main/Parakeet.md",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "A Long Way to the Top_ Significance, Structure, and Stability of Internet Top Lists",
+    "extracted_url": "https://github.com/WPO-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/WPO-Foundation/webpagetest/blob/master/agent/wpthook/cdn.h",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Mis-shapes, Mistakes, Misfits_ An Analysis of Domain Classification Services",
+    "extracted_url": "https://github.com/WPO-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/WPO-Foundation/wptagent/blob/baab610/internal/optimization_checks.py#L62",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "LeoCC_ Making Internet Congestion Control Robust to LEO Satellite Dynamics",
+    "extracted_url": "https://github.com/XuyangCaoUCSD/LeoEM/tree/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "How biased is our validation (data) for AS relationships_",
+    "extracted_url": "https://github.com/Zitong-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/Zitong-Jin/TopoScope",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Hawkeye_ Diagnosing RDMA Network Performance Anomalies with PFC Provenance",
+    "extracted_url": "https://github.com/alibaba-edu/High-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/alibaba-edu/High-Precision-Congestion-Control",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhang-yiran",
+    "extracted_url": "https://github.com/alibaba-edu/High-Pre",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/alibaba-edu/High-Precision-Congestion-Control",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Crux_ GPU-Efficient Communication Scheduling for Deep Learning Training",
+    "extracted_url": "https://github.com/alibaba/alibaba-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/alibaba/alibaba-lingjun-dataset-2023",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "The SAP Cloud Infrastructure Dataset_ A Reality Check of Scheduling and Placement of VMs in Cloud Computing",
+    "extracted_url": "https://github.com/alibaba/clusterdata/blob/master/cluster-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2018/trace_2018.md",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-chen-yinfang",
+    "extracted_url": "https://github.com/aloneguid/storage",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Canal Mesh_ A Cloud-Scale Sidecar-Free Multi-Tenant Service Mesh Architecture",
+    "extracted_url": "https://github.com/annel-io/annel",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-lu",
+    "extracted_url": "https://github.com/apache/cassandra/blob/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-lu",
+    "extracted_url": "https://github.com/apache/hbase/blob/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Characterizing the Internet Host Population Using Deep Learning_ A Universal and Lightweight Numerical Embedding",
+    "extracted_url": "https://github.com/arsarabi/vae",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-padmanabhan",
+    "extracted_url": "https://github.com/artpad6/gemel",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/artpad6/gemel_nsdi23",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Falcon_ A Reliable, Low Latency Hardware Transport",
+    "extracted_url": "https://github.com/astra-sim/astra-sim/tree/ASTRA-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/astra-sim/astra-sim/tree/ASTRA-sim-1.0/inputs/workload",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "Campion_ debugging router configuration differences",
+    "extracted_url": "https://github.com/atang42/batfish/tree/rm-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/atang42/batfish/tree/rm-localize",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2019",
+    "paper_id": "nsdi19-wang-frank",
+    "extracted_url": "https://github.com/atl/thrifty-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "The Developer, the RFC, and the Middlebox_ An HTTP_2 Compliance Story",
+    "extracted_url": "https://github.com/attia-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/attia-mahmoud/HTTP2-Compliance-Tests",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-jiang",
+    "extracted_url": "https://github.com/axboe/f",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/axboe/fio",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-wang-weiyang",
+    "extracted_url": "https://github.com/baidu-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "NetClone_ Fast, Scalable, and Dynamic Request Cloning for Microsecond-Scale RPCs",
+    "extracted_url": "https://github.com/barefootnetworks/Open-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/barefootnetworks/Open-Tofino",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Global, Passive Detection of Connection Tampering",
+    "extracted_url": "https://github.com/berkmancenter/url-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Formalizing Dependence of Web Infrastructure",
+    "extracted_url": "https://github.com/bgptools/anycast-pre",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/bgptools/anycast-prefixes",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-lovejoy",
+    "extracted_url": "https://github.com/bitcoin/bips/blob/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "Selfish & opaque transaction ordering in the Bitcoin blockchain_ the case for chain neutrality",
+    "extracted_url": "https://github.com/bitcoin/bips/blob/master/bip-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-lovejoy",
+    "extracted_url": "https://github.com/bitcoin/bips/blob/master/bip-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2016",
+    "paper_id": "nsdi16-paper-eyal",
+    "extracted_url": "https://github.com/bitcoin/bitcoin/blob/0.12/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Revisiting Transactional Statistics of High-scalability Blockchains",
+    "extracted_url": "https://github.com/bitshares/how.bitshares.works/blob/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/bitshares/how.bitshares.works/blob/master/docs/technology/dpos.rst",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web",
+    "extracted_url": "https://github.com/brave/bra",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/brave/brave-browser/wiki/Fingerprinting-Protections",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Your speaker or my snooper__ measuring the effectiveness of web audio browser fingerprints",
+    "extracted_url": "https://github.com/brave/brave-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic",
+    "extracted_url": "https://github.com/brianhama/bad-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/brianhama/bad-asn-list/tree/master",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-li-minghao",
+    "extracted_url": "https://github.com/bytedance/byteps/blob/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/bytedance/byteps/blob/master/docs/env.md",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Hiding in Plain Site_ Detecting JavaScript Obfuscation through Concealed Browser API Usage",
+    "extracted_url": "https://github.com/catapult-project/catapult/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/catapult-project/catapult/tree/master/web_page_replay_go",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps",
+    "extracted_url": "https://github.com/cbracco/html5-test-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/cbracco/html5-test-page",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Reviving Dead Links on the Web with Fable",
+    "extracted_url": "https://github.com/chromium/dom-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/chromium/dom-distiller",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "Web censorship measurements of HTTP_3 over QUIC",
+    "extracted_url": "https://github.com/citizenlab/test-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/citizenlab/test-lists",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Global, Passive Detection of Connection Tampering",
+    "extracted_url": "https://github.com/citizenlab/test-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "A first look at starlink performance",
+    "extracted_url": "https://github.com/cloudflare/quiche/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/cloudflare/quiche/tree/ba87786836ab4ecfadf9f80a95e3da34ef0e1886",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",
+    "extracted_url": "https://github.com/cloudnativelabs/kube-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/cloudnativelabs/kube-router",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2018",
+    "paper_id": "Masking failures from application performance in data center networks with shareable backup",
+    "extracted_url": "https://github.com/coflow/coflow-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-antunes",
+    "extracted_url": "https://github.com/consensus-ship",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",
+    "extracted_url": "https://github.com/containernetworking/plu",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/containernetworking/plugins",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations",
+    "extracted_url": "https://github.com/curl/curl/blob/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/curl/curl/blob/d9ca7ad5cb036c429faca2af81be8c8cbc332236/include/curl/curl.h#L975",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "An End-to-End, Large-Scale Measurement of DNS-over-Encryption_ How Far Have We Come_",
+    "extracted_url": "https://github.com/curl/curl/wik",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/curl/curl/wiki/DNS-over-HTTPS##publicly-available-servers",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "A variegated look at 5G in the wild_ performance, power, and QoE implications",
+    "extracted_url": "https://github.com/cyrus-and/chrome-har-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/cyrus-and/chrome-har-capturer",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2018",
+    "paper_id": "Oboe_ auto-tuning video ABR algorithms to network conditions",
+    "extracted_url": "https://github.com/cyrus-and/chrome-remote-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/cyrus-and/chrome-remote-interface",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "RedPlane_ enabling fault-tolerant stateful in-switch applications",
+    "extracted_url": "https://github.com/daehyeok-kim/redplane-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/daehyeok-kim/redplane-public",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Attacks Come to Those Who Wait_ Long-Term Observations in an SSH Honeynet",
+    "extracted_url": "https://github.com/dangoldin/crypto-miner-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/dangoldin/crypto-miner-hack",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Revisiting Transactional Statistics of High-scalability Blockchains",
+    "extracted_url": "https://github.com/danhper/blockchain-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/danhper/blockchain-analyzer",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "MixNet_ A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training",
+    "extracted_url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/mai",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek_V3.pdf",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-dong",
+    "extracted_url": "https://github.com/digi-project/dspace",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Measuring UID smuggling in the wild",
+    "extracted_url": "https://github.com/disconnectm",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/disconnectme/disconnect-tracking-protection",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "Tales from the Porn_ A Comprehensive Privacy Analysis of the Web Porn Ecosystem",
+    "extracted_url": "https://github.com/disconnectme/disconnect-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/disconnectme/disconnect-tracking-protection",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "A First Look at Related Website Sets",
+    "extracted_url": "https://github.com/disconnectme/disconnect-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/disconnectme/disconnect-tracking-protection",
+    "anchor_pages": [
+      6
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "S2_ A Distributed Configuration Verifier for Hyper-Scale Networks",
+    "extracted_url": "https://github.com/divya-urs/ACO",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/divya-urs/ACORN_benchmarks",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "GRooT_ Proactive Verification of DNS Configurations",
+    "extracted_url": "https://github.com/dns-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/dns-groot/groot",
+    "anchor_pages": [
+      10
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization",
+    "extracted_url": "https://github.com/dons2023/Data-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/dons2023/Data-Oriented-Network-Simulator",
+    "anchor_pages": [
+      2,
+      9
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Demo_ NetVision_ Efficient Visualization Front-End for Packet-level Discrete-Event Network Simulation",
+    "extracted_url": "https://github.com/dons2023/Data-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/dons2023/Data-Oriented-Network-Simulator",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Poster_ On Integrating Sphinx in IPFS",
+    "extracted_url": "https://github.com/epikd/boxo/tree/sphinx-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/epikd/boxo/tree/sphinx-bitswap/",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Poster_ Understanding Interactions between Overload Control Core Allocation in Low-Latency Network Stacks",
+    "extracted_url": "https://github.com/estuhr1206/scheduling-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/estuhr1206/scheduling-policies-sim",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-lu",
+    "extracted_url": "https://github.com/etcd-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/devp2p/blob/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/go-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "An empirical study of DeFi liquidations_ incentives, risks, and instabilities",
+    "extracted_url": "https://github.com/ethereum/go-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/go-ethereum",
+    "anchor_pages": [
+      6
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2019",
+    "paper_id": "nsdi19-wang-jiaping",
+    "extracted_url": "https://github.com/ethereum/wiki/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16,
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/wiki/wiki/%C3%90%CE%9EVp2p-Wire-Protocol",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/Ethereum-Wire-Protocol",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/Light-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/wiki/wiki/Light-client-protocol",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/Proof-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/What-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/wiki/wiki/What-is-Ethereum",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/White-Paper",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Measuring Ethereum Network Peers",
+    "extracted_url": "https://github.com/ethereum/wiki/wiki/libp2p-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ethereum/wiki/wiki/libp2p-Whitepaper",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Replication_ Contrastive Learning and Data Augmentation in Traffic Classification Using a Flowpic Input Representation",
+    "extracted_url": "https://github.com/eyalho/mini-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/eyalho/mini-flowpic-traffic-classification?",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-dong",
+    "extracted_url": "https://github.com/faceboo",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhang-yazhuo",
+    "extracted_url": "https://github.com/facebook/folly/blob/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/facebook/folly/blob/2c00d14adb9b632936f3abfbf741373871cd64a6/folly/synchronization/DistributedMutex.h",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-abhashkumar",
+    "extracted_url": "https://github.com/facebook/folly/tree/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-zhou",
+    "extracted_url": "https://github.com/facebookarchive/s",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/facebookarchive/scribe",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-zhou",
+    "extracted_url": "https://github.com/facebookincubat",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/facebookincubator/katran",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhou-yang",
+    "extracted_url": "https://github.com/facebookincubat",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/facebookincubator/katran",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-agarwal-shubham",
+    "extracted_url": "https://github.com/facebookincubator/AITempl",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/facebookincubator/AITemplate ",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "Synthesizing safe and efficient kernel extensions for packet processing",
+    "extracted_url": "https://github.com/facebookincubator/katran/blob/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "The Reality of Algorithm Agility_ Studying the DNSSEC Algorithm Life-Cycle",
+    "extracted_url": "https://github.com/fanf2/save",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/fanf2/saveroot",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-hu",
+    "extracted_url": "https://github.com/features/co",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/features/copilot/",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Are we ready for metaverse__ a measurement study of social virtual reality platforms",
+    "extracted_url": "https://github.com/felixshing/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/felixshing/Metaverse_IMC2022",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "A First Look at Immersive Telepresence on Apple Vision Pro",
+    "extracted_url": "https://github.com/felixshing/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/felixshing/IMC2024VisionPro",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web",
+    "extracted_url": "https://github.com/fingerprintjs/fingerprintjs/b",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/fingerprintjs/fingerprintjs/blob/9a6c283cdeaee8905d5f085aef180c6ebbbf0e04/src/sources/canvas.ts#L79",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-yu",
+    "extracted_url": "https://github.com/firecracker-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/firecracker-microvm/firecracker/blob/main/docs/network-performance.md",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "A First Look at the Crypto-Mining Malware Ecosystem_ A Decade of Unrestricted Wealth",
+    "extracted_url": "https://github.com/fireice-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/fireice-uk/xmr-stak",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",
+    "extracted_url": "https://github.com/flannel-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/flannel-io/flannel",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Demystifying the Mobile Control Plane Characteristics for Ubiquitous Connectivity",
+    "extracted_url": "https://github.com/free5gc/free",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/free5gc/free5gc",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks",
+    "extracted_url": "https://github.com/fruits-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/fruits-360",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Reading In-Between the Lines_ An Analysis of Dissenter",
+    "extracted_url": "https://github.com/gab-ai-inc/deant-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-jajoo_5",
+    "extracted_url": "https://github.com/google/cluster-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-kakarla",
+    "extracted_url": "https://github.com/google/honggfuzz/tree/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/google/honggfuzz/tree/master/examples/bind",
+    "anchor_pages": [
+      18
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Replication_ _Taking a long look at QUIC_",
+    "extracted_url": "https://github.com/google/proto-quic/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/google/proto-quic/tree/merge-to-60.0.3108.0",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "ECN with QUIC_ Challenges in the Wild",
+    "extracted_url": "https://github.com/google/quiche/com",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "No keys to the kingdom required_ a comprehensive investigation of missing authentication vulnerabilities in the wild",
+    "extracted_url": "https://github.com/google/tsunami-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "ParserHawk_ Hardware-aware parser generator using program synthesis",
+    "extracted_url": "https://github.com/grg/parser-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/grg/parser-gen",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2019",
+    "paper_id": "Elmo_ source routed multicast for public clouds",
+    "extracted_url": "https://github.com/grg/parser-gen/blob/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "FP-Inconsistent_ Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic",
+    "extracted_url": "https://github.com/growtoups/A",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/growtoups/ASN_LIST",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-zhu",
+    "extracted_url": "https://github.com/grpc-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/grpc-ecosystem/go-grpc-middleware",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-wydrowski",
+    "extracted_url": "https://github.com/grpc/grpc/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/grpc/grpc/tree/master/src/core/ext/filters/client_channel/lb_policy/weighted_round_robin",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "A First Look at the Crypto-Mining Malware Ecosystem_ A Decade of Unrestricted Wealth",
+    "extracted_url": "https://github.com/gsuareztangil/cryptomining-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/gsuareztangil/cryptomining-malware",
+    "anchor_pages": [
+      2,
+      9
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-zhang",
+    "extracted_url": "https://github.com/gyglim/vi",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "A first look at the name resolution latency on handshake",
+    "extracted_url": "https://github.com/handshake-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/handshake-org/hnsd/tree/b3c85c8f42cb1dd615df720e0e16a9f7a8de8fe2",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2018",
+    "paper_id": "Oboe_ auto-tuning video ABR algorithms to network conditions",
+    "extracted_url": "https://github.com/hildensia/bayesian_",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-zhang",
+    "extracted_url": "https://github.com/hlei-ziyan/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/hlei-ziyan/SPH3D-GCN",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Understanding the Host Network",
+    "extracted_url": "https://github.com/host-architecture/understanding-the-host-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/host-architecture/understanding-the-host-network",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-howard",
+    "extracted_url": "https://github.com/hyperledger-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/hyperledger-labs/private-data-objects",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-kalia",
+    "extracted_url": "https://github.com/intel/Fle",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/intel/FlexRAN/blob/08ddafedce6a1b5690221f881738bddaa7093588/README.md",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",
+    "extracted_url": "https://github.com/intel/userspace-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/intel/userspace-cni-network-plugin",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "On the Similarity of Web Measurements Under Different Experimental Setups",
+    "extracted_url": "https://github.com/internet-sicherheit/On-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/internet-sicherheit/On-the-Similarity-of-Web-Measurements-Under-Different-Experimental-Setups/",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "On the Similarity of Web Measurements Under Different Experimental Setups",
+    "extracted_url": "https://github.com/internet-sicherheit/On-the-Similarity-of-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/internet-sicherheit/On-the-Similarity-of-Web-Measurements-Under-Different-Experimental-Setups/",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Collecting Self-reported Semantics of BGP Communities and Investigating Their Consistency with Real-world Usage",
+    "extracted_url": "https://github.com/internetsys/community_",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/internetsys/community_dictionary",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "The Cloud Strikes Back_ Investigating the Decentralization of IPFS",
+    "extracted_url": "https://github.com/ipfs-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "ParserHawk_ Hardware-aware parser generator using program synthesis",
+    "extracted_url": "https://github.com/jafingerhut/p4lang-tests/blob/master/v1",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/jafingerhut/p4lang-tests/blob/master/v1.0.3/switch-2017-03-07/out1/switch-translated-to-p4-16.p4",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Measuring the Time Source Vulnerabilities in the NTP Ecosystem",
+    "extracted_url": "https://github.com/jauderho/nts-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/jauderho/nts-servers",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-bhardwaj",
+    "extracted_url": "https://github.com/jcjohnson/cnn-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "A Longitudinal Study of Vulnerable Client-side Resources and Web Developers' Updating Behaviors",
+    "extracted_url": "https://github.com/jquery/jquery-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Replication_ 20 Years of Inferring Interdomain Routing Policies",
+    "extracted_url": "https://github.com/kastanakis/replicating-selective-a",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/kastanakis/replicating-selective-announcements-inference",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2015",
+    "paper_id": "nsdi15-paper-ousterhout",
+    "extracted_url": "https://github.com/kayousterhout/hadoop-common/tree/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-yu",
+    "extracted_url": "https://github.com/knix-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/knix-microfunctions/knix/",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2018",
+    "paper_id": "nsdi18-poddar",
+    "extracted_url": "https://github.com/kohler/click/blob/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/kohler/click/blob/master/conf/mazu-nat.click",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "DNS privacy with speed__ evaluating DNS over QUIC and its impact on web performance",
+    "extracted_url": "https://github.com/kosekmi/2022-imc-dns-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "CacheGen_ KV Cache Compression and Streaming for Fast Large Language Model Serving",
+    "extracted_url": "https://github.com/langchain-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/langchain-ai/langchain",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Intent-Driven Network Management with Multi-Agent LLMs_ The Confucius Framework",
+    "extracted_url": "https://github.com/langchain-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-mcclure_2",
+    "extracted_url": "https://github.com/lemire/Code-used-on-Daniel-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "NeuroScaler_ neural video enhancement at scale",
+    "extracted_url": "https://github.com/libjpeg-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/libjpeg-turbo/libjpeg-turbo ",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "Design and evaluation of IPFS_ a storage layer for the decentralized web",
+    "extracted_url": "https://github.com/libp2p/hydra-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/libp2p/hydra-booster",
+    "anchor_pages": [
+      12
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-kang",
+    "extracted_url": "https://github.com/linux",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/linux-rdma/qperf",
+    "anchor_pages": [
+      18
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-kong",
+    "extracted_url": "https://github.com/linux-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-scazzariello",
+    "extracted_url": "https://github.com/linux-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "CliqueMap_ productionizing an RMA-based distributed caching system",
+    "extracted_url": "https://github.com/linux-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/linux-rdma/rdma-core",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Software-based Live Migration for RDMA",
+    "extracted_url": "https://github.com/linux-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/linux-rdma/perftest",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-liu-kefei",
+    "extracted_url": "https://github.com/linux-rdm",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-liu-wei",
+    "extracted_url": "https://github.com/linux-rdma/perfte",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/linux-rdma/perftest",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-zhao-chenxingyu",
+    "extracted_url": "https://github.com/linux-rdma/perfte",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/linux-rdma/perftest",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Revisiting RDMA Reliability for Lossy Fabrics",
+    "extracted_url": "https://github.com/linux-rdma/rdma-core/blob/master/Doc",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Ethereum's Proposer-Builder Separation_ Promises and Realities",
+    "extracted_url": "https://github.com/liobaheimbach/Ethereum-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/liobaheimbach/Ethereum-s-Proposer-Builder-Separation-Promises-and-Realities ",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-wang-chengke",
+    "extracted_url": "https://github.com/litespeedtech/lsqui",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/litespeedtech/lsquic",
+    "anchor_pages": [
+      15
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "An In-Depth Investigation of Data Collection in LLM App Ecosystems",
+    "extracted_url": "https://github.com/llm-platform-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/llm-platform-security/gpt-data-exposure",
+    "anchor_pages": [
+      2,
+      5
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "An In-Depth Investigation of Data Collection in LLM App Ecosystems",
+    "extracted_url": "https://github.com/llm-platform-secu",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/llm-platform-security/gpt-data-exposure",
+    "anchor_pages": [
+      2,
+      5
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "Synthesizing safe and efficient kernel extensions for packet processing",
+    "extracted_url": "https://github.com/llvm/llvm-project-staging/commit/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Three Bits Suffice_ Explicit Support for Passive Measurement of Internet Latency in QUIC and TCP",
+    "extracted_url": "https://github.com/mami-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/mami-project/three-bits-suffice",
+    "anchor_pages": [
+      2,
+      5
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "It's over 9000_ analyzing early QUIC deployments with the standardization on the horizon",
+    "extracted_url": "https://github.com/marten-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/marten-seemann/qtls-go1-16/",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "A First Look at Related Website Sets",
+    "extracted_url": "https://github.com/matiskay/html-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/matiskay/html-similarity",
+    "anchor_pages": [
+      4
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "Tracing your roots_ exploring the TLS trust anchor ecosystem",
+    "extracted_url": "https://github.com/matrixssl/matrixssl",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-jiang",
+    "extracted_url": "https://github.com/mc2-pro",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/mc2-project/secure-xgboost",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "DNS Observatory_ The Big Picture of the DNS",
+    "extracted_url": "https://github.com/measurement-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/measurement-factory/ipv4-heatmap",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "GSO-simulcast_ global stream orchestration in simulcast video conferencing systems",
+    "extracted_url": "https://github.com/meetecho/janus-gateway/tree/master/h",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/meetecho/janus-gateway/tree/master/html ",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-bhardwaj",
+    "extracted_url": "https://github.com/microsoft/Microsoft-Rocket-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-howard",
+    "extracted_url": "https://github.com/microsoft/azure-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/microsoft/azure-privacy-sandbox-kms",
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-chen-yinfang",
+    "extracted_url": "https://github.com/microsoft/botbuilder-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhou-yang",
+    "extracted_url": "https://github.com/microsoft/ebp",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/microsoft/ebpf-for-windows",
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "Routing on Multiple Optimality Criteria",
+    "extracted_url": "https://github.com/miferrei/rmoc-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML",
+    "extracted_url": "https://github.com/mikewest/deprecating-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/mikewest/deprecating-document-domain/",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2018",
+    "paper_id": "nsdi18-poddar",
+    "extracted_url": "https://github.com/mirage/mirage-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/mirage/mirage-tcpip",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "IoTLS_ understanding TLS usage in consumer IoT devices",
+    "extracted_url": "https://github.com/mitmproxy/mitmproxy/blob/main/examples/contrib/tls_",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/mitmproxy/mitmproxy/blob/main/examples/contrib/tls_passthrough.py",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Where in the World Are My Trackers_ Mapping Web Tracking Flow Across Diverse Geographic Regions",
+    "extracted_url": "https://github.com/miyurusankalpa/adblock-list-sri-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "SiP-ML_ high-bandwidth optical network interconnects for machine learning training",
+    "extracted_url": "https://github.com/mlperf/trainingresultsv0.6/tree/master/NVIDIA/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Measuring UID smuggling in the wild",
+    "extracted_url": "https://github.com/mozilla-services/shavar-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/mozilla-services/shavar-prod-lists/blob/master/disconnect-entitylist.json",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "A Permissions Odyssey_ A Systematic Study of Browser Permissions on Modern Websites",
+    "extracted_url": "https://github.com/mozilla/standards-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "HTML violations and where to find them_ a longitudinal analysis of specification violations in HTML",
+    "extracted_url": "https://github.com/mozilla/standards-posit",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/mozilla/standards-positions/issues/601",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-namyar-solving",
+    "extracted_url": "https://github.com/msr-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/msr-fiddle/philly-traces",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "An In-Depth Look into 5G ON-OFF Loops in the Wild",
+    "extracted_url": "https://github.com/mssn/5GMeas-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/mssn/5GMeas-Dataset",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Demystifying the Messaging Platforms' Ecosystem Through the Lens of Twitter",
+    "extracted_url": "https://github.com/mukulhase/WebWhatsapp-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2014",
+    "paper_id": "The Matter of Heartbleed",
+    "extracted_url": "https://github.com/musalbas/heartbleed-masstest/blob/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/musalbas/heartbleed-masstest/blob/94cd9b6426311f0d20539e696496ed3d7bdd2a94/top1000.txt",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Decoy Databases_ Analyzing Attacks on Public Facing Databases",
+    "extracted_url": "https://github.com/n0b0dyCN/redis-rogue-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/n0b0dyCN/redis-rogue-server/blob/master/redis-rogue-server.py",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps",
+    "extracted_url": "https://github.com/naver/naveridlogin-sdk-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/naver/naveridlogin-sdk-android/blob/master/Nid-OAuth/src/main/java/com/navercorp/nid/oauth/NidOAuthBehavior.kt",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-siracusano",
+    "extracted_url": "https://github.com/nec-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/nec-research/n3ic-nsdi22",
+    "anchor_pages": [
+      3,
+      16
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Lightning_ A Reconfigurable Photonic-Electronic SmartNIC for Fast and Energy-Efficient Inference",
+    "extracted_url": "https://github.com/nec-research/n3ic-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/nec-research/n3ic-nsdi22",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2016",
+    "paper_id": "Source Address Validation in Software Defined Networks",
+    "extracted_url": "https://github.com/netarchlab-savi/savi-floodlight",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Fantastic Joules and Where to Find Them. Modeling and Optimizing Router Energy Demand",
+    "extracted_url": "https://github.com/netbox-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/netbox-community/devicetype-library",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "LEED_ A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs",
+    "extracted_url": "https://github.com/netlab-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/netlab-wisconsin/LEED",
+    "anchor_pages": [
+      9
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-hou",
+    "extracted_url": "https://github.com/netlab-wiscons",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/netlab-wisconsin/rPCIeBench",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-xie",
+    "extracted_url": "https://github.com/netlab-wiscons",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/netlab-wisconsin/MegaStation",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-jiang",
+    "extracted_url": "https://github.com/netlab-wisconsin/Fli",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/netlab-wisconsin/Flint",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network",
+    "extracted_url": "https://github.com/netsec-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      19
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Characterizing the Security Facets of IoT Device Setup",
+    "extracted_url": "https://github.com/netsniff-ng/netsniff-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/netsniff-ng/netsniff-ng",
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2016",
+    "paper_id": "nsdi16-paper-fayaz",
+    "extracted_url": "https://github.com/network-policy-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "$CookieGuard_$ Characterizing and Isolating the First-Party Cookie Jar",
+    "extracted_url": "https://github.com/nextdns/cname-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/nextdns/cname-cloaking-blocklist",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Fantastic Joules and Where to Find Them. Modeling and Optimizing Router Energy Demand",
+    "extracted_url": "https://github.com/nsg-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      12,
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2017",
+    "paper_id": "SWIFT_ Predictive Fast Reroute",
+    "extracted_url": "https://github.com/nsg-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/nsg-ethz/swift",
+    "anchor_pages": [
+      2
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-alcoz",
+    "extracted_url": "https://github.com/nsg-ethz/packs",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "DONS_ Fast and Affordable Discrete Event Network Simulation with Automatic Parallelization",
+    "extracted_url": "https://github.com/nsnam/ns-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/nsnam/ns-3-dev-git/blob/master/src/core/model/default-simulator-impl.cc#L197",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "NeoBFT_ Accelerating Byzantine Fault Tolerance Using Authenticated In-Network Ordering",
+    "extracted_url": "https://github.com/nus-sys/neobft-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/nus-sys/neobft-artifact",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "In the Room Where It Happens_ Characterizing Local Communication and Threats in Smart Homes",
+    "extracted_url": "https://github.com/nyu-mlab/iot-inspector-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/nyu-mlab/iot-inspector-client/wiki/Frequently-Asked-Questions",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-zhang-lei",
+    "extracted_url": "https://github.com/open-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      16,
+      17
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "A Framework to Evaluate MPIC Security using Real-World BGP Announcements",
+    "extracted_url": "https://github.com/open-mpic/aws-lambda-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/open-mpic/aws-lambda-python/blob/main/config.example.yaml",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-lin-jiaxin",
+    "extracted_url": "https://github.com/open-nfpsw/c_",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/open-nfpsw/c_packetprocessing/tree/master",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-zhao-chenxingyu",
+    "extracted_url": "https://github.com/opencomputeproject/OC",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/opencomputeproject/OCP-NET-Falcon",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Mutual TLS in Practice_ A Deep Dive into Certificate Configurations and Privacy Issues",
+    "extracted_url": "https://github.com/openssl/ope",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-zhao",
+    "extracted_url": "https://github.com/p4lan",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/p4lang/behavioral-model",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Unleashing SmartNIC Packet Processing Performance in P4",
+    "extracted_url": "https://github.com/p4lan",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Augmented Queue_ A Scalable In-Network Abstraction for Data Center Network Sharing",
+    "extracted_url": "https://github.com/p4lang/be",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/p4lang/behavioral-model",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "P4Testgen_ An Extensible Test Oracle For P4",
+    "extracted_url": "https://github.com/p4lang/be",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "P4Testgen_ An Extensible Test Oracle For P4",
+    "extracted_url": "https://github.com/p4lang/beha",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "P4Testgen_ An Extensible Test Oracle For P4",
+    "extracted_url": "https://github.com/p4lang/behavioral-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-xing",
+    "extracted_url": "https://github.com/p4lang/p4",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-kannan",
+    "extracted_url": "https://github.com/p4lang/p4-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/p4lang/p4-applications/blob/master/docs/INT_v2_1.pdf",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Direct Telemetry Access",
+    "extracted_url": "https://github.com/p4lang/p4-applications/blob/master/docs/telemetry_",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/p4lang/p4-applications/blob/master/docs/telemetry_report_latest.pdf",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "Composing Dataplane Programs with μP4",
+    "extracted_url": "https://github.com/p4lang/p4c/blob/master/p4include/v1model",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/p4lang/p4c/blob/master/p4include/v1model.p4",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-kannan",
+    "extracted_url": "https://github.com/p4lang/switch/blob/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/p4lang/switch/blob/\\master/p4src/switch.p4",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-wang_tao",
+    "extracted_url": "https://github.com/p4lang/tutori",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/p4lang/tutorials",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "NSDI",
+    "year": "2021",
+    "paper_id": "nsdi21-fu",
+    "extracted_url": "https://github.com/perfd/perfd/blob/master/apps/memcached/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "Lightning_ A Reconfigurable Photonic-Electronic SmartNIC for Fast and Energy-Efficient Inference",
+    "extracted_url": "https://github.com/pietro-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/pietro-caragiulo/survey-DAC",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-pereira",
+    "extracted_url": "https://github.com/pktgen/Pktgen-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/pktgen/Pktgen-DPDK",
+    "anchor_pages": [
+      17
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Panning for gold.eth_ Understanding and Analyzing ENS Domain Dropcatching",
+    "extracted_url": "https://github.com/pragseclab/ens-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/pragseclab/ens-dropcatching",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "The Decentralization Dilemma_ Performance Trade-Offs in IPFS and Breakpoints",
+    "extracted_url": "https://github.com/probe-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/probe-lab/network-measurements/blob/master/results/rfm16-bitswap-discovery-effectiveness.md ",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2019",
+    "paper_id": "nsdi19-stephens",
+    "extracted_url": "https://github.com/programmable-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Does It Spin_ On the Adoption and Use of QUIC's Spin Bit",
+    "extracted_url": "https://github.com/quic-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/quic-go/quic-go",
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Does It Spin_ On the Adoption and Use of QUIC's Spin Bit",
+    "extracted_url": "https://github.com/quicwg/base-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/quicwg/base-drafts/wiki/Implementations",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2017",
+    "paper_id": "The ad wars_ retrospective measurement and analysis of anti-adblock filter lists",
+    "extracted_url": "https://github.com/quidsup/notrack",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-cheng",
+    "extracted_url": "https://github.com/ravinet/m",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/ravinet/mahimahi/tree/master/traces",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Fishing for Smishing_ Understanding SMS Phishing Infrastructure and Strategies by Mining Public User Reports",
+    "extracted_url": "https://github.com/reportsmishing/Smish",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/reportsmishing/Smishing-Dataset-IMC25",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "LAVA_ fine-grained 3D indoor wireless coverage for small IoT devices",
+    "extracted_url": "https://github.com/riz333/lava_sigcomm",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-agarwal-shubham",
+    "extracted_url": "https://github.com/rom1504/c",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/rom1504/clip-retrieval",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "A First Look into Long-lived BGP Zombies",
+    "extracted_url": "https://github.com/romain-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/romain-fontugne/BGPzombiesSSL/",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2020",
+    "paper_id": "Clouding up the Internet_ how centralized is DNS traffic becoming_",
+    "extracted_url": "https://github.com/rssac-caucus/RSSA",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Deep dive into the IoT backend ecosystem",
+    "extracted_url": "https://github.com/saidjawad/iot-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/saidjawad/iot-backend",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "The SAP Cloud Infrastructure Dataset_ A Reality Check of Scheduling and Placement of VMs in Cloud Computing",
+    "extracted_url": "https://github.com/sapcc/vrops-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/sapcc/vrops-exporter",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Whatcha Lookin' At_ Investigating Third-Party Web Content in Popular Android Apps",
+    "extracted_url": "https://github.com/saschpe/android-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/saschpe/android-customtabs",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Destination Reachable_ What ICMPv6 Error Messages Reveal About Their Sources",
+    "extracted_url": "https://github.com/sbaresearch/icmpv6-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/sbaresearch/icmpv6-destination-reachable",
+    "anchor_pages": [
+      1
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Destination Reachable_ What ICMPv6 Error Messages Reveal About Their Sources",
+    "extracted_url": "https://github.com/sbaresearch/router-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/sbaresearch/router-lab",
+    "anchor_pages": [
+      2,
+      13
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Unmasking the Shadow Economy_ A Deep Dive into Drainer-as-a-Service Phishing on Ethereum",
+    "extracted_url": "https://github.com/scamsniffer/scam-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/scamsniffer/scam-database",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network",
+    "extracted_url": "https://github.com/scionassociation/scion-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/scionassociation/scion-caddy/",
+    "anchor_pages": [
+      20
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Scaling SCIERA_ A Journey Through the Deployment of a Next-generation Network",
+    "extracted_url": "https://github.com/scionproto-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/scionproto-contrib/jpan/",
+    "anchor_pages": [
+      16,
+      23
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "$CookieGuard_$ Characterizing and Isolating the First-Party Cookie Jar",
+    "extracted_url": "https://github.com/scrapinghub/adblockpa",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/scrapinghub/adblockparser",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Exploring the Ecosystem of DNS HTTPS Resource Records_ An End-to-End Perspective",
+    "extracted_url": "https://github.com/sftcd/nginx/tree/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/sftcd/nginx/tree/ECH-experimental",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Replication_ Contrastive Learning and Data Augmentation in Traffic Classification Using a Flowpic Input Representation",
+    "extracted_url": "https://github.com/shrezaei/Semi-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/shrezaei/Semi-supervised-Learning-QUIC-",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Analyzing Compliance and Complications of Integrating Internationalized X.509 Certificates",
+    "extracted_url": "https://github.com/snort3/snort3/blob/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/snort3/snort3/blob/8f8e9cf28856359a1ef3081baa9240f90276f8d4/src/protocols/ssl.cc",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "ParserHawk_ Hardware-aware parser generator using program synthesis",
+    "extracted_url": "https://github.com/sonic-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2023",
+    "paper_id": "P4Testgen_ An Extensible Test Oracle For P4",
+    "extracted_url": "https://github.com/sonic-net/sonic-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/sonic-net/sonic-pins/blob/main/sai_p4/instantiations/google/middleblock.p4",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "No keys to the kingdom required_ a comprehensive investigation of missing authentication vulnerabilities in the wild",
+    "extracted_url": "https://github.com/spark-notebook/spark-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/spark-notebook/spark-notebook",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "Towardsμs tail latency and terabit ethernet_ disaggregating the host network stack",
+    "extracted_url": "https://github.com/spdk/spdk/tree/master/examples/nvme/perf",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2022",
+    "paper_id": "Predicting IPv4 services across all ports",
+    "extracted_url": "https://github.com/stanford-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      6,
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "A browser-side view of starlink connectivity",
+    "extracted_url": "https://github.com/starlink-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-ramseyer",
+    "extracted_url": "https://github.com/stellar/stellar-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/stellar/stellar-protocol/blob/master/core/cap-0053.md",
+    "anchor_pages": [
+      18
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "TLS Beyond the Browser_ Combining End Host and Network Data to Understand Application Behavior",
+    "extracted_url": "https://github.com/synackpse/tls-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/synackpse/tls-fingerprinting",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "TopoShot_ uncovering Ethereum's network topology leveraging replacement transactions",
+    "extracted_url": "https://github.com/syracuse-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/syracuse-fullstacksecurity/Toposhot",
+    "anchor_pages": [
+      3
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2018",
+    "paper_id": "nsdi18-katsikas",
+    "extracted_url": "https://github.com/tbarbette/fastclick/tree/",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Cloud Watching_ Understanding Attacks Against Cloud-Hosted Services",
+    "extracted_url": "https://github.com/telekom-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/telekom-security/tpotce",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "Needle in a Haystack_ Tracking Down Elite Phishing Domains in the Wild",
+    "extracted_url": "https://github.com/tesseract-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Performance characterization of videoconferencing in the wild",
+    "extracted_url": "https://github.com/tesseract-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/tesseract-ocr/tesseract",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "Using Gaming Footage as a Source of Internet Latency Information",
+    "extracted_url": "https://github.com/tesseract-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/tesseract-ocr/tesseract",
+    "anchor_pages": [
+      3,
+      17
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Lazy Eye Inspection_ Capturing the State of Happy Eyeballs Implementations",
+    "extracted_url": "https://github.com/tfpauly/draft-happy-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/tfpauly/draft-happy-eyeballs-v3/blob/main/charter.md",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2016",
+    "paper_id": "nsdi16-paper-kuppusamy",
+    "extracted_url": "https://github.com/theupdateframework/tuf/blob/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Analyzing the Impact of Copying-and-Pasting Vulnerable Solidity Code Snippets from Question-and-Answer Websites",
+    "extracted_url": "https://github.com/tintinweb/smart-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/tintinweb/smart-contract-sanctuary",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "Cloudy with a chance of short RTTs_ analyzing cloud connectivity in the internet",
+    "extracted_url": "https://github.com/tkdang97/Cloudy-with-a-Chance-of-Short-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-howard",
+    "extracted_url": "https://github.com/tlaplus/Examples/tree/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/tlaplus/Examples/tree/master/specifications/Paxos",
+    "anchor_pages": [
+      18
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Unmasking the Shadow Economy_ A Deep Dive into Drainer-as-a-Service Phishing on Ethereum",
+    "extracted_url": "https://github.com/topics/wallet-drainer",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-kalia",
+    "extracted_url": "https://github.com/torvalds/linux/blob/maste",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/torvalds/linux/blob/master/drivers/idle/intel_idle.c",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "Model-based insights on the performance, fairness, and stability of BBR",
+    "extracted_url": "https://github.com/torvalds/linux/blob/master/net/ipv4/tcp_cubic",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/torvalds/linux/blob/master/net/ipv4/tcp_cubic.c",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2021",
+    "paper_id": "Synthesizing safe and efficient kernel extensions for packet processing",
+    "extracted_url": "https://github.com/torvalds/linux/blob/v4.18/kernel/bpf/verifier",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2020",
+    "paper_id": "Interpreting Deep Learning-Based Networking Systems",
+    "extracted_url": "https://github.com/transys-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2021",
+    "paper_id": "From cloud to edge_ a first look at public edge platforms",
+    "extracted_url": "https://github.com/tsingsee/EasyRTMP-Android",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2019",
+    "paper_id": "Pluginizing QUIC",
+    "extracted_url": "https://github.com/ultimate-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2025",
+    "paper_id": "nsdi25-kalia",
+    "extracted_url": "https://github.com/umlaeute/v4",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/umlaeute/v4l2loopback",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "vPIFO_ Virtualized Packet Scheduler for Programmable Hierarchical Scheduling in High-Speed Networks",
+    "extracted_url": "https://github.com/vPIFO-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/vPIFO-image/vPIFO",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-iyer",
+    "extracted_url": "https://github.com/vigor-nf/vigor/tree/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/vigor-nf/vigor/tree/master/libvig/verified",
+    "anchor_pages": [
+      16
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",
+    "extracted_url": "https://github.com/vishal1303/PIEO-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/vishal1303/PIEO-Scheduler",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "LACeS_ An Open, Fast, Responsible and Efficient Longitudinal Anycast Census System",
+    "extracted_url": "https://github.com/vultr/vultr-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/vultr/vultr-docs/tree/main/faq/as20473-bgp-customer-guide",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "A Permissions Odyssey_ A Systematic Study of Browser Permissions on Modern Websites",
+    "extracted_url": "https://github.com/w3c/webappsec-",
+    "evidence_class": "ambiguous_multiple_targets",
+    "exact_target": null,
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Hawkeye_ Diagnosing RDMA Network Performance Anomalies with PFC Provenance",
+    "extracted_url": "https://github.com/wangshicheng1225/Hawk",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/wangshicheng1225/Hawkeye",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Understanding Network Startup for Secure Containers in Multi-Tenant Clouds_ Performance, Bottleneck and Optimization",
+    "extracted_url": "https://github.com/weavewo",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/weaveworks/weave",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2022",
+    "paper_id": "nsdi22-paper-shamis",
+    "extracted_url": "https://github.com/yhzhang0128/archipelago-hotstuff",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Inside Certificate Chains Beyond Public Issuers_ Structure and Usage Analysis from a Campus Network",
+    "extracted_url": "https://github.com/yzzhn/certchain",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/yzzhn/certchainvalidator ",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2018",
+    "paper_id": "How to Catch when Proxies Lie_ Verifying the Physical Locations of Network Proxies with Active Geolocation",
+    "extracted_url": "https://github.com/zackw/active-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/zackw/active-geolocator",
+    "anchor_pages": [
+      2,
+      12
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2023",
+    "paper_id": "The Prevalence of Single Sign-On on the Web_ Towards the Next Generation of Web Content Measurement",
+    "extracted_url": "https://github.com/zakird/crux-",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/zakird/crux-top-lists",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Canvassing the Fingerprinters_ Characterizing Canvas Fingerprinting Use Across the Web",
+    "extracted_url": "https://github.com/zakird/crux-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/zakird/crux-top-lists",
+    "anchor_pages": [
+      7
+    ],
+    "saved_target_success": true
+  },
+  {
+    "venue": "IMC",
+    "year": "2022",
+    "paper_id": "TSPU_ Russia's decentralized censorship system",
+    "extracted_url": "https://github.com/zapret-",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://github.com/zapret-info/z-i",
+    "anchor_pages": [
+      13
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2024",
+    "paper_id": "PPT_ A Pragmatic Transport for Datacenters",
+    "extracted_url": "https://github.com/zavier-",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-zhang-anlan",
+    "extracted_url": "https://github.com/zhan6841/Ha",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-agarwal-shubham",
+    "extracted_url": "https://github.com/zilliztec",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://github.com/zilliztech/GPTCache",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2025",
+    "paper_id": "Exploration of the Dynamics of Buy and Sale of Social Media Accounts",
+    "extracted_url": "https://huggingface.co/s",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2019",
+    "paper_id": "No More Chasing Waterfalls_ A Measurement Study of the Header Bidding Ad-Ecosystem",
+    "extracted_url": "https://www.github.com/mipach/HBDetector",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2023",
+    "paper_id": "nsdi23-lai-fan",
+    "extracted_url": "https://www.kaggle.com/",
+    "evidence_class": "unique_target_and_visible_anchor",
+    "exact_target": "https://www.kaggle.com/docs/competitions",
+    "anchor_pages": [
+      14
+    ],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "HACK_ Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference",
+    "extracted_url": "https://www.kaggle.com/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://www.kaggle.com/datasets/hijest/genre-classification-dataset-imdb",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2024",
+    "paper_id": "nsdi24-wang-hao",
+    "extracted_url": "https://www.kaggle.com/datas",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://www.kaggle.com/datasets/ambityga/imagenet100",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "SIGCOMM",
+    "year": "2025",
+    "paper_id": "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks",
+    "extracted_url": "https://www.kaggle.com/datasets/andrewmvd/",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://www.kaggle.com/datasets/andrewmvd/animal-faces",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Mutual TLS in Practice_ A Deep Dive into Certificate Configurations and Privacy Issues",
+    "extracted_url": "https://www.kaggle.com/datasets/mfrye0/bigpicture-company-dataset",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Browser Polygraph_Efficient Deployment of Coarse-Grained Browser Fingerprints for Web-Scale Detection of Fraud Browsers",
+    "extracted_url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "IMC",
+    "year": "2024",
+    "paper_id": "Mutual TLS in Practice_ A Deep Dive into Certificate Configurations and Privacy Issues",
+    "extracted_url": "https://www.kaggle.com/datasets/peopledatalabssf/f",
+    "evidence_class": "unique_annotation_target",
+    "exact_target": "https://www.kaggle.com/datasets/peopledatalabssf/free-7-million-company-dataset",
+    "anchor_pages": [],
+    "saved_target_success": false
+  },
+  {
+    "venue": "NSDI",
+    "year": "2020",
+    "paper_id": "nsdi20-paper-sivaraman",
+    "extracted_url": "https://www.kaggle.com/mlg-ulb/",
+    "evidence_class": "no_longer_annotation_evidence",
+    "exact_target": null,
+    "anchor_pages": [],
+    "saved_target_success": false
+  }
+]

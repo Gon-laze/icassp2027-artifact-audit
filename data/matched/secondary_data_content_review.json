@@ -1,0 +1,553 @@
+[
+  {
+    "paper_id": "P02",
+    "url": "http://mediapm.edgesuite.net/dash/public/nightly/samples/dash-if-reference-player/index.html",
+    "access_label": "content_confirmed",
+    "identity_reason": "The cited DASH reference client lists EnvivioDash3; its manifest resolves to successfully retrieved MP4 initialization and media-segment bytes.",
+    "proof_url": "http://dash.edgesuite.net/envivio/EnvivioDash3/v4_257-270146-i-1.m4s",
+    "content_kind": "EnvivioDash3 video media sample",
+    "limitations": "One low-bitrate segment and initialization were checked; the full video, training split, and paper's feature preprocessing were not reproduced.",
+    "proof_observation": {
+      "requested_url": "http://dash.edgesuite.net/envivio/EnvivioDash3/v4_257-270146-i-1.m4s",
+      "utc": "2026-09-23T19:30:07.898101+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "http://dash.edgesuite.net/envivio/EnvivioDash3/v4_257-270146-i-1.m4s",
+      "content_type": "video/mp4",
+      "sample_bytes": 59721,
+      "sample_sha256": "50c44d501ab882a5d6cd4304a840074a3b912cd8f40885149e6bf332b3ee806d"
+    },
+    "original_target_observation": {
+      "requested_url": "http://mediapm.edgesuite.net/dash/public/nightly/samples/dash-if-reference-player/index.html",
+      "utc": "2026-09-23T19:22:56.447079+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "http://mediapm.edgesuite.net/dash/public/nightly/samples/dash-if-reference-player/index.html",
+      "content_type": "text/html",
+      "sample_bytes": 26821,
+      "sample_sha256": "9fd71e8b25af53e89c4e524ad180a4b9f2481dffeaa15d97223ede8a7fc57e53"
+    }
+  },
+  {
+    "paper_id": "P02",
+    "url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+    "access_label": "probe_unknown",
+    "identity_reason": "The exact FCC entry returned an Access Denied HTTP 403 page, which does not establish that the dataset is unavailable or private.",
+    "proof_url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+    "content_kind": "No dataset content observed",
+    "limitations": "No authentication or access-block bypass was attempted; this endpoint remains unresolved in this environment.",
+    "proof_observation": {
+      "requested_url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+      "utc": "2026-09-23T19:23:09.381213+00:00",
+      "method": "GET",
+      "status": 403,
+      "final_url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+      "content_type": "text/html",
+      "sample_bytes": 501,
+      "sample_sha256": "90d8bce78e7592dad6d33f59431f4c32bc5c38d8ed6935b65276f4deef7751fd"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+      "utc": "2026-09-23T19:23:09.381213+00:00",
+      "method": "GET",
+      "status": 403,
+      "final_url": "https://www.fcc.gov/reports-research/reports/measuring-broadband-america/raw-data-measuring-broadband-america-2016",
+      "content_type": "text/html",
+      "sample_bytes": 501,
+      "sample_sha256": "90d8bce78e7592dad6d33f59431f4c32bc5c38d8ed6935b65276f4deef7751fd"
+    }
+  },
+  {
+    "paper_id": "P04",
+    "url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip",
+    "access_label": "content_confirmed",
+    "identity_reason": "Both source URLs identify Socrata dataset r59r-rpip. A bounded public API query returned three actual CAF deployment records with fund/carrier/location/speed fields.",
+    "proof_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+    "content_kind": "CAF Map structured data records",
+    "limitations": "Two source paths refer to the same dataset identifier. The current sample is not the exact historical frozen dataset or the authors' selected CAF-II subset.",
+    "proof_observation": {
+      "requested_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+      "utc": "2026-09-23T19:25:18.352303+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+      "content_type": "application/json;charset=utf-8",
+      "sample_bytes": 1597,
+      "sample_sha256": "1d733ed631a8b3d5fea86ba8db8906844d86352e01f3e96838e49e66de69cfa9"
+    },
+    "original_target_observation": {
+      "requested_url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip",
+      "utc": "2026-09-23T19:23:04.848923+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 588062,
+      "sample_sha256": "67f088721be448f0ad8768dc93880f7f0876a7f0cbbd0d07a8f23e55590b9703"
+    }
+  },
+  {
+    "paper_id": "P04",
+    "url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data",
+    "access_label": "content_confirmed",
+    "identity_reason": "Both source URLs identify Socrata dataset r59r-rpip. A bounded public API query returned three actual CAF deployment records with fund/carrier/location/speed fields.",
+    "proof_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+    "content_kind": "CAF Map structured data records",
+    "limitations": "Two source paths refer to the same dataset identifier. The current sample is not the exact historical frozen dataset or the authors' selected CAF-II subset.",
+    "proof_observation": {
+      "requested_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+      "utc": "2026-09-23T19:25:18.352303+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://opendata.usac.org/resource/r59r-rpip.json?$limit=3",
+      "content_type": "application/json;charset=utf-8",
+      "sample_bytes": 1597,
+      "sample_sha256": "1d733ed631a8b3d5fea86ba8db8906844d86352e01f3e96838e49e66de69cfa9"
+    },
+    "original_target_observation": {
+      "requested_url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data",
+      "utc": "2026-09-23T19:23:05.087669+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 588067,
+      "sample_sha256": "3fcb308711d93d721f8e62f13c898f8c4ec5acf65d197851c12abf565cb4e449"
+    }
+  },
+  {
+    "paper_id": "P04",
+    "url": "https://www.zillow.com",
+    "access_label": "restricted",
+    "identity_reason": "The source paper explicitly says its Zillow address dataset was provided under a private data-use agreement. The reached public company page does not expose that supplied dataset.",
+    "proof_url": "https://www.zillow.com",
+    "content_kind": "Public company landing page; source-private input dataset",
+    "limitations": "Restriction is supported by the paper's stated data-use agreement, not inferred solely from HTTP status or the company homepage.",
+    "proof_observation": {
+      "requested_url": "https://www.zillow.com",
+      "utc": "2026-09-23T19:23:13.599386+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.zillow.com",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 423659,
+      "sample_sha256": "5c4f022dd9b2c7cf5c11a12a55d8b4e28e717030cf27b739d3b7fc7219af6622"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.zillow.com",
+      "utc": "2026-09-23T19:23:13.599386+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.zillow.com",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 423659,
+      "sample_sha256": "5c4f022dd9b2c7cf5c11a12a55d8b4e28e717030cf27b739d3b7fc7219af6622"
+    }
+  },
+  {
+    "paper_id": "P05",
+    "url": "https://www.nperf.com/en/map/5g",
+    "access_label": "entry_only",
+    "identity_reason": "The expected nPerf coverage-map page and methodological text are reachable, but the saved response contains a dynamic map shell rather than inspected coverage records or rendered map data.",
+    "proof_url": "https://www.nperf.com/en/map/5g",
+    "content_kind": "Interactive coverage-map entry page",
+    "limitations": "The paper used the public map; the page's separate paid CSV offer does not imply the public map itself is restricted. No map-data acquisition was established by this check.",
+    "proof_observation": {
+      "requested_url": "https://www.nperf.com/en/map/5g",
+      "utc": "2026-09-23T19:23:11.440221+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.nperf.com/en/map/5g",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 105544,
+      "sample_sha256": "4f83ab6590f158cb2010e3095ca7f3f6f867c748d1d99b860ad86dcf96255494"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.nperf.com/en/map/5g",
+      "utc": "2026-09-23T19:23:11.440221+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.nperf.com/en/map/5g",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 105544,
+      "sample_sha256": "4f83ab6590f158cb2010e3095ca7f3f6f867c748d1d99b860ad86dcf96255494"
+    }
+  },
+  {
+    "paper_id": "P07",
+    "url": "https://github.com/alibaba/clusterdata",
+    "access_label": "content_confirmed",
+    "identity_reason": "The repository links its microservices-v2021 release and download script. A 64-KiB compressed preview contains a valid tar member MSCallGraph_0.csv and actual trace rows matching the documented schema.",
+    "proof_url": "http://aliopentrace.oss-cn-beijing.aliyuncs.com/v2021MicroservicesTraces/MSCallGraph/MSCallGraph_0.tar.gz",
+    "content_kind": "Alibaba 2021 microservice-call CSV sample",
+    "limitations": "Only a bounded archive prefix was read in memory; no full archive was downloaded or unpacked. TraceWeaver's exact filtering, selected call graphs and evaluation were not reproduced.",
+    "proof_observation": {
+      "requested_url": "http://aliopentrace.oss-cn-beijing.aliyuncs.com/v2021MicroservicesTraces/MSCallGraph/MSCallGraph_0.tar.gz",
+      "utc": "2026-09-23T19:30:27.148729+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "http://aliopentrace.oss-cn-beijing.aliyuncs.com/v2021MicroservicesTraces/MSCallGraph/MSCallGraph_0.tar.gz",
+      "content_type": "application/gzip",
+      "sample_bytes": 65536,
+      "sample_sha256": "c188ae70c79931259cded02db0e5d02ef231287be67c5e4be5b6185f3748ef97"
+    },
+    "original_target_observation": {
+      "requested_url": "https://github.com/alibaba/clusterdata",
+      "utc": "2026-09-23T19:18:17.511834+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/alibaba/clusterdata",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 308706,
+      "sample_sha256": "78708369f45e0b104d2d3aaae132a667d16c6e680999edde016ea7964eecf7cc"
+    }
+  },
+  {
+    "paper_id": "P14",
+    "url": "https://github.com/zakird/crux-top-lists",
+    "access_label": "content_confirmed",
+    "identity_reason": "The repository's published direct-download link yielded gzip-compressed CSV content with origin/rank records.",
+    "proof_url": "https://raw.githubusercontent.com/zakird/crux-top-lists/main/data/global/current.csv.gz",
+    "content_kind": "CrUX top-site CSV sample",
+    "limitations": "Current snapshot content was inspected in a bounded prefix; the exact website list and date used by CCAnalyzer were not established.",
+    "proof_observation": {
+      "requested_url": "https://raw.githubusercontent.com/zakird/crux-top-lists/main/data/global/current.csv.gz",
+      "utc": "2026-09-23T19:25:17.169388+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/zakird/crux-top-lists/main/data/global/current.csv.gz",
+      "content_type": "application/octet-stream",
+      "sample_bytes": 1048576,
+      "sample_sha256": "cd756ea651d362a2c7282b2e7aff51be30f6465990538ffbab3f427f29ad6857"
+    },
+    "original_target_observation": {
+      "requested_url": "https://github.com/zakird/crux-top-lists",
+      "utc": "2026-09-23T19:18:57.982249+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://github.com/zakird/crux-top-lists",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 274871,
+      "sample_sha256": "fdfcf70a2c184b4c82b18c37774289c9ba3457a21b7017c666ec4fed9ec50a48"
+    }
+  },
+  {
+    "paper_id": "P15",
+    "url": "https://eda.ncsu.edu/freepdk/freepdk45/",
+    "access_label": "restricted",
+    "identity_reason": "The intended FreePDK45 kit page links Downloads, whose Download Now action leads to a registration endpoint containing a registration-form component. No design-library package was retrieved.",
+    "proof_url": "https://labs.ece.ncsu.edu/eda/downloads/register",
+    "content_kind": "Design-library entry with registration step",
+    "limitations": "Included as a used design-input library following root reconciliation. No registration, license acceptance or form submission was performed; public technical documentation alone is not the downloadable kit.",
+    "proof_observation": {
+      "requested_url": "https://labs.ece.ncsu.edu/eda/downloads/register",
+      "utc": "2026-09-23T19:30:07.900110+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://labs.ece.ncsu.edu/eda/downloads/register",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2317,
+      "sample_sha256": "b4446084a606570cdd1037dc167e4c6566728c9c337b937439b047248a18733b"
+    },
+    "original_target_observation": {
+      "requested_url": "https://eda.ncsu.edu/freepdk/freepdk45/",
+      "utc": "2026-09-23T19:28:18.518838+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://eda.ncsu.edu/freepdk/freepdk45/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 173203,
+      "sample_sha256": "ede8175cfee6c3df3c54be797cb9fb1fb0ddef1587023879a9daa1f9dd3adbc8"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "http://www.caida.org/catalog/datasets/as-relationships/",
+    "access_label": "entry_only",
+    "identity_reason": "The expected CAIDA AS-relationships catalog links a user-information form; the inspected follow-up contains the optional form rather than dataset records.",
+    "proof_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+    "content_kind": "Dataset catalog and optional information form",
+    "limitations": "All form fields are stated to be optional. This is not evidence of private data or mandatory registration. No form was submitted and no AS-relationship payload was acquired.",
+    "proof_observation": {
+      "requested_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+      "utc": "2026-09-23T19:25:19.072776+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships/",
+      "content_type": "text/html",
+      "sample_bytes": 31411,
+      "sample_sha256": "ddb00c7176164e1f32cbfc01764620b9559bebad0167108a568b05564d266364"
+    },
+    "original_target_observation": {
+      "requested_url": "http://www.caida.org/catalog/datasets/as-relationships/",
+      "utc": "2026-09-23T19:22:56.449603+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.caida.org/catalog/datasets/as-relationships/",
+      "content_type": "text/html",
+      "sample_bytes": 55425,
+      "sample_sha256": "c52a87d0d9e2373504e171d13d2dd42a400e7660b52902f82e1925e98199f32c"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "http://www.routeviews.org/peers/peering-status.html",
+    "access_label": "content_confirmed",
+    "identity_reason": "The exact source peer-list URL redirects to a RouteViews status report containing dated collector, ASN, peering-address and prefix-count rows.",
+    "proof_url": "http://www.routeviews.org/peers/peering-status.html",
+    "content_kind": "RouteViews peer-list data table",
+    "limitations": "Current peer records were read. The May 2023 peer-list snapshot used by the paper was not recovered.",
+    "proof_observation": {
+      "requested_url": "http://www.routeviews.org/peers/peering-status.html",
+      "utc": "2026-09-23T19:17:20.813365+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://archive.routeviews.org/peers//peering-status.html",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 315852,
+      "sample_sha256": "18153a6adfc4832183ebdc8bede77d00ac11753488d4d1a2e6a2d4c3bd92d3f6"
+    },
+    "original_target_observation": {
+      "requested_url": "http://www.routeviews.org/peers/peering-status.html",
+      "utc": "2026-09-23T19:17:20.813365+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://archive.routeviews.org/peers//peering-status.html",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 315852,
+      "sample_sha256": "18153a6adfc4832183ebdc8bede77d00ac11753488d4d1a2e6a2d4c3bd92d3f6"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://asrank.caida.org",
+    "access_label": "content_confirmed",
+    "identity_reason": "The cited ASRank page links official API documentation; a documented ASN request returned rank, AS identity, cone and degree data.",
+    "proof_url": "https://api.asrank.caida.org/v2/restful/asns/3356",
+    "content_kind": "ASRank structured ASN/cone record",
+    "limitations": "A current ASRank record proves data access, not preservation of the historical ASRank snapshot or the paper's corrected inferences.",
+    "proof_observation": {
+      "requested_url": "https://api.asrank.caida.org/v2/restful/asns/3356",
+      "utc": "2026-09-23T19:26:30.719330+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://api.asrank.caida.org/v2/restful/asns/3356",
+      "content_type": "application/json",
+      "sample_bytes": 383,
+      "sample_sha256": "285bb13ad6ad598f6c089707199950ab2ed579e2ce1de43f701146e25ba1e7e5"
+    },
+    "original_target_observation": {
+      "requested_url": "https://asrank.caida.org",
+      "utc": "2026-09-23T19:22:56.450602+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://asrank.caida.org",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 11740,
+      "sample_sha256": "f3e7b74339fb596741e11ed0ce4c5416d2e6aa88709fb4eab460df9b737abe60"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://bgp.tools",
+    "access_label": "restricted",
+    "identity_reason": "The source explicitly describes comparison against private bgp.tools feeds. A public homepage with example BGP pages does not make those supplied private feeds available.",
+    "proof_url": "https://bgp.tools",
+    "content_kind": "Public portal; source-private comparison feeds",
+    "limitations": "This decision is specific to the private feeds used by the paper. Public BGP information and public examples offered by the same provider may remain accessible.",
+    "proof_observation": {
+      "requested_url": "https://bgp.tools",
+      "utc": "2026-09-23T19:25:17.164884+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://bgp.tools",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 13829,
+      "sample_sha256": "e3ee0d5b5b33e1eb71e353e1d9365c81080a6a6329121cda89512063f8f1ac2f"
+    },
+    "original_target_observation": {
+      "requested_url": "https://bgp.tools",
+      "utc": "2026-09-23T19:25:17.164884+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://bgp.tools",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 13829,
+      "sample_sha256": "e3ee0d5b5b33e1eb71e353e1d9365c81080a6a6329121cda89512063f8f1ac2f"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://ris-live.ripe.net",
+    "access_label": "content_confirmed",
+    "identity_reason": "The cited RIS Live page links the unauthenticated documented streaming endpoint. A bounded GET returned actual JSON BGP UPDATE messages.",
+    "proof_url": "https://ris-live.ripe.net/v1/stream/?format=json&client=artifact-link-benchmark-20260924",
+    "content_kind": "Live structured BGP-message stream",
+    "limitations": "Only a bounded live sample was read; the paper's historical feed, all VPs and query filters were not reconstructed.",
+    "proof_observation": {
+      "requested_url": "https://ris-live.ripe.net/v1/stream/?format=json&client=artifact-link-benchmark-20260924",
+      "utc": "2026-09-23T19:28:18.515830+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://ris-live.ripe.net/v1/stream/?format=json&client=artifact-link-benchmark-20260924",
+      "content_type": "application/x-ndjson",
+      "sample_bytes": 1048576,
+      "sample_sha256": "8cca81fbdbe2b5ba4c8b757c2fec4d2a58e6f8a6b7e3c8e5d22d093f6ad358c4"
+    },
+    "original_target_observation": {
+      "requested_url": "https://ris-live.ripe.net",
+      "utc": "2026-09-23T19:19:01.172992+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://ris-live.ripe.net",
+      "content_type": "text/html",
+      "sample_bytes": 37426,
+      "sample_sha256": "819eac1cb01771d92112f93d63401f0ad8f8aa75d23bb404530f3ee46bd42dba"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://www.caida.org/catalog/datasets/as-relationships/",
+    "access_label": "entry_only",
+    "identity_reason": "The expected CAIDA AS-relationships catalog links a user-information form; the inspected follow-up contains the optional form rather than dataset records.",
+    "proof_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+    "content_kind": "Dataset catalog and optional information form",
+    "limitations": "All form fields are stated to be optional. This is not evidence of private data or mandatory registration. No form was submitted and no AS-relationship payload was acquired.",
+    "proof_observation": {
+      "requested_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships",
+      "utc": "2026-09-23T19:25:19.072776+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.caida.org/catalog/datasets/request_user_info_forms/as_relationships/",
+      "content_type": "text/html",
+      "sample_bytes": 31411,
+      "sample_sha256": "ddb00c7176164e1f32cbfc01764620b9559bebad0167108a568b05564d266364"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.caida.org/catalog/datasets/as-relationships/",
+      "utc": "2026-09-23T19:19:01.660021+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.caida.org/catalog/datasets/as-relationships/",
+      "content_type": "text/html",
+      "sample_bytes": 55425,
+      "sample_sha256": "c52a87d0d9e2373504e171d13d2dd42a400e7660b52902f82e1925e98199f32c"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://www.cidr-report.org/as2.0/",
+    "access_label": "content_confirmed",
+    "identity_reason": "The requested CIDR Report page contains a dated table-history series and explicit current AS and prefix totals, which are data rather than a promotional landing page.",
+    "proof_url": "https://www.cidr-report.org/as2.0/",
+    "content_kind": "CIDR route/AS statistics table",
+    "limitations": "The report is current; the historical AS counts cited in the paper were not reconstructed.",
+    "proof_observation": {
+      "requested_url": "https://www.cidr-report.org/as2.0/",
+      "utc": "2026-09-23T19:25:17.165534+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.cidr-report.org/as2.0/",
+      "content_type": "text/html",
+      "sample_bytes": 432263,
+      "sample_sha256": "5cb681c856a93b5d0848dfca0cad44538ad692474e4180dd9e711d6d55f07392"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.cidr-report.org/as2.0/",
+      "utc": "2026-09-23T19:25:17.165534+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.cidr-report.org/as2.0/",
+      "content_type": "text/html",
+      "sample_bytes": 432263,
+      "sample_sha256": "5cb681c856a93b5d0848dfca0cad44538ad692474e4180dd9e711d6d55f07392"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://www.peeringdb.com",
+    "access_label": "content_confirmed",
+    "identity_reason": "The PeeringDB homepage exposes specific network-record links; an actual network record provides ASN, organization, IRR as-set and peering policy fields.",
+    "proof_url": "https://www.peeringdb.com/net/43598",
+    "content_kind": "Public PeeringDB network metadata record",
+    "limitations": "Some contact fields explicitly require authentication. Public network metadata is confirmed, but restricted contact/ownership fields and historical records were not acquired.",
+    "proof_observation": {
+      "requested_url": "https://www.peeringdb.com/net/43598",
+      "utc": "2026-09-23T19:25:19.939295+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.peeringdb.com/net/43598",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 59632,
+      "sample_sha256": "2347e8dd07d3afb069ca9ea61ca4254011cfa8dd0b01f7da90d16f67c90f4ad7"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.peeringdb.com",
+      "utc": "2026-09-23T19:23:12.439445+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.peeringdb.com",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 19221,
+      "sample_sha256": "e3b90cf2d8a6969b297da87e665fc83331a14d191934c322c1d0933771b16995"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://www.ripe.net/data-tools/stats/ris/",
+    "access_label": "content_confirmed",
+    "identity_reason": "The RIS service documentation identifies the public MRT archive layout. The September 2023 collector directory exists, and a 64-KiB gzip prefix contains a complete BGP4MP MRT record dated 2023-09-01.",
+    "proof_url": "https://data.ris.ripe.net/rrc00/2023.09/updates.20230901.0000.gz",
+    "content_kind": "Historical RIS BGP MRT update sample",
+    "limitations": "One bounded update-file prefix was validated, not a full dump, month, collector population or exact paper analysis. Full archive integrity was not checked.",
+    "proof_observation": {
+      "requested_url": "https://data.ris.ripe.net/rrc00/2023.09/updates.20230901.0000.gz",
+      "utc": "2026-09-23T19:30:28.697140+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://data.ris.ripe.net/rrc00/2023.09/updates.20230901.0000.gz",
+      "content_type": "application/octet-stream",
+      "sample_bytes": 65536,
+      "sample_sha256": "5b702f3850dfa9c98f36535cf0da7ae4cd8bd0485187f2b477912a630e6d180c"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.ripe.net/data-tools/stats/ris/",
+      "utc": "2026-09-23T19:19:02.889870+00:00",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 126216,
+      "sample_sha256": "2730ac321c97955df4cb776bed9923df56cb34ee61e87f337913a32af67fd3d8"
+    }
+  },
+  {
+    "paper_id": "P23",
+    "url": "https://www.ris.ripe.net/peerlist/",
+    "access_label": "probe_unknown",
+    "identity_reason": "The exact RIS peer-list URL returned HTTP 403. The response does not establish a real-world access restriction or permanent unavailability.",
+    "proof_url": "https://www.ris.ripe.net/peerlist/",
+    "content_kind": "No peer-list data observed",
+    "limitations": "The differently scoped RIS Live and MRT services work, but they do not substitute for this specific peer-list resource.",
+    "proof_observation": {
+      "requested_url": "https://www.ris.ripe.net/peerlist/",
+      "utc": "2026-09-23T19:23:12.667355+00:00",
+      "method": "GET",
+      "status": 403,
+      "final_url": "https://www.ris.ripe.net/peerlist/",
+      "content_type": "text/html",
+      "sample_bytes": 146,
+      "sample_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864"
+    },
+    "original_target_observation": {
+      "requested_url": "https://www.ris.ripe.net/peerlist/",
+      "utc": "2026-09-23T19:23:12.667355+00:00",
+      "method": "GET",
+      "status": 403,
+      "final_url": "https://www.ris.ripe.net/peerlist/",
+      "content_type": "text/html",
+      "sample_bytes": 146,
+      "sample_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864"
+    }
+  }
+]

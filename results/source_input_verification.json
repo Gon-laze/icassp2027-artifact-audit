@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "pdf_count": 24,
+  "checks": [
+    {
+      "paper_id": "P01",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P02",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P03",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P04",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P05",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P06",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P07",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P08",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P09",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P10",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P11",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P12",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P13",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P14",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P15",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P16",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P17",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P18",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P19",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P20",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P21",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P22",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P23",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    },
+    {
+      "paper_id": "P24",
+      "pdf_hash": true,
+      "pdf_annotations": true,
+      "text_tokenization": true,
+      "federer_text_predictions": true,
+      "frozen_layout_bytes_equal": true
+    }
+  ]
+}

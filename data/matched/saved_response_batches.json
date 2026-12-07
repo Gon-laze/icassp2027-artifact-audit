@@ -1,0 +1,837 @@
+{
+  "scope": "SIGCOMM 2024 retained response archives on the same fixed 24-paper benchmark. Group files only by SHA-256 equality. Partial archive contains three sample papers and zero confirmed targets, so it has no comparable recall denominator.",
+  "selection": "Exact raw input basename join to hash-ranked benchmark identities. URL field lists recursively extracted from each archived dataset list, including free text. Canonical record SHA-256 uses UTF-8 sorted JSON keys, no ASCII escaping and compact separators. The scientific payload digest excludes source_file and source_path.",
+  "run_provenance": "No run-bound model ID, model version, prompt, input byte sequence, decoding settings or order of generation is inferred from filenames or record differences. Raw input and output documents are not distributed in this table.",
+  "merged_archive_sha256": "022ea66dabfb76322c9ff5e68e0cfd312c5cfd3deb3e2d9fbd097385af5ea889",
+  "batches": [
+    {
+      "batch_id": "ccd648dbbb92",
+      "batch_sha256": "ccd648dbbb92d325cd434c9cc6acf7768006288dd768a01ae18067d5c000017e",
+      "is_table_batch": true,
+      "batch_records": 62,
+      "matching_primary_payloads": 62,
+      "selected_overlap": 24,
+      "identical_file_copies": 2,
+      "papers": [
+        {
+          "paper_id": "P01",
+          "source_pdf_sha256": "56fb31f1acf6eb59fd46042efcabc8a0d0d9ef8d42966a0218ee51f56b814ff2",
+          "rank_sha256": "03adf3fba99bf4b2d85e125618f2331d9f1b92e8c1bd8e684d7b68ba63268325",
+          "batch_record_index_zero_based": 48,
+          "batch_record_sha256_canonical_json": "7fe47e91c9c3233cb07c0de4eb801fae272519393edb456d53d1eb54dde371e7",
+          "scientific_payload_sha256_canonical_json": "87e618c822ca127f18eac56b02fe31b9f5cea5196058386ffaa62256c0ce5343",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5G-CA/artifact"
+          ],
+          "merged_record_index_zero_based": 1167
+        },
+        {
+          "paper_id": "P02",
+          "source_pdf_sha256": "241fb1d9291823714b2d1963e13e707fd3e960ede3a45fceab0134ac57fc4542",
+          "rank_sha256": "0417923412b281aa80e7c993d0678e6c4127e62d9d2f5875d59276cf260ebf16",
+          "batch_record_index_zero_based": 4,
+          "batch_record_sha256_canonical_json": "0eb30f76039d060dbd996790c6e13859dfd844d0a6bfc6cc2f18bd3e8da3bc1b",
+          "scientific_payload_sha256_canonical_json": "10f47df207d51e4d7f9217cc9cbf37ea50e59f17e0de0e3bc8d83b44ef506ad6",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1123
+        },
+        {
+          "paper_id": "P03",
+          "source_pdf_sha256": "6faa45d81222cb032a1dc64025be12179a8f9585fb704d5c58993d1c33adeb4c",
+          "rank_sha256": "089fc3c7a289cf8ea1cc840b4241dfe000b21da6f60c9b6ad1f13af0307d3f22",
+          "batch_record_index_zero_based": 59,
+          "batch_record_sha256_canonical_json": "786021fa82cdefc1ce96eefc215a8964713c4d532aa92ae654f6a0f4a066a560",
+          "scientific_payload_sha256_canonical_json": "8cf2f93ba1ddc4d6956a6536b219ba46ccb473ac34e3d4b62ee2f12d8a73e9b6",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1178
+        },
+        {
+          "paper_id": "P04",
+          "source_pdf_sha256": "5781280cb07b8e016f32077341765926dc54e0c585ce70a053d4c0cf912f57dd",
+          "rank_sha256": "0c9aaa2d390b9f92d7f21db054445d93a12f84e23ce6f560a293f04f85465ab7",
+          "batch_record_index_zero_based": 12,
+          "batch_record_sha256_canonical_json": "e8bc6631416d816b322ec0065179c2755490e09cbb5df93fc745782c8771d4c0",
+          "scientific_payload_sha256_canonical_json": "d1b0fd154b17a6c08a02eebc66280f5ecf01b26307c71a3c143a88e4b4277620",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1131
+        },
+        {
+          "paper_id": "P05",
+          "source_pdf_sha256": "01952b44450351950e828808faae7a84b09b79a5a3f4d907f20b04962545fb57",
+          "rank_sha256": "0d9f8182ca0d119382be8c0e436f4a4b0c5a5bb5f2e366cf333b8161ec886303",
+          "batch_record_index_zero_based": 50,
+          "batch_record_sha256_canonical_json": "818da825e76a3c60b826c7cfb3f076bd985eda58961827ddabfc799319e12f45",
+          "scientific_payload_sha256_canonical_json": "8e2e8a2ce189321d4de627ab63a443a1aee452c08ba27dc6d8d5c58e9ff94412",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5GinMidBands/artifacts."
+          ],
+          "merged_record_index_zero_based": 1169
+        },
+        {
+          "paper_id": "P06",
+          "source_pdf_sha256": "399b205d12982df07c3b0a2b87f17dc33be73b49f6dddc68bd259910fe2c645d",
+          "rank_sha256": "117bd8739bab629a946200850537adf5b2cd4686118570cc3c5036eb4626ecde",
+          "batch_record_index_zero_based": 61,
+          "batch_record_sha256_canonical_json": "244184909c225e050416fb33d9930aa23bcb04f8495b7e3d4d4ea9a4ac9e8982",
+          "scientific_payload_sha256_canonical_json": "4b6dabcfd17d93278b25f45a0fba359a7de69658fcc64d8379c2a85af2afa82a",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1180
+        },
+        {
+          "paper_id": "P07",
+          "source_pdf_sha256": "1c34228fc32e0177e8bc5646cdd01fab234edb26b189af5a23a39ae67ee1fa00",
+          "rank_sha256": "14233fcd12011c926618857103203d5a574532f4569582e4792199591b1f361b",
+          "batch_record_index_zero_based": 13,
+          "batch_record_sha256_canonical_json": "c392f8ef0e0c808f794429645feacbdd34ed7e4a9493099f92469277b22b1f63",
+          "scientific_payload_sha256_canonical_json": "10e0f00e5ac502811ec7de4e4989e5a7caa09f6c2bbb237b954f7fd320d5311f",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1132
+        },
+        {
+          "paper_id": "P08",
+          "source_pdf_sha256": "583573f4a029c8d4edd37bbd72904264bb4ff4f51be76b333fc008a15b3ec6f5",
+          "rank_sha256": "14604fb658238de4ca1b63582018ef0324f5874adf9089771361f8712d1010d2",
+          "batch_record_index_zero_based": 23,
+          "batch_record_sha256_canonical_json": "f8502619a2d72571fe6a8d23ac06f140c6194e096ab20fe96a6e460c005a83eb",
+          "scientific_payload_sha256_canonical_json": "f36cd5533e2e57932b840ca17747c5a400dbcfaf1595857429858eb957cdc272",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1142
+        },
+        {
+          "paper_id": "P09",
+          "source_pdf_sha256": "685f08c94b725f59a26cb72f8d4a264c8cf8b09123bd9f8d70677483286dfb62",
+          "rank_sha256": "1851a218acf5b4a2adc630f9a0cd6646fefe4e09a7e81123d5d7fae33a622a4f",
+          "batch_record_index_zero_based": 1,
+          "batch_record_sha256_canonical_json": "42c9ab71d294bc322e5fefb1ec86d39465f2bebffb063b38119ce204c14f28f5",
+          "scientific_payload_sha256_canonical_json": "90ba9db48d7edd03dc2a03b66976e618cbdd61cd2966b6992c9cd76e35c5457a",
+          "llm_literal_urls": [
+            "https://github.com/gengyl08/SENIC.",
+            "https://github.com/linux-rdma/perftest/",
+            "https://github.com/vishal1303/PIEO-Scheduler.",
+            "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-center/documents/datasheet-nvidia-bluefield-3-dpu.pdf"
+          ],
+          "merged_record_index_zero_based": 1120
+        },
+        {
+          "paper_id": "P10",
+          "source_pdf_sha256": "49fb9e08d6976ae3f7c027fa36048a0ecf79b347e2455508bd3a2c0f4cbd7407",
+          "rank_sha256": "1a6268c6ac28079a681e966b111f931f6920a9981648a7af13892b7b00d23989",
+          "batch_record_index_zero_based": 36,
+          "batch_record_sha256_canonical_json": "af3a47746221d6f20dbd0651fec7c4c429bdefdfed7bfa04de574a2aef723519",
+          "scientific_payload_sha256_canonical_json": "19e442354f236401f50ae871428720c853e90cdb84e83ce77be2ef44f7146d7c",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1155
+        },
+        {
+          "paper_id": "P11",
+          "source_pdf_sha256": "3c9a79597eba98cad786482202112de1ac6bf4d6196e29e33f6b08c73bfd79c1",
+          "rank_sha256": "1cba8181a518ba8a5cc3ca73298714d3cbec10eae7ba60f1614a640a8320137d",
+          "batch_record_index_zero_based": 21,
+          "batch_record_sha256_canonical_json": "7ac815f10e8eb6f913d80c7a7c64e3df2e8d08cd0bca5145c7dfa188d1255f6e",
+          "scientific_payload_sha256_canonical_json": "0270030a1624152876cc60657da49ed132f93187f459429348eaf05fbd954cbc",
+          "llm_literal_urls": [
+            "https://github.com/netiken/m3",
+            "https://github.com/netiken/m3."
+          ],
+          "merged_record_index_zero_based": 1140
+        },
+        {
+          "paper_id": "P12",
+          "source_pdf_sha256": "6ac99742d86a5f6f3ff11b41f806d182dfa346e6d59437bda8b8c6eae411f46a",
+          "rank_sha256": "1fedd39b27c249d0147f2144e66442e28b4251573023d69335aa901cbe3d5acf",
+          "batch_record_index_zero_based": 30,
+          "batch_record_sha256_canonical_json": "cc1f4ed1fc06a89f5b6c7fda7ffa7daa6c73e36765c840a3ba10d4af05b9cdbd",
+          "scientific_payload_sha256_canonical_json": "8b096a148786cb634e32ee04e8562b16ce95f81b3f2f659f35656bb991242b24",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1149
+        },
+        {
+          "paper_id": "P13",
+          "source_pdf_sha256": "8bb9a1cd1472a8f7acbcdb0904c565aa2db12a9f58bee83e0b6e69ff3481aba7",
+          "rank_sha256": "292d53169391cd9f5a3b158af8b2b2a6974ac88473a8368b43bdd5259cddeca3",
+          "batch_record_index_zero_based": 18,
+          "batch_record_sha256_canonical_json": "a737fbb279bf89314eefc89579dc411bd31c451d8475c0004c4d46e1719126cb",
+          "scientific_payload_sha256_canonical_json": "110fe312071a4f50e63df4661e75059a10fa2bfe0201fa01429a76dfd3adecd8",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1137
+        },
+        {
+          "paper_id": "P14",
+          "source_pdf_sha256": "775c66bb144cd2622df48886a4cd9ad1c7397089a84da8fb17303b48a64207c0",
+          "rank_sha256": "29f1515e5d251cca56e4f6a6ca62e160730c72f19feac0559f250046d3c5d7e8",
+          "batch_record_index_zero_based": 54,
+          "batch_record_sha256_canonical_json": "3e3efd697c58c1c9cc4c2f4adb39d0af3948cec6ce6712e033e03c0bc2fbeece",
+          "scientific_payload_sha256_canonical_json": "22950a4d5784680af3f060622188e06f616d77cc2d6bbc7ef2355b3243826c76",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1173
+        },
+        {
+          "paper_id": "P15",
+          "source_pdf_sha256": "3cfe8e97b45a6235923b7924d310fb3481a7443a9b4b31af624de76f38374909",
+          "rank_sha256": "3891a5f81d55fb4c67aad11463536854e5f402adab8df67ebd5d8abf3be39e6e",
+          "batch_record_index_zero_based": 35,
+          "batch_record_sha256_canonical_json": "1d11805e0b6a6097ace4d9b576094dd8d70d6f797ec4da106ad268bc4ad50f2d",
+          "scientific_payload_sha256_canonical_json": "ab5761cf7486cec6d6428f16d1d571861c2268bf23f1e2d085f8a11ac153ef67",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1154
+        },
+        {
+          "paper_id": "P16",
+          "source_pdf_sha256": "8764d4d5ee33ade8d767fd47cf54e715a9ba3846723e1d1075bcacf00c621263",
+          "rank_sha256": "3b807e928b04ea8ad5bd261d7d9e1de9778dcbefe95002680f1925ce30f32aaf",
+          "batch_record_index_zero_based": 5,
+          "batch_record_sha256_canonical_json": "67b9713fb7d6c3199037379e34a3e682a95ccfc1799cf0e3083b3b3301621ecf",
+          "scientific_payload_sha256_canonical_json": "b93dc17c2f27a40559214ef1b1e37a66849d9c9623a1f690b5b7287d9e919778",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1124
+        },
+        {
+          "paper_id": "P17",
+          "source_pdf_sha256": "d69c2c5aa41e93c05cd182002f5a17d55acecb4713b4bd221a85e25b42b0466f",
+          "rank_sha256": "41c4f90be85dc5e6335f1684a1182896a11b25cb48e42cafd497c7ad17995654",
+          "batch_record_index_zero_based": 25,
+          "batch_record_sha256_canonical_json": "7b18973ffec7714ed72a7577f7907f3aa704ba9c032b498216a7130fb7f8f8a2",
+          "scientific_payload_sha256_canonical_json": "6a20e662e5bc5ad20a0fa35de40248cefacc41d9de6a9efe5c15e2e1200213db",
+          "llm_literal_urls": [
+            "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+          ],
+          "merged_record_index_zero_based": 1144
+        },
+        {
+          "paper_id": "P18",
+          "source_pdf_sha256": "5c0878232520bb4896517563545ccadf02f0670b8376cc2a823210c48cc63938",
+          "rank_sha256": "425a149e7ff094ff22158ffc6bb2b3e7c74935077169158efefe08677083e7e3",
+          "batch_record_index_zero_based": 58,
+          "batch_record_sha256_canonical_json": "4261c5d0bcc8a675571d665523f6fb5265aa5d5bde3206dfcd44bbad3a23a3fb",
+          "scientific_payload_sha256_canonical_json": "b88030ede741b88427d53874c8ea08237042f19d6b8ed67134193e616e9f1367",
+          "llm_literal_urls": [
+            "https://github.com/SUSSdeveloper/SUSS."
+          ],
+          "merged_record_index_zero_based": 1177
+        },
+        {
+          "paper_id": "P19",
+          "source_pdf_sha256": "9ce900cabe1b3d116ee883d9ad08ff04320a8a62d051ed3acb53e5f463e4e748",
+          "rank_sha256": "426aa87a59ac88df630c8bbbd44befe7da595e2305c8c533a8598399265a04b5",
+          "batch_record_index_zero_based": 51,
+          "batch_record_sha256_canonical_json": "d0bdaae119e53a620bb5074a7c40da5e1728dc6e388e0e5bf611494f58a1e9aa",
+          "scientific_payload_sha256_canonical_json": "c1710e458e6616e1c63fc1ac4012c1426c8ecce0b6fd2f108899503f18ce70df",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1170
+        },
+        {
+          "paper_id": "P20",
+          "source_pdf_sha256": "c251a75df52b7b1ebd8480ee696862695ac3e91f629b989eb622c753d7e6ffcf",
+          "rank_sha256": "4516de3b7092e9fb9193aaed3222897c88d333cef0c8df8fffc3dab3f4e20ee5",
+          "batch_record_index_zero_based": 49,
+          "batch_record_sha256_canonical_json": "1cd0273f7ba197b36a3cb3f735201003e24c900bb7ececb341fb5f996a1a3e65",
+          "scientific_payload_sha256_canonical_json": "3e01924a80ec5f80045c23a602a2bb505ab267bd9357c232b3977dc141fde9ed",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1168
+        },
+        {
+          "paper_id": "P21",
+          "source_pdf_sha256": "e3685e97a4e8382c9803ecac9b2d008b767286b2718b8850d5c7ad165a921b39",
+          "rank_sha256": "4927c6c842a9b7bd0f405664584e3ca70114376b801cc12fe9c5ad025976c27f",
+          "batch_record_index_zero_based": 52,
+          "batch_record_sha256_canonical_json": "b5aca3583a2d817ecce44738a05754c579fd248d9f2004b883c631012e3714b1",
+          "scientific_payload_sha256_canonical_json": "317570dff582f0d7f7e4fbbe328f179d20a4d312187ee00cdc5347ede189eaae",
+          "llm_literal_urls": [
+            "https://github.com/PhantomQueuePolicer."
+          ],
+          "merged_record_index_zero_based": 1171
+        },
+        {
+          "paper_id": "P22",
+          "source_pdf_sha256": "c09a47d57ef641a7c8603daaf30dfac75cfcb288074b468e7104ec6958ac37ef",
+          "rank_sha256": "4a66d46b710b6d9171ac29c63ceb89e855a1a2f3b55cbc576e05ff8e6f841331",
+          "batch_record_index_zero_based": 45,
+          "batch_record_sha256_canonical_json": "530a50dcfd187bdf4eee61eaa450942ed40da321ca2272e73c3e3bf338c9a904",
+          "scientific_payload_sha256_canonical_json": "e6a3da806604734290e96ec040782d0b62e5ccab7b0de0e80010c12b44b5bf6b",
+          "llm_literal_urls": [
+            "https://reconfigurable-networks.github.io/."
+          ],
+          "merged_record_index_zero_based": 1164
+        },
+        {
+          "paper_id": "P23",
+          "source_pdf_sha256": "ad5f006eba4a184f3cc4b00524e2bf9ff12c47c66b50e92630b4e7b15df3ebf5",
+          "rank_sha256": "4daaa21f28ff82746d5c62abfbd1ef24f2f42ff4daceb30dd8da6ddfaa882c03",
+          "batch_record_index_zero_based": 22,
+          "batch_record_sha256_canonical_json": "7a538cdf69defe1fe0ff3b4ca3aa42c7dd8c2cd4d196b1835597ba85dd4fa74e",
+          "scientific_payload_sha256_canonical_json": "75d6636700d97c203421999a31a396d5bec0b6733059ad2725a91d931802703c",
+          "llm_literal_urls": [
+            "http://www.routeviews.org/peers/peering-status.html",
+            "https://ris-live.ripe.net/",
+            "https://www.caida.org/catalog/datasets/as-relationships/",
+            "https://www.ripe.net/data-tools/stats/ris/"
+          ],
+          "merged_record_index_zero_based": 1141
+        },
+        {
+          "paper_id": "P24",
+          "source_pdf_sha256": "9f6cf96b7c70a7049f7e48e5195e1363b3c74207cd7a3de8b342fdef442c314a",
+          "rank_sha256": "4f5b98080093ba7b0994e6ef54dd2a2693321ff15abfcde08b3ee39b44d0ec98",
+          "batch_record_index_zero_based": 9,
+          "batch_record_sha256_canonical_json": "136c8fa9305eed18aae60dc4271e1a72b940bfb7d85e340e31da6842b79bfb4e",
+          "scientific_payload_sha256_canonical_json": "f542da25f18e3d9417049318e1684c3636574eda3224ce05177ce955ad6383f0",
+          "llm_literal_urls": [],
+          "merged_record_index_zero_based": 1128
+        }
+      ]
+    },
+    {
+      "batch_id": "73eebd896cea",
+      "batch_sha256": "73eebd896cea34e4f102e37f10122db30a59abbb8c2a552595a8a5f75e73e456",
+      "is_table_batch": false,
+      "batch_records": 62,
+      "matching_primary_payloads": 0,
+      "selected_overlap": 24,
+      "identical_file_copies": 1,
+      "papers": [
+        {
+          "paper_id": "P01",
+          "source_pdf_sha256": "56fb31f1acf6eb59fd46042efcabc8a0d0d9ef8d42966a0218ee51f56b814ff2",
+          "rank_sha256": "03adf3fba99bf4b2d85e125618f2331d9f1b92e8c1bd8e684d7b68ba63268325",
+          "batch_record_index_zero_based": 48,
+          "batch_record_sha256_canonical_json": "d0465a4a65a841506666c126d4fb3b20e8907dc3cdd737867dda297da775c9e6",
+          "scientific_payload_sha256_canonical_json": "258f05d1c0345ee06b098e5159330e60296cbf5f40ac4d8db3426428323511be",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5G-CA/artifact"
+          ]
+        },
+        {
+          "paper_id": "P02",
+          "source_pdf_sha256": "241fb1d9291823714b2d1963e13e707fd3e960ede3a45fceab0134ac57fc4542",
+          "rank_sha256": "0417923412b281aa80e7c993d0678e6c4127e62d9d2f5875d59276cf260ebf16",
+          "batch_record_index_zero_based": 5,
+          "batch_record_sha256_canonical_json": "aa2da7655fa305be568e892100e33a2a762b3d86da9cd865310f0ab7b8ccae91",
+          "scientific_payload_sha256_canonical_json": "8eb2cdd1db58afdfcca150b40dc2895fc4948333bafa685bcf84c33b07f5b829",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P03",
+          "source_pdf_sha256": "6faa45d81222cb032a1dc64025be12179a8f9585fb704d5c58993d1c33adeb4c",
+          "rank_sha256": "089fc3c7a289cf8ea1cc840b4241dfe000b21da6f60c9b6ad1f13af0307d3f22",
+          "batch_record_index_zero_based": 59,
+          "batch_record_sha256_canonical_json": "ca5a376d3cd2c80bec6aff8e09ee4cf727e4a78319cdef6e8cc7494346103c7c",
+          "scientific_payload_sha256_canonical_json": "100536926bd071a441c6eff268747e0a50298959e7182b6913728d34ac27230e",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P04",
+          "source_pdf_sha256": "5781280cb07b8e016f32077341765926dc54e0c585ce70a053d4c0cf912f57dd",
+          "rank_sha256": "0c9aaa2d390b9f92d7f21db054445d93a12f84e23ce6f560a293f04f85465ab7",
+          "batch_record_index_zero_based": 11,
+          "batch_record_sha256_canonical_json": "8a042349673a0f3932ddf8f4774e68c08caa40bf88f0e93afb2500b76fe93fe3",
+          "scientific_payload_sha256_canonical_json": "3b3cbbb500d1d0c1d3c8666283c223a09962a474943519535856aa59ab69e42e",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P05",
+          "source_pdf_sha256": "01952b44450351950e828808faae7a84b09b79a5a3f4d907f20b04962545fb57",
+          "rank_sha256": "0d9f8182ca0d119382be8c0e436f4a4b0c5a5bb5f2e366cf333b8161ec886303",
+          "batch_record_index_zero_based": 50,
+          "batch_record_sha256_canonical_json": "ac18eaf07b538d34e2129bc376869828063086444a93cb5fb89e96d1bc2adb8f",
+          "scientific_payload_sha256_canonical_json": "807ac1a67dc0b1fdd1344e1faf294fa48a6a796ba2c67b0a9b9c3f56bf69aee0",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+            "https://github.com/SIGCOMM24-5GinMidBands/artifacts."
+          ]
+        },
+        {
+          "paper_id": "P06",
+          "source_pdf_sha256": "399b205d12982df07c3b0a2b87f17dc33be73b49f6dddc68bd259910fe2c645d",
+          "rank_sha256": "117bd8739bab629a946200850537adf5b2cd4686118570cc3c5036eb4626ecde",
+          "batch_record_index_zero_based": 61,
+          "batch_record_sha256_canonical_json": "0dfec70e30d7080141b8942b1dd3ac872569c01ba413098befc9cc08522ff306",
+          "scientific_payload_sha256_canonical_json": "121e4fd4161ee13d84b7e976d422e52ddf8acc5b6df2b4ff69026eddd3ee537b",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P07",
+          "source_pdf_sha256": "1c34228fc32e0177e8bc5646cdd01fab234edb26b189af5a23a39ae67ee1fa00",
+          "rank_sha256": "14233fcd12011c926618857103203d5a574532f4569582e4792199591b1f361b",
+          "batch_record_index_zero_based": 14,
+          "batch_record_sha256_canonical_json": "2bb29a6b8e0eb8348d421ae5821fc9a10c8a3858d71987bedad2359c5e8e1ffa",
+          "scientific_payload_sha256_canonical_json": "c2fd476f07644cb54d4e2eb24285fe075266109b5483b9cc4ae1bd64148026c9",
+          "llm_literal_urls": [
+            "https://github.com/YunGouOS/deathstarbench",
+            "https://github.com/algun/jaeger-nodejs-example",
+            "https://github.com/algun/jaeger-nodejs-example,",
+            "https://github.com/alibaba/clusterdata",
+            "https://github.com/alibaba/clusterdata,"
+          ]
+        },
+        {
+          "paper_id": "P08",
+          "source_pdf_sha256": "583573f4a029c8d4edd37bbd72904264bb4ff4f51be76b333fc008a15b3ec6f5",
+          "rank_sha256": "14604fb658238de4ca1b63582018ef0324f5874adf9089771361f8712d1010d2",
+          "batch_record_index_zero_based": 23,
+          "batch_record_sha256_canonical_json": "6ef0f368d459801e895561c5fe3f6fdf17c72c3e9796370988117e6b00d61f3a",
+          "scientific_payload_sha256_canonical_json": "e6fd1224b8851a6fd24e694ad6a3b9dc5fa70bd7a4fa861f2d2f94bb9ce74a23",
+          "llm_literal_urls": [
+            "https://www.nsnam.org/."
+          ]
+        },
+        {
+          "paper_id": "P09",
+          "source_pdf_sha256": "685f08c94b725f59a26cb72f8d4a264c8cf8b09123bd9f8d70677483286dfb62",
+          "rank_sha256": "1851a218acf5b4a2adc630f9a0cd6646fefe4e09a7e81123d5d7fae33a622a4f",
+          "batch_record_index_zero_based": 0,
+          "batch_record_sha256_canonical_json": "f10194ce102284d8996a43b87be239903f2496aee33f6da4f638abe0a7d551f2",
+          "scientific_payload_sha256_canonical_json": "d0a0273b3e8a1ece1f22c733bb540bc5ef148b699233fca72853a7aec4463342",
+          "llm_literal_urls": [
+            "https://github.com/Mellanox/mlnx-tools.",
+            "https://github.com/gengyl08/SENIC.",
+            "https://github.com/linux-rdma/perftest/.",
+            "https://github.com/vishal1303/PIEO-Scheduler."
+          ]
+        },
+        {
+          "paper_id": "P10",
+          "source_pdf_sha256": "49fb9e08d6976ae3f7c027fa36048a0ecf79b347e2455508bd3a2c0f4cbd7407",
+          "rank_sha256": "1a6268c6ac28079a681e966b111f931f6920a9981648a7af13892b7b00d23989",
+          "batch_record_index_zero_based": 37,
+          "batch_record_sha256_canonical_json": "2ed11fe3ab83f4c8263a078e67d09e614d2b0a0440656bcce290bb27e62e714b",
+          "scientific_payload_sha256_canonical_json": "948a873210a6106c2e99670830a1095b39e7cf707eac2014c58b42c587cd65ab",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P11",
+          "source_pdf_sha256": "3c9a79597eba98cad786482202112de1ac6bf4d6196e29e33f6b08c73bfd79c1",
+          "rank_sha256": "1cba8181a518ba8a5cc3ca73298714d3cbec10eae7ba60f1614a640a8320137d",
+          "batch_record_index_zero_based": 21,
+          "batch_record_sha256_canonical_json": "9e633791895c6679020e1d6bfb684af4c149fb87cea50ea354c9fcf958babc02",
+          "scientific_payload_sha256_canonical_json": "d73c077acd69108527cb650e19d61d8ee107f9aa6a73f99a0607e19fbc9738dc",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P12",
+          "source_pdf_sha256": "6ac99742d86a5f6f3ff11b41f806d182dfa346e6d59437bda8b8c6eae411f46a",
+          "rank_sha256": "1fedd39b27c249d0147f2144e66442e28b4251573023d69335aa901cbe3d5acf",
+          "batch_record_index_zero_based": 31,
+          "batch_record_sha256_canonical_json": "088fb2e0dd058d0fe87ba9e4a14a723bf79c29c56003b50b2f5c3ec0a3fa4e39",
+          "scientific_payload_sha256_canonical_json": "b5eb9e916a021f2fbe080bafad7585de2172d89ec4c4362b5f5115878e2e15ff",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P13",
+          "source_pdf_sha256": "8bb9a1cd1472a8f7acbcdb0904c565aa2db12a9f58bee83e0b6e69ff3481aba7",
+          "rank_sha256": "292d53169391cd9f5a3b158af8b2b2a6974ac88473a8368b43bdd5259cddeca3",
+          "batch_record_index_zero_based": 17,
+          "batch_record_sha256_canonical_json": "a25c244f0f0552f64e64c7e62c649a310958e957aff033a0b6eaa9b9aeb386e4",
+          "scientific_payload_sha256_canonical_json": "4a39db524ca3246e0f321f1cdbf647fea6fc92e616fd5d222c3d2f740202ac71",
+          "llm_literal_urls": [
+            "https://www.topology-zoo.org/"
+          ]
+        },
+        {
+          "paper_id": "P14",
+          "source_pdf_sha256": "775c66bb144cd2622df48886a4cd9ad1c7397089a84da8fb17303b48a64207c0",
+          "rank_sha256": "29f1515e5d251cca56e4f6a6ca62e160730c72f19feac0559f250046d3c5d7e8",
+          "batch_record_index_zero_based": 55,
+          "batch_record_sha256_canonical_json": "30a4057d9dd14b469484dcb30a122b051f84076ba5743969e49d869e854be0a9",
+          "scientific_payload_sha256_canonical_json": "1b6bede1185533d90ef01f501072f5feec0645669010f1183c311100007e2e3c",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P15",
+          "source_pdf_sha256": "3cfe8e97b45a6235923b7924d310fb3481a7443a9b4b31af624de76f38374909",
+          "rank_sha256": "3891a5f81d55fb4c67aad11463536854e5f402adab8df67ebd5d8abf3be39e6e",
+          "batch_record_index_zero_based": 36,
+          "batch_record_sha256_canonical_json": "1469c3a2e93887b72222136b018fc7b92359acd120e8598a7d972a959a0444ea",
+          "scientific_payload_sha256_canonical_json": "d6e80d20a839749f0340f6e6161012af869c5bc76fae6e0512065a588aa41566",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P16",
+          "source_pdf_sha256": "8764d4d5ee33ade8d767fd47cf54e715a9ba3846723e1d1075bcacf00c621263",
+          "rank_sha256": "3b807e928b04ea8ad5bd261d7d9e1de9778dcbefe95002680f1925ce30f32aaf",
+          "batch_record_index_zero_based": 4,
+          "batch_record_sha256_canonical_json": "cc76eb5cd83d1e0a09e2522852f063bfac6c8d8b2a5798defd00f36b47ce62ee",
+          "scientific_payload_sha256_canonical_json": "919d7577baabb67038518b9f24a3b745ef2a02c3745f3837fe431eaa8c457248",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P17",
+          "source_pdf_sha256": "d69c2c5aa41e93c05cd182002f5a17d55acecb4713b4bd221a85e25b42b0466f",
+          "rank_sha256": "41c4f90be85dc5e6335f1684a1182896a11b25cb48e42cafd497c7ad17995654",
+          "batch_record_index_zero_based": 25,
+          "batch_record_sha256_canonical_json": "aefcfdde68328785dbc42f3e0c90291ba7575fe133e36d3040873081e4f48081",
+          "scientific_payload_sha256_canonical_json": "c51391f341d9dd0b7374765596854c7f29daec0945bf47594c2b0b40fc86aee1",
+          "llm_literal_urls": [
+            "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+          ]
+        },
+        {
+          "paper_id": "P18",
+          "source_pdf_sha256": "5c0878232520bb4896517563545ccadf02f0670b8376cc2a823210c48cc63938",
+          "rank_sha256": "425a149e7ff094ff22158ffc6bb2b3e7c74935077169158efefe08677083e7e3",
+          "batch_record_index_zero_based": 58,
+          "batch_record_sha256_canonical_json": "7b3c4f9820232db8cb8c2efcba39b367124b8c924ace437e28af0f4c414a9cba",
+          "scientific_payload_sha256_canonical_json": "9356591de6f42caaef0de8b1f8bbc523614b2cfe24b152a5d355e049887e3b87",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P19",
+          "source_pdf_sha256": "9ce900cabe1b3d116ee883d9ad08ff04320a8a62d051ed3acb53e5f463e4e748",
+          "rank_sha256": "426aa87a59ac88df630c8bbbd44befe7da595e2305c8c533a8598399265a04b5",
+          "batch_record_index_zero_based": 51,
+          "batch_record_sha256_canonical_json": "9ed3aa85317a32b42d03a431ef520406ebf274e9cca69749b4029325de240c04",
+          "scientific_payload_sha256_canonical_json": "0aa2811ca772e0815863df10a206f0eb6f70bcaedffaf09a26d5f1f9038a3fb0",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P20",
+          "source_pdf_sha256": "c251a75df52b7b1ebd8480ee696862695ac3e91f629b989eb622c753d7e6ffcf",
+          "rank_sha256": "4516de3b7092e9fb9193aaed3222897c88d333cef0c8df8fffc3dab3f4e20ee5",
+          "batch_record_index_zero_based": 49,
+          "batch_record_sha256_canonical_json": "afbe974ac4b3a9c8cbd267a8fc66ad6ee80279257504674768cf47df93eb083e",
+          "scientific_payload_sha256_canonical_json": "584a62bc0b2a971d13eddab79b85d1d98fc797a920f22f54219bc3e3961cb229",
+          "llm_literal_urls": [
+            "https://www.analog.com/media/en/technical-documentation/user-guides/ev-tinyrad24g-ug-1709.pdf"
+          ]
+        },
+        {
+          "paper_id": "P21",
+          "source_pdf_sha256": "e3685e97a4e8382c9803ecac9b2d008b767286b2718b8850d5c7ad165a921b39",
+          "rank_sha256": "4927c6c842a9b7bd0f405664584e3ca70114376b801cc12fe9c5ad025976c27f",
+          "batch_record_index_zero_based": 52,
+          "batch_record_sha256_canonical_json": "488d2a91d0bd90569e3a8a45a9529fafb3168970c1ffb8b1cbe4e5b35317f2d8",
+          "scientific_payload_sha256_canonical_json": "56d211b9ffc05ebdaf23bcc8b2b7f26bbc8396588e9d3926f74aa9146aeb3f88",
+          "llm_literal_urls": [
+            "https://github.com/PhantomQueuePolicer",
+            "https://github.com/PhantomQueuePolicer."
+          ]
+        },
+        {
+          "paper_id": "P22",
+          "source_pdf_sha256": "c09a47d57ef641a7c8603daaf30dfac75cfcb288074b468e7104ec6958ac37ef",
+          "rank_sha256": "4a66d46b710b6d9171ac29c63ceb89e855a1a2f3b55cbc576e05ff8e6f841331",
+          "batch_record_index_zero_based": 45,
+          "batch_record_sha256_canonical_json": "d4af1c4637a4e697eb324bda82056da09561073510428f610eaccceb45cff8a2",
+          "scientific_payload_sha256_canonical_json": "1464ecff43264d80ae923e51001e567d173f01669c242253dc30187378253a1e",
+          "llm_literal_urls": [
+            "https://reconfigurable-networks.github.io/",
+            "https://reconfigurable-networks.github.io/."
+          ]
+        },
+        {
+          "paper_id": "P23",
+          "source_pdf_sha256": "ad5f006eba4a184f3cc4b00524e2bf9ff12c47c66b50e92630b4e7b15df3ebf5",
+          "rank_sha256": "4daaa21f28ff82746d5c62abfbd1ef24f2f42ff4daceb30dd8da6ddfaa882c03",
+          "batch_record_index_zero_based": 22,
+          "batch_record_sha256_canonical_json": "d7a9b338c7ba22e74907bc299711930f7a3e09a09687e440584dfc425a8b6b44",
+          "scientific_payload_sha256_canonical_json": "f2d2f2d857d92f69dcaa322a2f3c9163083263910e009ba7123e01f758cebdf4",
+          "llm_literal_urls": [
+            "https://bgproutes.io",
+            "https://www.caida.org/catalog/datasets/as-relationships/"
+          ]
+        },
+        {
+          "paper_id": "P24",
+          "source_pdf_sha256": "9f6cf96b7c70a7049f7e48e5195e1363b3c74207cd7a3de8b342fdef442c314a",
+          "rank_sha256": "4f5b98080093ba7b0994e6ef54dd2a2693321ff15abfcde08b3ee39b44d0ec98",
+          "batch_record_index_zero_based": 8,
+          "batch_record_sha256_canonical_json": "d38d68ae600d35a38c11b900d614fb74b5118d64a68becd0512998af860be637",
+          "scientific_payload_sha256_canonical_json": "7a390bfa9dcf1e4a1457e8c7b02f04a34203f640c2e0d5ad23bdd6b232985066",
+          "llm_literal_urls": []
+        }
+      ]
+    },
+    {
+      "batch_id": "e1ed42e73541",
+      "batch_sha256": "e1ed42e735413377990eebd8bf7f786f952a35240efde6179253318137477aaa",
+      "is_table_batch": false,
+      "batch_records": 62,
+      "matching_primary_payloads": 0,
+      "selected_overlap": 24,
+      "identical_file_copies": 3,
+      "papers": [
+        {
+          "paper_id": "P01",
+          "source_pdf_sha256": "56fb31f1acf6eb59fd46042efcabc8a0d0d9ef8d42966a0218ee51f56b814ff2",
+          "rank_sha256": "03adf3fba99bf4b2d85e125618f2331d9f1b92e8c1bd8e684d7b68ba63268325",
+          "batch_record_index_zero_based": 48,
+          "batch_record_sha256_canonical_json": "17c7d64b214d3ffff5b40f8c3f4a35988d4f889da01c5d99528fb969d4f931f7",
+          "scientific_payload_sha256_canonical_json": "a2583dc013fc11a9d94be7d20b7bebca5525d4bbc9fe2598785c63058d65cca3",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5G-CA/artifact"
+          ]
+        },
+        {
+          "paper_id": "P02",
+          "source_pdf_sha256": "241fb1d9291823714b2d1963e13e707fd3e960ede3a45fceab0134ac57fc4542",
+          "rank_sha256": "0417923412b281aa80e7c993d0678e6c4127e62d9d2f5875d59276cf260ebf16",
+          "batch_record_index_zero_based": 5,
+          "batch_record_sha256_canonical_json": "960fa43a761bf9fb340bc2943173781273f7fec406d9c133267cbb199172abd2",
+          "scientific_payload_sha256_canonical_json": "9f1fae3ec238f95f135560b155868a2e84fad422a2f1c3bafd904216aa37e937",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P03",
+          "source_pdf_sha256": "6faa45d81222cb032a1dc64025be12179a8f9585fb704d5c58993d1c33adeb4c",
+          "rank_sha256": "089fc3c7a289cf8ea1cc840b4241dfe000b21da6f60c9b6ad1f13af0307d3f22",
+          "batch_record_index_zero_based": 59,
+          "batch_record_sha256_canonical_json": "cf90a97e932e30381585ff4f876e991ae711075fd3f6658b6ce28754f1cdeeec",
+          "scientific_payload_sha256_canonical_json": "0531ec218bf0ccb6006e3cbb77766d301fe8752b542a404e00769288a26197c6",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P04",
+          "source_pdf_sha256": "5781280cb07b8e016f32077341765926dc54e0c585ce70a053d4c0cf912f57dd",
+          "rank_sha256": "0c9aaa2d390b9f92d7f21db054445d93a12f84e23ce6f560a293f04f85465ab7",
+          "batch_record_index_zero_based": 11,
+          "batch_record_sha256_canonical_json": "35e240d7e224becb1ba514b336f8ef94aa819bcae686596f73cb9766ed5443da",
+          "scientific_payload_sha256_canonical_json": "0a907385b061c84eb85153e4b7eda852bd18c7123477dcd06b0a8bb74dfc38ad",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P05",
+          "source_pdf_sha256": "01952b44450351950e828808faae7a84b09b79a5a3f4d907f20b04962545fb57",
+          "rank_sha256": "0d9f8182ca0d119382be8c0e436f4a4b0c5a5bb5f2e366cf333b8161ec886303",
+          "batch_record_index_zero_based": 50,
+          "batch_record_sha256_canonical_json": "69a365e8643db3b0a4bf57ed8d89e32f0124fc6f3ea9c29c230d83950d876db5",
+          "scientific_payload_sha256_canonical_json": "350cc2c500e562286e58ff4b8726790a87744bf9621990bf926664684b1109c3",
+          "llm_literal_urls": [
+            "https://github.com/SIGCOMM24-5GinMidBands/artifacts",
+            "https://github.com/SIGCOMM24-5GinMidBands/artifacts."
+          ]
+        },
+        {
+          "paper_id": "P06",
+          "source_pdf_sha256": "399b205d12982df07c3b0a2b87f17dc33be73b49f6dddc68bd259910fe2c645d",
+          "rank_sha256": "117bd8739bab629a946200850537adf5b2cd4686118570cc3c5036eb4626ecde",
+          "batch_record_index_zero_based": 61,
+          "batch_record_sha256_canonical_json": "a3da4973d748894033edac8f2811dc9014cc045f311bca2b1edccfc3a4b69a29",
+          "scientific_payload_sha256_canonical_json": "3f4bd10b9c5749f12bd1be82e3ca81fe41ebfc4e5905b78cea650aba7abb2772",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P07",
+          "source_pdf_sha256": "1c34228fc32e0177e8bc5646cdd01fab234edb26b189af5a23a39ae67ee1fa00",
+          "rank_sha256": "14233fcd12011c926618857103203d5a574532f4569582e4792199591b1f361b",
+          "batch_record_index_zero_based": 14,
+          "batch_record_sha256_canonical_json": "c350440f357c5efa77eb2fe5953b70060e7505d07f744346be1c736146cf4aef",
+          "scientific_payload_sha256_canonical_json": "32d4aaeaef9b3d6dc02c59c31bcf4a5a132fec399e6ab05b1492485eca24c138",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P08",
+          "source_pdf_sha256": "583573f4a029c8d4edd37bbd72904264bb4ff4f51be76b333fc008a15b3ec6f5",
+          "rank_sha256": "14604fb658238de4ca1b63582018ef0324f5874adf9089771361f8712d1010d2",
+          "batch_record_index_zero_based": 23,
+          "batch_record_sha256_canonical_json": "6a6aac1b8317033c2633c1c91290a5dfe418b3e48f72c3b96be27f1da439fec2",
+          "scientific_payload_sha256_canonical_json": "bd4342ce9e71cde8a0c9fe241dafd92036dc7afe6c0359f7ebb6459c973ba591",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P09",
+          "source_pdf_sha256": "685f08c94b725f59a26cb72f8d4a264c8cf8b09123bd9f8d70677483286dfb62",
+          "rank_sha256": "1851a218acf5b4a2adc630f9a0cd6646fefe4e09a7e81123d5d7fae33a622a4f",
+          "batch_record_index_zero_based": 0,
+          "batch_record_sha256_canonical_json": "2ac872b2ba127fa877fa7a809e3dd3610c5a34260329aacc9014d26e51e7d88b",
+          "scientific_payload_sha256_canonical_json": "839bec0f5da327e1226184741272b3fc18a1a18fecdc113c405a8ed7d4ecfc68",
+          "llm_literal_urls": [
+            "https://github.com/Mellanox/mlnx-tools.",
+            "https://github.com/gengyl08/SENIC.",
+            "https://github.com/linux-rdma/perftest/.",
+            "https://github.com/vishal1303/PIEO-Scheduler."
+          ]
+        },
+        {
+          "paper_id": "P10",
+          "source_pdf_sha256": "49fb9e08d6976ae3f7c027fa36048a0ecf79b347e2455508bd3a2c0f4cbd7407",
+          "rank_sha256": "1a6268c6ac28079a681e966b111f931f6920a9981648a7af13892b7b00d23989",
+          "batch_record_index_zero_based": 37,
+          "batch_record_sha256_canonical_json": "70f6cdcd9c68847a33f53eb8031dadd538c0a406cb708f1ec87fe55b44b1d589",
+          "scientific_payload_sha256_canonical_json": "8e71f5e6c4882ad66c66d167a2ab8481faa69af6948cecca0ba183827db914e6",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P11",
+          "source_pdf_sha256": "3c9a79597eba98cad786482202112de1ac6bf4d6196e29e33f6b08c73bfd79c1",
+          "rank_sha256": "1cba8181a518ba8a5cc3ca73298714d3cbec10eae7ba60f1614a640a8320137d",
+          "batch_record_index_zero_based": 21,
+          "batch_record_sha256_canonical_json": "afa91976a84b96886549dd3973db86851097f31cbd527f05c8ae3820a167e015",
+          "scientific_payload_sha256_canonical_json": "e970659a05e93db3b5c37dbea3fe58008ba94071af93340d76c8f4af9be52ac6",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P12",
+          "source_pdf_sha256": "6ac99742d86a5f6f3ff11b41f806d182dfa346e6d59437bda8b8c6eae411f46a",
+          "rank_sha256": "1fedd39b27c249d0147f2144e66442e28b4251573023d69335aa901cbe3d5acf",
+          "batch_record_index_zero_based": 31,
+          "batch_record_sha256_canonical_json": "cbd64e8050782193d7fc9cfb30fd56464267f180bed65a3b7fe8802ca42a9380",
+          "scientific_payload_sha256_canonical_json": "b87646f12ba5840b3357b547ec58338a39514a08029d3d58106a18a3f962840c",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P13",
+          "source_pdf_sha256": "8bb9a1cd1472a8f7acbcdb0904c565aa2db12a9f58bee83e0b6e69ff3481aba7",
+          "rank_sha256": "292d53169391cd9f5a3b158af8b2b2a6974ac88473a8368b43bdd5259cddeca3",
+          "batch_record_index_zero_based": 17,
+          "batch_record_sha256_canonical_json": "5f64a19dd066ab4ca7a52d8c39da5002b22471d523dd353fc48bfa0f607ac779",
+          "scientific_payload_sha256_canonical_json": "422dc604d8427636fcf4d286d68dae66991ebb3d9ef92e914a3394dc8a3e0051",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P14",
+          "source_pdf_sha256": "775c66bb144cd2622df48886a4cd9ad1c7397089a84da8fb17303b48a64207c0",
+          "rank_sha256": "29f1515e5d251cca56e4f6a6ca62e160730c72f19feac0559f250046d3c5d7e8",
+          "batch_record_index_zero_based": 55,
+          "batch_record_sha256_canonical_json": "d414ae58f4586ec787a332800e0354d5571c28da5936399b04a38d8404722db9",
+          "scientific_payload_sha256_canonical_json": "b1a5e068927e0228bbdcf2d74d014b17670bb7722ca17f1f5db3abd4cc3a1274",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P15",
+          "source_pdf_sha256": "3cfe8e97b45a6235923b7924d310fb3481a7443a9b4b31af624de76f38374909",
+          "rank_sha256": "3891a5f81d55fb4c67aad11463536854e5f402adab8df67ebd5d8abf3be39e6e",
+          "batch_record_index_zero_based": 36,
+          "batch_record_sha256_canonical_json": "f565aab30d1c7129807ffeac88179b7304501373118abdffe622904b1bfc66da",
+          "scientific_payload_sha256_canonical_json": "7985f71a2983d57dd17c63e1fa7a4870adea7362c4eeede1a7cd3eaaa3aa7fb5",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P16",
+          "source_pdf_sha256": "8764d4d5ee33ade8d767fd47cf54e715a9ba3846723e1d1075bcacf00c621263",
+          "rank_sha256": "3b807e928b04ea8ad5bd261d7d9e1de9778dcbefe95002680f1925ce30f32aaf",
+          "batch_record_index_zero_based": 4,
+          "batch_record_sha256_canonical_json": "04a971bed390e0ca09695c180eafba9990a2f4cf25aab0c42b5c3d423a53f91d",
+          "scientific_payload_sha256_canonical_json": "6a2910f10849196b7666fd1b830da7b630c6712f1270478753a7a8ca8f96a16e",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P17",
+          "source_pdf_sha256": "d69c2c5aa41e93c05cd182002f5a17d55acecb4713b4bd221a85e25b42b0466f",
+          "rank_sha256": "41c4f90be85dc5e6335f1684a1182896a11b25cb48e42cafd497c7ad17995654",
+          "batch_record_index_zero_based": 25,
+          "batch_record_sha256_canonical_json": "3d1652de65b51742a7146da7e2bf8c2dc5044634bdce1c2d2105eea9cdf4723c",
+          "scientific_payload_sha256_canonical_json": "ce296166349c43add9695be3ba8fefc49a2c69edf6352038b00aab3448cbdfe2",
+          "llm_literal_urls": [
+            "https://github.com/alibaba/alibaba-lingjun-dataset-2023"
+          ]
+        },
+        {
+          "paper_id": "P18",
+          "source_pdf_sha256": "5c0878232520bb4896517563545ccadf02f0670b8376cc2a823210c48cc63938",
+          "rank_sha256": "425a149e7ff094ff22158ffc6bb2b3e7c74935077169158efefe08677083e7e3",
+          "batch_record_index_zero_based": 58,
+          "batch_record_sha256_canonical_json": "a48b539d8c6b07d6a791de5bb682a5095587f17b24efdc729d49dafead45d1a5",
+          "scientific_payload_sha256_canonical_json": "27b7077bb6ab48d437b8bea3e302365411256067e7ab53d2e9522e6630b0a8bf",
+          "llm_literal_urls": [
+            "https://github.com/SUSSdeveloper/SUSS."
+          ]
+        },
+        {
+          "paper_id": "P19",
+          "source_pdf_sha256": "9ce900cabe1b3d116ee883d9ad08ff04320a8a62d051ed3acb53e5f463e4e748",
+          "rank_sha256": "426aa87a59ac88df630c8bbbd44befe7da595e2305c8c533a8598399265a04b5",
+          "batch_record_index_zero_based": 51,
+          "batch_record_sha256_canonical_json": "85a11c09b61cf4e4de6ede9bcb20b13fafb805f047212b2d5d68de3ba30d3fdd",
+          "scientific_payload_sha256_canonical_json": "bdf9434ce0f1e740f7641d8081d9ab3105d1a3b6f53e28ef3e83b0a9261e226f",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P20",
+          "source_pdf_sha256": "c251a75df52b7b1ebd8480ee696862695ac3e91f629b989eb622c753d7e6ffcf",
+          "rank_sha256": "4516de3b7092e9fb9193aaed3222897c88d333cef0c8df8fffc3dab3f4e20ee5",
+          "batch_record_index_zero_based": 49,
+          "batch_record_sha256_canonical_json": "9804271e3b6aca8bdba002df17d6b49efebdfeb2b0152183d395fbdd63ba45e9",
+          "scientific_payload_sha256_canonical_json": "1d2667e1c307fff66c41d62124594e9b30bf8cb6dcd6837bb50a7ee961616bdc",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P21",
+          "source_pdf_sha256": "e3685e97a4e8382c9803ecac9b2d008b767286b2718b8850d5c7ad165a921b39",
+          "rank_sha256": "4927c6c842a9b7bd0f405664584e3ca70114376b801cc12fe9c5ad025976c27f",
+          "batch_record_index_zero_based": 52,
+          "batch_record_sha256_canonical_json": "ca5fa30a38a067f2ee1a9ac8a9a2b340c33ba170a0a29f960efd3db8e3c2a723",
+          "scientific_payload_sha256_canonical_json": "b1bfacb93f77d8ff7edd45ac9f67d25effa96bdbab7a0180ce166f8013b46b2e",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P22",
+          "source_pdf_sha256": "c09a47d57ef641a7c8603daaf30dfac75cfcb288074b468e7104ec6958ac37ef",
+          "rank_sha256": "4a66d46b710b6d9171ac29c63ceb89e855a1a2f3b55cbc576e05ff8e6f841331",
+          "batch_record_index_zero_based": 45,
+          "batch_record_sha256_canonical_json": "597bde162d512ce35cd453429ed7d33587843826bdf04a4b6c2187a69804a1a0",
+          "scientific_payload_sha256_canonical_json": "f490312c0f95a32e46101c9b8ac210f5b0889dcfc6cb09e523c4c775872246dd",
+          "llm_literal_urls": [
+            "https://reconfigurable-networks.github.io/",
+            "https://reconfigurable-networks.github.io/."
+          ]
+        },
+        {
+          "paper_id": "P23",
+          "source_pdf_sha256": "ad5f006eba4a184f3cc4b00524e2bf9ff12c47c66b50e92630b4e7b15df3ebf5",
+          "rank_sha256": "4daaa21f28ff82746d5c62abfbd1ef24f2f42ff4daceb30dd8da6ddfaa882c03",
+          "batch_record_index_zero_based": 22,
+          "batch_record_sha256_canonical_json": "b502647ded3da40f1e187f6c2e05fee736f22d84cc6017af859cc45599fd3cef",
+          "scientific_payload_sha256_canonical_json": "289d860fd8fe0d9dd2df9a17ce85c14b96cd758c0b06156fef17759fef82848a",
+          "llm_literal_urls": [
+            "http://www.routeviews.org/",
+            "https://asrank.caida.org/",
+            "https://bgp.tools/",
+            "https://www.caida.org/catalog/datasets/as-relationships/",
+            "https://www.ripe.net/data-tools/stats/ris/"
+          ]
+        },
+        {
+          "paper_id": "P24",
+          "source_pdf_sha256": "9f6cf96b7c70a7049f7e48e5195e1363b3c74207cd7a3de8b342fdef442c314a",
+          "rank_sha256": "4f5b98080093ba7b0994e6ef54dd2a2693321ff15abfcde08b3ee39b44d0ec98",
+          "batch_record_index_zero_based": 8,
+          "batch_record_sha256_canonical_json": "31231ac2379575efc689250fc762663caea91eafa05cc49901b3b67384e423be",
+          "scientific_payload_sha256_canonical_json": "ced6b19a85fc9dfc141193c8692a7207c92a8cf92422af6528e341d8e7b4ab4b",
+          "llm_literal_urls": []
+        }
+      ]
+    },
+    {
+      "batch_id": "aad422a3f208",
+      "batch_sha256": "aad422a3f208fcef83ac067b1adfc6b5f69370d477d4e1af0106e0835d6906e3",
+      "is_table_batch": false,
+      "batch_records": 8,
+      "matching_primary_payloads": 0,
+      "selected_overlap": 3,
+      "identical_file_copies": 1,
+      "papers": [
+        {
+          "paper_id": "P09",
+          "source_pdf_sha256": "685f08c94b725f59a26cb72f8d4a264c8cf8b09123bd9f8d70677483286dfb62",
+          "rank_sha256": "1851a218acf5b4a2adc630f9a0cd6646fefe4e09a7e81123d5d7fae33a622a4f",
+          "batch_record_index_zero_based": 0,
+          "batch_record_sha256_canonical_json": "3fc6fffcf669ba3d23e69a0b130f7e8403b041d7154132d069fd6273eb876a36",
+          "scientific_payload_sha256_canonical_json": "af58d2b86f2dcdfc8b08181d507631485e7d6b3c03cd2e1ee37086bd8795b7b3",
+          "llm_literal_urls": [
+            "https://github.com/gengyl08/SEPIC.",
+            "https://github.com/vishal1303/PIEO-Scheduler.",
+            "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/documents/datasheet-nvidia-bluefield-3-dpu.pdf."
+          ]
+        },
+        {
+          "paper_id": "P16",
+          "source_pdf_sha256": "8764d4d5ee33ade8d767fd47cf54e715a9ba3846723e1d1075bcacf00c621263",
+          "rank_sha256": "3b807e928b04ea8ad5bd261d7d9e1de9778dcbefe95002680f1925ce30f32aaf",
+          "batch_record_index_zero_based": 4,
+          "batch_record_sha256_canonical_json": "62da665a740e00a62aa7eb72312fe8b439fadeb3ea0134b3f0d98dc3c8522bbd",
+          "scientific_payload_sha256_canonical_json": "166253022c06cd7c41dec45982f135c515293e137dbf4a5e9641ac49f54644e6",
+          "llm_literal_urls": []
+        },
+        {
+          "paper_id": "P24",
+          "source_pdf_sha256": "9f6cf96b7c70a7049f7e48e5195e1363b3c74207cd7a3de8b342fdef442c314a",
+          "rank_sha256": "4f5b98080093ba7b0994e6ef54dd2a2693321ff15abfcde08b3ee39b44d0ec98",
+          "batch_record_index_zero_based": 7,
+          "batch_record_sha256_canonical_json": "baa30a03fb9e654bf2ff5a8cee2a768e8e0b1fa512990a422e97066d4f2bc4bd",
+          "scientific_payload_sha256_canonical_json": "7b7ee488c1003fd2ced80548b53b4eea7954b8443d3f85b157443c5e4dd11bd8",
+          "llm_literal_urls": []
+        }
+      ]
+    }
+  ],
+  "copy_count_scope": "identical_file_copies counts filenames under the source intermediate directory. Two later release-test directories also contain byte-identical copies of the primary archive; these generated copies are excluded."
+}

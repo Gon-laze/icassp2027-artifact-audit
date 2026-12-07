@@ -1,0 +1,10 @@
+reference_scope,method,hits,reference_entries,omitted_hosts
+original_third_party_data,mix workflow,5,11,
+original_third_party_data,federer 2022,7,11,
+original_third_party_data,host-agnostic combined control,11,11,
+omit_context_and_operational_metadata,mix workflow,5,9,www.cidr-report.org;www.peeringdb.com
+omit_context_and_operational_metadata,federer 2022,5,9,www.cidr-report.org;www.peeringdb.com
+omit_context_and_operational_metadata,host-agnostic combined control,9,9,www.cidr-report.org;www.peeringdb.com
+omit_also_peer_list_metadata,mix workflow,4,8,www.cidr-report.org;www.peeringdb.com;www.routeviews.org
+omit_also_peer_list_metadata,federer 2022,5,8,www.cidr-report.org;www.peeringdb.com;www.routeviews.org
+omit_also_peer_list_metadata,host-agnostic combined control,8,8,www.cidr-report.org;www.peeringdb.com;www.routeviews.org

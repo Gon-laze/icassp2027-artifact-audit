@@ -1,0 +1,131 @@
+{
+  "paper_id": "P04",
+  "visible_tokens": [
+    "https://arxiv.org/abs/2110.12038",
+    "https://brightinitiative.com/",
+    "https://broadbandbreakfast.com/north-carolina-reaches-20-million-",
+    "https://broadbandusa.ntia.gov/funding-",
+    "https://broadbandusa.ntia.gov/funding-programs/broadband-",
+    "https://casetext.com/case/hiq-",
+    "https://doi.org/10.1145/3651890.3672272",
+    "https://opendata.usac.org/High-Cost/High-Cost-",
+    "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-",
+    "https://www.",
+    "https://www.capito.senate.gov/news/",
+    "https://www.fcc.gov/",
+    "https://www.fcc.gov/affordable-connectivity-program.",
+    "https://www.fcc.gov/general/e-rate-schools-",
+    "https://www.fcc.gov/general/lifeline-program-",
+    "https://www.fcc.gov/general/rural-health-care-program.",
+    "https://www.google.com/search?q=ctc+alabama+speed+test&oq=",
+    "https://www.justice.gov/opa/press-release/file/1507126/",
+    "https://www.ookla.",
+    "https://www.psc.ms.gov/sites/default/files/",
+    "https://www.usac.org/high-cost/annual-requirements/submit-",
+    "https://www.usac.org/high-cost/funds/caf-phase-ii/.",
+    "https://www.usac.org/high-cost/resources/",
+    "https://www.usac.org/high-cost/resources/fcc-",
+    "https://www.wsj.com/business/telecom/charter-internet-low-",
+    "https://www.zillow.com/.",
+    "www.fastly.com/blog/digital-divide",
+    "www.gao.gov/products/gao-20-27."
+  ],
+  "wrap_boundaries": [
+    {
+      "page": 13,
+      "layout_line": 6,
+      "prefix": "https://www.psc.ms.gov/sites/default/files/",
+      "next_token": "2020-09/Presley_Issues_Investigative_Subpoena_to_AT_T.pdf."
+    },
+    {
+      "page": 13,
+      "layout_line": 7,
+      "prefix": "https://casetext.com/case/hiq-",
+      "next_token": "labs-inc-v-linkedin-corp-5."
+    },
+    {
+      "page": 13,
+      "layout_line": 11,
+      "prefix": "https://opendata.usac.org/High-Cost/High-Cost-Connect-America-",
+      "next_token": "Fund-Broadband-Map-CAF-M/r59r-rpip."
+    },
+    {
+      "page": 13,
+      "layout_line": 17,
+      "prefix": "https://www.usac.org/high-cost/resources/",
+      "next_token": "fund-verification-reviews/."
+    },
+    {
+      "page": 13,
+      "layout_line": 20,
+      "prefix": "https://www.usac.org/high-cost/annual-requirements/submit-",
+      "next_token": "data-in-the-hubb/."
+    },
+    {
+      "page": 13,
+      "layout_line": 31,
+      "prefix": "https://www.capito.senate.gov/news/",
+      "next_token": "press-releases/capito-cautions-fcc-on-rdof-funding-for-frontier."
+    },
+    {
+      "page": 13,
+      "layout_line": 36,
+      "prefix": "https://opendata.usac.org/High-Cost/High-Cost-",
+      "next_token": "Connect-America-Fund-Broadband-Map-CAF-M/r59r-rpip/data"
+    },
+    {
+      "page": 13,
+      "layout_line": 39,
+      "prefix": "https://www.usac.org/high-cost/resources/fcc-",
+      "next_token": "rural-broadband-accountability-plan/."
+    },
+    {
+      "page": 13,
+      "layout_line": 43,
+      "prefix": "https://www.wsj.com/business/telecom/charter-internet-low-",
+      "next_token": "income-funding-037a9531."
+    },
+    {
+      "page": 13,
+      "layout_line": 45,
+      "prefix": "https://www.fcc.gov/",
+      "next_token": "implementing-rural-digital-opportunity-fund-rdof-auction."
+    },
+    {
+      "page": 13,
+      "layout_line": 49,
+      "prefix": "https://www.fcc.gov/general/e-rate-schools-",
+      "next_token": "libraries-usf-program."
+    },
+    {
+      "page": 13,
+      "layout_line": 52,
+      "prefix": "https://www.fcc.gov/general/lifeline-program-",
+      "next_token": "low-income-consumers."
+    },
+    {
+      "page": 13,
+      "layout_line": 63,
+      "prefix": "https://www.justice.gov/opa/press-release/file/1507126/",
+      "next_token": "download."
+    },
+    {
+      "page": 14,
+      "layout_line": 39,
+      "prefix": "https://broadbandusa.ntia.gov/funding-programs/broadband-",
+      "next_token": "equity-access-and-deployment-bead-program."
+    },
+    {
+      "page": 14,
+      "layout_line": 44,
+      "prefix": "https://broadbandusa.ntia.gov/funding-",
+      "next_token": "programs/digital-equity-act-programs."
+    },
+    {
+      "page": 14,
+      "layout_line": 49,
+      "prefix": "https://broadbandbreakfast.com/north-carolina-reaches-20-million-",
+      "next_token": "settlement-with-frontier/?ref=alerts-newsletter."
+    }
+  ]
+}
