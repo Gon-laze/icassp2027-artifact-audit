@@ -1,5 +1,7 @@
-# Preserve byte hashes of the archived and generated replay inputs.
+# Preserve byte hashes and LF line endings across platforms (Windows/macOS/Linux).
 data/** -text
 references/** -text
+results/** -text
 scripts/federer_adapter.py -text
+*.py text eol=lf
 *.md text eol=lf

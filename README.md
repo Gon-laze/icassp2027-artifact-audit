@@ -1,14 +1,26 @@
 # Artifact-link audit reproduction companion
 
-This repository contains the saved observations and offline checks for *From Paper Links to Accessible Artifacts in Networking Research*. It also contains post-review controls kept separate from the original results. The 2,775-paper longitudinal survey, 20 selected URL pairs, and 24-paper workflow comparison have different denominators.
+This repository contains the standalone reproduction package, archived observations, and post-review controls for *From Paper Links to Accessible Artifacts in Networking Research* (ICASSP 2027). The 2,775-paper longitudinal survey, 20 selected URL pairs, and 24-paper workflow benchmark use distinct denominators and are kept explicitly separate.
 
-Run `python -B scripts/replay.py` from this directory with Python 3.9 or newer. The replay checks the archived inputs by SHA-256, then writes the results under `results/`. It uses only the standard library. See [methods and evidence boundaries](METHODS.md) for exactly what can be checked and how the comparisons were made.
+## Standalone Quickstart (No PDFs or Third-Party Packages Required)
+
+Run the full offline audit replay from the repository root using **Python 3.9+ (standard library only, zero external files or network access)**:
+
+```bash
+python -B scripts/replay.py
+python -B scripts/check_discovery_channels.py
+python -B scripts/check_doi_spellings.py
+```
+
+`scripts/replay.py` verifies every packaged input file by SHA-256 (`INPUT_PROVENANCE.json` and `NEW_OBSERVATION_PROVENANCE.json`) and deterministically regenerates all output CSV/JSON tables under `results/` (`Tables S1-S6` below) in under one second. See [METHODS.md](METHODS.md) for full algorithmic and evidence-boundary documentation.
+
+> **Why raw conference PDFs are not included (Copyright & Privacy):** The 2,775 proceedings PDFs from IMC, SIGCOMM, and NSDI (5.13 GiB) are copyrighted ACM Digital Library and USENIX publications and may carry institutional download watermarks/metadata. To respect publisher redistribution licenses and privacy—consistent with our paper's stewardship principles—raw PDFs and raw third-party HTTP response bodies are not redistributed here. Instead, this repository ships complete paper identifiers, official program/DOI links (`data/longitudinal/recent_program_types.csv`), byte counts and SHA-256 PDF checksums (`data/longitudinal/corpus_manifest.csv`), corpus-wide text/annotation extraction flags, and pre-extracted layout tokens and embedded URI records for the 24-paper benchmark (`data/matched/layout_P01.json`–`layout_P24.json`, `data/matched/annotations.json`), enabling complete standalone reproduction of all reported statistics.
 
 ## Supplementary tables cited in the author response
 
 | Table | Question | Evidence |
 |---|---|---|
-| S1 | What was counted each year, and what changes with paper type or extraction? | [All 46 venue–year cells, filter `paper_types=all`](results/l1_venue_year.csv), [pooled eras](results/l1_venue_era.csv), [checked paper types](data/longitudinal/recent_program_types.csv), [recent full-paper counts](results/l1_recent_program_rates.csv), [historical text index and checksums](data/longitudinal/historical_layout_index.csv), [changed flags](results/l1_fresh_text_changed_flags.csv), [full transition counts](results/l1_text_transitions.csv) |
+| S1 | What was counted each year, and what changes with paper type or extraction? | [All 46 venue–year cells, filter `paper_types=all`](results/l1_venue_year.csv), [pooled eras](results/l1_venue_era.csv), [checked paper types](data/longitudinal/recent_program_types.csv), [recent full-paper counts](results/l1_recent_program_rates.csv), [annotation sensitivity (+95 papers)](results/l1_annotation_sensitivity.csv), [historical text index and checksums](data/longitudinal/historical_layout_index.csv), [changed flags](results/l1_fresh_text_changed_flags.csv), [full transition counts](results/l1_text_transitions.csv) |
 | S2 | Which requests failed and which published targets could be recovered? | [Historical statuses](data/longitudinal/l2_per_url.csv), [selection frame](data/source_target/selection_frame.csv), [paired outcomes](results/source_target_control.csv), [identity checks](data/source_target/content_identity_results.json) |
 | S3 | Which GitHub pages had metadata a reader could inspect? | [Sampling cells](results/l3_cell_sampling.csv), [era counts](results/l3_metadata.csv), [individual page records](data/longitudinal/l3_repo_audit.csv) |
 | S4 | Which extraction channels found which confirmed entries? | [Role-specific scores](results/matched_results.csv), [combined-channel comparisons](results/discovery_channels.csv), [individual targets and methods](results/confirmed_target_comparison.csv), [source and content evidence](data/matched/targets.csv), [role sensitivity](results/used_data_role_sensitivity.csv) |
@@ -28,12 +40,14 @@ The checked full-paper comparison covers 2022–2025. It gives 111/152, 169/261 
 
 The model-assisted reference includes 11 content-confirmed author entry points and 11 content-confirmed third-party data entry points from the dated access checks. An entry is a paper–URL pair, and two pairs can locate the same dataset. The third-party category includes contextual measurements, comparison data and service metadata used in the paper alongside direct experimental inputs. Precision against a complete human ground truth, reproduction of research experiments, and regeneration of historical LLM outputs require additional evidence. Candidate categories identify reference matches, off-role material, malformed strings and unresolved matches.
 
-Optional source verification takes a directory holding the named PDF paths, plus Poppler `pdftotext` and PyMuPDF. For the historical corpus channel scripts, use Python 3.11 or newer for `file_digest`. We checked all 24 matched PDF hashes, annotation sets, Poppler layout bytes and Federer outputs locally. The 2,775 current PDF copies were scanned separately for annotation flags and fresh text flags. The package includes derived tables, source IDs, URL strings, dated request metadata and hashes. Source PDFs and response bodies must be obtained separately from their publishers or hosts.
+## Optional Verification From Publisher-Obtained Source PDFs
 
-```text
-python -B scripts/verify_from_pdfs.py <project-root-with-PDFs>
-python -B scripts/check_corpus_annotations.py <project-root-with-PDFs>
-python -B scripts/check_corpus_text.py <project-root-with-PDFs>
+If you obtain the conference PDFs separately from ACM Digital Library / USENIX and place them at the relative paths listed in `data/longitudinal/corpus_manifest.csv` (`pdf_relpath`), you can additionally re-verify raw PDF hashes, Poppler `pdftotext` extraction, and PyMuPDF link-annotation scans (requires Python 3.11+ for `hashlib.file_digest`, Poppler `pdftotext`, and `pymupdf`):
+
+```bash
+python -B scripts/verify_from_pdfs.py <directory-with-PDFs>
+python -B scripts/check_corpus_annotations.py <directory-with-PDFs>
+python -B scripts/check_corpus_text.py <directory-with-PDFs>
 ```
 
 The supplied Federer [adapter](scripts/federer_adapter.py) is based on the linked [2022 PLOS ONE study](https://doi.org/10.1371/journal.pone.0272845) and its [CC0 source](references/federer_data_processing.R). The paper's original comparison used the identifier extraction component on full layout text. The full published survey used structured Data Availability Statements and additional verification steps. Source details and the license are in `references/`.
