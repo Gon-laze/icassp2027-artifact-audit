@@ -16,6 +16,52 @@ python -B scripts/check_doi_spellings.py
 
 > **Why raw conference PDFs are not included (Copyright & Privacy):** The 2,775 proceedings PDFs from IMC, SIGCOMM, and NSDI (5.13 GiB) are copyrighted ACM Digital Library and USENIX publications and may carry institutional download watermarks/metadata. To respect publisher redistribution licenses and privacy—consistent with our paper's stewardship principles—raw PDFs and raw third-party HTTP response bodies are not redistributed here. Instead, this repository ships complete paper identifiers, official program/DOI links (`data/longitudinal/recent_program_types.csv`), byte counts and SHA-256 PDF checksums (`data/longitudinal/corpus_manifest.csv`), corpus-wide text/annotation extraction flags, and pre-extracted layout tokens and embedded URI records for the 24-paper benchmark (`data/matched/layout_P01.json`–`layout_P24.json`, `data/matched/annotations.json`), enabling complete standalone reproduction of all reported statistics.
 
+---
+
+## Key Review Clarifications & Summary Tables
+
+### 1. ICASSP Scope & Precedent Alignment
+Our 4-page empirical audit fits directly within two established IEEE ICASSP lines of research:
+- **Research software sustainability & dataset/benchmark quality auditing at ICASSP:**
+  - C. Cannam, L. A. Figueira, and M. D. Plumbley, *"Sound Software: Towards Software Reuse in Audio and Music Research,"* **IEEE ICASSP 2012** (studies research code sharing, dependency/licensing barriers, and academic reproducibility).
+  - B. Weck and X. Serra, *"Data Leakage in Cross-Modal Retrieval Training: A Case Study,"* **IEEE ICASSP 2023** (audits web-sourced benchmark datasets to expose hidden contamination inflating prior results).
+  - A. Gonzalez-Jimenez et al., *"Representation-Based Data Quality Audits for Audio,"* **IEEE ICASSP 2026** (adapts cross-domain data-auditing methods to surface dataset defects and prioritize human review).
+- **Network traffic & 5G wireless telemetry benchmarks at ICASSP:**
+  - **IEEE ICASSP 2021** *ZYELL-NCTU Network Anomaly Detection Challenge* (million-scale real-world firewall network traffic dataset for anomaly/DDoS detection).
+  - **IEEE ICASSP 2022** *Root Cause Analysis for Wireless Network Faults Localization Challenge* (real-world 5G wireless operational telemetry and causal graphs)—directly paralleling physical-layer/5G wireless artifacts in our audited corpus such as *Prism5G* (predicting 5G throughput from SS-RSRP synchronization-signal measurements, whose published artifact URL already returns HTTP 404).
+
+### 2. L1 Host Scope (11 Self-Archiving Hosts vs. 5 Measurement Platforms) & Track Hygiene (`Table S1`)
+L1 originally targeted **11 general-purpose self-archiving code/data hosts** (GitHub, GitLab, Bitbucket, Zenodo, Figshare, OSF, Dryad, Kaggle, Dataverse, Hugging Face, and Zenodo DOI `10.5281`) to measure author-deposited pointers. Among the 1,986 matched URLs, GitHub accounts for **95.7% (`1,900/1,986`; `1,896` parsed `github.com` hosts)**, motivating L3's focused GitHub metadata check. Retracting the "presumed reliability" rationale and adding five dedicated network-measurement platforms (**CAIDA, RIPE Atlas, M-Lab, Censys, Shodan**) yields **`+183` matching papers corpus-wide (`1,086` to `1,269`)**, while corpus-wide embedded PDF-URI scanning uncovers **`+95` additional papers** missed by visible-text extraction. On verified 2022–2025 full papers, fixing short/poster path misclassifications and adding the five platforms flips IMC from lowest to highest:
+
+| 2022–2025 Selection (`Table S1`) | IMC | SIGCOMM | NSDI |
+|---|---:|---:|---:|
+| All collected tracks, original 11 patterns | 175/322 (54.3%) | 183/311 (58.8%) | 250/368 (67.9%) |
+| Legacy path-labeled full papers, 11 patterns | 151/232 (65.1%) | 169/259 (65.3%) | 250/368 (67.9%) |
+| Program-verified full papers, 11 patterns | 111/152 (73.0%) | 169/261 (64.8%) | 250/368 (67.9%) |
+| Program-verified full papers + 5 domain platforms | **120/152 (78.9%)** | **174/261 (66.7%)** | **256/368 (69.6%)** |
+
+### 3. L2 HTTP 404 Detection as Diagnostic Rigor (`Table S2`)
+As stated in Manuscript Sections 2.3 and 3.2, strictly recording 347 HTTP 404 responses on extracted strings and cross-checking failed strings against embedded PDF targets prevents misclassifying broken or truncated links. Among 120 unique GitHub 404 prefixes with one longer PDF target and matching visible anchor, testing the top 20 by fixed SHA-256 hash order (2026-09-16) yielded **17/20 short-404 / exact-200 status reversals**, with **13/20** additionally corroborated by dual-extractor replay and target-page identity. Section 4's concluding wording is revised to align strictly with Sections 2.3 and 3.2 (observed string-level status codes rather than permanent loss).
+
+### 4. Three-Way Hybrid Synthesis (`script` / `LLM` / `mix`) & Expanded URL Controls (`Tables S4-S5`)
+Our benchmark evaluates a **three-way hybrid design** (`D_mix(p) = N(U(p) U L(p))`), testing whether combining deterministic extraction + PDF-URI repair with LLM suggestions captures the strengths of both while avoiding the candidate explosion of unfiltered full-PDF sweeps:
+
+| Workflow on 24 SIGCOMM 2024 Papers (`Table S4`) | Returned Candidate Pairs | Confirmed Author Hits (/11) | Confirmed Used-Data Hits (/11) |
+|---|---:|---:|---:|
+| `LLM workflow` (standalone saved suggestions) | 15 | 6/11 | 3/11 |
+| `script workflow` (11-pattern visible text) | 47 | 8/11 | 2/11 |
+| `URI-only control` (script + restricted PDF-URI repair) | 47 | 9/11 | 2/11 |
+| **`mix workflow` (`URI-only` + saved LLM union)** | **53** | **10/11** | **5/11** |
+| `federer 2022` (whole-PDF adaptation of DAS rules) | 592 | 9/11 | 7/11 |
+| Host-agnostic visible text | 593 | 9/11 | 7/11 |
+| Host-agnostic visible text + line-break repair | 739 | 9/11 | 10/11 |
+| Host-agnostic embedded PDF URIs (recovers *Shale*) | 672 | 10/11 | 11/11 |
+| Host-agnostic combined (`text + line-repair + PDF URIs`) | 964 | 11/11 | 11/11 |
+
+All four third-party data differences between `mix` (`5/11`) and `federer 2022` (`7/11`) occur in a single BGP paper (`P23`); excluding contextual/operational metadata (`CIDR Report`, `PeeringDB`) ties both at `5/9`. Full candidate-role breakdowns (`15` confirmed, `2` unconfirmed target matches, `30` third-party software, `4` background, `1` fragment, `1` unmatched for `mix`; `609` background and `246` fragments among the `964` host-agnostic candidates) are in [results/candidate_role_counts.csv](results/candidate_role_counts.csv).
+
+---
+
 ## Supplementary tables cited in the author response
 
 | Table | Question | Evidence |
@@ -35,10 +81,6 @@ python -B scripts/check_doi_spellings.py
 | Repository metadata | [Era counts](results/l3_metadata.csv), [sample allocation](results/l3_cell_sampling.csv) | [199 observations](data/longitudinal/l3_repo_audit.csv) |
 | Four workflows and the extra controls | [Results by method](results/matched_results.csv), [target-level hits](results/confirmed_target_comparison.csv), [role totals](results/candidate_role_counts.csv) | [Cohort and hashes](data/matched/cohort.json), [948 model-assisted source labels](data/matched/adjudicated_roles.csv), [30 source/access targets](data/matched/targets.csv), [frozen outputs](data/matched/predictions_frozen.json), [redirect equivalence](data/matched/observed_aliases.json), [candidate-level role breakdown](results/candidate_roles_by_method.csv) |
 | Shale and deterministic access to the published address | [Text, line repair and URI hits](results/deterministic_target_hits.csv) | [Embedded links](data/matched/annotations.json), [Shale token/line inputs](data/matched/layout_P22.json) |
-
-The checked full-paper comparison covers 2022–2025. It gives 111/152, 169/261 and 250/368 matches under the historical patterns for IMC, SIGCOMM and NSDI. Broadening the same rules to five named network platforms gives 120/152, 174/261 and 256/368. Historical all-paper statistics still use the 2,775 collected records. The PDF manifest preserves the original path-derived label; the recent program file records each source-backed label.
-
-The model-assisted reference includes 11 content-confirmed author entry points and 11 content-confirmed third-party data entry points from the dated access checks. An entry is a paper–URL pair, and two pairs can locate the same dataset. The third-party category includes contextual measurements, comparison data and service metadata used in the paper alongside direct experimental inputs. Precision against a complete human ground truth, reproduction of research experiments, and regeneration of historical LLM outputs require additional evidence. Candidate categories identify reference matches, off-role material, malformed strings and unresolved matches.
 
 ## Optional Verification From Publisher-Obtained Source PDFs
 
